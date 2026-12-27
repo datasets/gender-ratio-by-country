@@ -22,7 +22,7 @@ Credit: Source: World Bank, World Development Indicators (CC BY 4.0).
 
 Never: suggest the World Bank endorses this.
 
-Companion story angle: Why Hong Kong went from too few women to too few men in one generation.
+Companion story angle: Why Hong Kong went from more men to more women in one generation.
 
 ## bluesky
 

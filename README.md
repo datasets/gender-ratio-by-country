@@ -1,10 +1,10 @@
-Seven in ten people in Qatar are men. In Russia it is the other way round: 87 men for every 100 women. This dataset gives the number of men per 100 women in 217 countries and territories, by year since 1960.
+Seven in ten people in Qatar are men. In Russia women outnumber them, with 87 men for every 100 women. This dataset gives the number of men per 100 women in 217 countries and territories, by year since 1960.
 
 ## What stands out
 
 - **The Gulf runs on men from abroad.** All six Gulf states have more than 150 men per 100 women. The only other place that high is the Maldives.
 - **Qatar's building boom shows.** It went from 213 men per 100 women in 2004 to 320 in 2008, the highest in the whole dataset.
-- **Seven of the ten places with the fewest men were once Soviet.** In 1960, after the war, Estonia and Latvia had just 79 men per 100 women. In Russia, men still die much younger than women.
+- **Seven of the ten places with the fewest men per woman were once Soviet.** In 1960, after the war, Estonia and Latvia had just 79 men per 100 women. In Russia, men still die much younger than women.
 - **Hong Kong has flipped.** It had 107 men per 100 women in 1981 and has 82 now, the lowest anywhere. Many of its foreign domestic workers are women.
 - **India and China have more men,** 106 and 104 per 100 women. The world as a whole is close to even, at 101.
 

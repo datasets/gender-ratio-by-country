@@ -188,7 +188,7 @@
             },
             "mark": {
               "type": "rule",
-              "color": "#c9ced6",
+              "color": "#4b5563",
               "strokeDash": [
                 4,
                 4
@@ -432,7 +432,7 @@
     },
     {
       "name": "fewest-men",
-      "title": "Seven of the ten places with the fewest men were once Soviet",
+      "title": "Seven of the ten places with the fewest men per woman were once Soviet",
       "description": "Men per 100 women in 2025, the ten lowest of 217 countries and territories. Hong Kong is lowest at 82. Moldova, Latvia, Russia, Armenia, Ukraine, Belarus and Georgia, all once in the Soviet Union, have 85 to 87.",
       "resources": [
         "gender-ratio"
@@ -495,7 +495,7 @@
                   "labelFontSize": 13,
                   "labelLimit": 170,
                   "labelColor": "#111827",
-                  "labelExpr": "{'Congo, Dem. Rep.':'DR Congo','Russian Federation':'Russia','Korea, Rep.':'South Korea','Hong Kong SAR, China':'Hong Kong','Macao SAR, China':'Macao','St. Martin (French part)':'Saint-Martin (French)','Iran, Islamic Rep.':'Iran','Viet Nam':'Vietnam','Yemen, Rep.':'Yemen','Egypt, Arab Rep.':'Egypt','United Arab Emirates':'UAE'}[datum.label] || datum.label"
+                  "labelExpr": "{'Congo, Dem. Rep.':'DR Congo','Russian Federation':'Russia','Korea, Rep.':'South Korea','Hong Kong SAR, China':'Hong Kong','Macao SAR, China':'Macao','St. Martin (French part)':'Saint-Martin','Iran, Islamic Rep.':'Iran','Viet Nam':'Vietnam','Yemen, Rep.':'Yemen','Egypt, Arab Rep.':'Egypt','United Arab Emirates':'UAE'}[datum.label] || datum.label"
                 }
               },
               "x": {
@@ -555,7 +555,7 @@
                   "labelFontSize": 13,
                   "labelLimit": 170,
                   "labelColor": "#111827",
-                  "labelExpr": "{'Congo, Dem. Rep.':'DR Congo','Russian Federation':'Russia','Korea, Rep.':'South Korea','Hong Kong SAR, China':'Hong Kong','Macao SAR, China':'Macao','St. Martin (French part)':'Saint-Martin (French)','Iran, Islamic Rep.':'Iran','Viet Nam':'Vietnam','Yemen, Rep.':'Yemen','Egypt, Arab Rep.':'Egypt','United Arab Emirates':'UAE'}[datum.label] || datum.label"
+                  "labelExpr": "{'Congo, Dem. Rep.':'DR Congo','Russian Federation':'Russia','Korea, Rep.':'South Korea','Hong Kong SAR, China':'Hong Kong','Macao SAR, China':'Macao','St. Martin (French part)':'Saint-Martin','Iran, Islamic Rep.':'Iran','Viet Nam':'Vietnam','Yemen, Rep.':'Yemen','Egypt, Arab Rep.':'Egypt','United Arab Emirates':'UAE'}[datum.label] || datum.label"
                 }
               },
               "x": {
