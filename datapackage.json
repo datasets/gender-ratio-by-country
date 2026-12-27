@@ -1,0 +1,583 @@
+{
+  "name": "gender-ratio-by-country",
+  "title": "Gender Ratio by Country",
+  "description": "Seven in ten people in Qatar are men. In Russia there are only 87 men for every 100 women, and in Hong Kong 82. Men per 100 women, and the male and female share of the population, by country and year since 1960.",
+  "keywords": [
+    "gender ratio by country",
+    "sex ratio by country",
+    "countries with more women than men",
+    "countries with more men than women",
+    "men per 100 women",
+    "male to female ratio",
+    "Qatar gender ratio"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://datacatalog.worldbank.org/public-licenses#cc-by"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Bank, World Development Indicators",
+      "path": "https://data.worldbank.org/indicator/SP.POP.TOTL.MA.ZS"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "maxLagDays": 800,
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "gender-ratio": {
+          "key": [
+            "country_code",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.03
+        },
+        "gender-ratio-regions": {
+          "key": [
+            "region_code",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.05
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "gender-ratio",
+      "path": "data/gender-ratio.csv",
+      "title": "Men and women in the population by country and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter country code. The World Bank uses XKX for Kosovo and CHI for the Channel Islands."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, as the World Bank names it."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the figure is for."
+          },
+          {
+            "name": "male_percent",
+            "type": "number",
+            "description": "Men and boys as a share of the population, percent."
+          },
+          {
+            "name": "female_percent",
+            "type": "number",
+            "description": "Women and girls as a share of the population, percent."
+          },
+          {
+            "name": "men_per_100_women",
+            "type": "number",
+            "description": "Men and boys for every 100 women and girls, worked out from the two shares."
+          }
+        ]
+      }
+    },
+    {
+      "name": "gender-ratio-regions",
+      "path": "data/gender-ratio-regions.csv",
+      "title": "Men and women in the population for the world, regions and income groups",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "region_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "region_code",
+            "type": "string",
+            "description": "World Bank code for the group."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World, region, income group or other group of countries. Groups overlap."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the figure is for."
+          },
+          {
+            "name": "male_percent",
+            "type": "number",
+            "description": "Men and boys as a share of the population, percent."
+          },
+          {
+            "name": "female_percent",
+            "type": "number",
+            "description": "Women and girls as a share of the population, percent."
+          },
+          {
+            "name": "men_per_100_women",
+            "type": "number",
+            "description": "Men and boys for every 100 women and girls, worked out from the two shares."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "qatar-russia",
+      "title": "Qatar has nearly two and a half men for every woman",
+      "description": "Men per 100 women, 1960 to 2025. The dashed line marks equal numbers. Qatar started near it and peaked at 320 in 2008. Russia has been below it throughout, at 81 in 1960 and 87 now.",
+      "resources": [
+        "gender-ratio"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "isValid(datum.men_per_100_women) && datum.men_per_100_women !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.men_per_100_women)/1",
+            "as": "v"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "data": {
+              "values": [
+                {
+                  "r": 100
+                }
+              ]
+            },
+            "mark": {
+              "type": "rule",
+              "color": "#c9ced6",
+              "strokeDash": [
+                4,
+                4
+              ]
+            },
+            "encoding": {
+              "y": {
+                "field": "r",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.country_code == 'RUS'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.2,
+              "color": "#8b929d"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1960,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Men per 100 women",
+                  "tickCount": 5,
+                  "format": ",d"
+                },
+                "scale": {
+                  "zero": true,
+                  "nice": true
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Men per 100 women",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.country_code == 'QAT'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.8,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1960,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Men per 100 women",
+                  "tickCount": 5,
+                  "format": ",d"
+                },
+                "scale": {
+                  "zero": true,
+                  "nice": true
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Men per 100 women",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last && datum.country_code == 'QAT'"
+              },
+              {
+                "calculate": "'Qatar'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#111827",
+              "align": "left",
+              "dx": 5,
+              "dy": 4
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1960,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Men per 100 women",
+                  "tickCount": 5,
+                  "format": ",d"
+                },
+                "scale": {
+                  "zero": true,
+                  "nice": true
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last && datum.country_code == 'RUS'"
+              },
+              {
+                "calculate": "'Russia'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#6b7280",
+              "align": "left",
+              "dx": 5,
+              "dy": 14
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1960,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Men per 100 women",
+                  "tickCount": 5,
+                  "format": ",d"
+                },
+                "scale": {
+                  "zero": true,
+                  "nice": true
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "fewest-men",
+      "title": "Seven of the ten places with the fewest men were once Soviet",
+      "description": "Men per 100 women in 2025, the ten lowest of 217 countries and territories. Hong Kong is lowest at 82. Moldova, Latvia, Russia, Armenia, Ukraine, Belarus and Georgia, all once in the Soviet Union, have 85 to 87.",
+      "resources": [
+        "gender-ratio"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "isValid(datum.men_per_100_women) && datum.men_per_100_women !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.men_per_100_women)/1",
+            "as": "v"
+          },
+          {
+            "filter": "datum.yr == 2025"
+          },
+          {
+            "window": [
+              {
+                "op": "rank",
+                "as": "rk"
+              }
+            ],
+            "sort": [
+              {
+                "field": "v",
+                "order": "ascending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rk <= 10"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "ascending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 170,
+                  "labelColor": "#111827",
+                  "labelExpr": "{'Congo, Dem. Rep.':'DR Congo','Russian Federation':'Russia','Korea, Rep.':'South Korea','Hong Kong SAR, China':'Hong Kong','Macao SAR, China':'Macao','St. Martin (French part)':'Saint-Martin (French)','Iran, Islamic Rep.':'Iran','Viet Nam':'Vietnam','Yemen, Rep.':'Yemen','Egypt, Arab Rep.':'Egypt','United Arab Emirates':'UAE'}[datum.label] || datum.label"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    100
+                  ]
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "indexof(['Moldova','Latvia','Russian Federation','Armenia','Ukraine','Belarus','Georgia'], datum.country) >= 0",
+                  "value": "#111827"
+                },
+                "value": "#c9ced6"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Men per 100 women in 2025",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 13,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "ascending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 170,
+                  "labelColor": "#111827",
+                  "labelExpr": "{'Congo, Dem. Rep.':'DR Congo','Russian Federation':'Russia','Korea, Rep.':'South Korea','Hong Kong SAR, China':'Hong Kong','Macao SAR, China':'Macao','St. Martin (French part)':'Saint-Martin (French)','Iran, Islamic Rep.':'Iran','Viet Nam':'Vietnam','Yemen, Rep.':'Yemen','Egypt, Arab Rep.':'Egypt','United Arab Emirates':'UAE'}[datum.label] || datum.label"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    100
+                  ]
+                }
+              },
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ",.0f"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

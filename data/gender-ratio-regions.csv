@@ -1,0 +1,3169 @@
+region_code,region,year,male_percent,female_percent,men_per_100_women
+AFE,Africa Eastern and Southern,1960,49.52,50.48,98.1
+AFE,Africa Eastern and Southern,1961,49.52,50.48,98.1
+AFE,Africa Eastern and Southern,1962,49.51,50.49,98.1
+AFE,Africa Eastern and Southern,1963,49.51,50.49,98.0
+AFE,Africa Eastern and Southern,1964,49.5,50.5,98.0
+AFE,Africa Eastern and Southern,1965,49.49,50.51,98.0
+AFE,Africa Eastern and Southern,1966,49.49,50.51,98.0
+AFE,Africa Eastern and Southern,1967,49.48,50.52,97.9
+AFE,Africa Eastern and Southern,1968,49.48,50.52,97.9
+AFE,Africa Eastern and Southern,1969,49.48,50.52,97.9
+AFE,Africa Eastern and Southern,1970,49.47,50.53,97.9
+AFE,Africa Eastern and Southern,1971,49.47,50.53,97.9
+AFE,Africa Eastern and Southern,1972,49.47,50.53,97.9
+AFE,Africa Eastern and Southern,1973,49.47,50.53,97.9
+AFE,Africa Eastern and Southern,1974,49.48,50.52,97.9
+AFE,Africa Eastern and Southern,1975,49.48,50.52,97.9
+AFE,Africa Eastern and Southern,1976,49.48,50.52,97.9
+AFE,Africa Eastern and Southern,1977,49.47,50.53,97.9
+AFE,Africa Eastern and Southern,1978,49.46,50.54,97.9
+AFE,Africa Eastern and Southern,1979,49.45,50.55,97.8
+AFE,Africa Eastern and Southern,1980,49.47,50.53,97.9
+AFE,Africa Eastern and Southern,1981,49.49,50.51,98.0
+AFE,Africa Eastern and Southern,1982,49.49,50.51,98.0
+AFE,Africa Eastern and Southern,1983,49.49,50.51,98.0
+AFE,Africa Eastern and Southern,1984,49.49,50.51,98.0
+AFE,Africa Eastern and Southern,1985,49.49,50.51,98.0
+AFE,Africa Eastern and Southern,1986,49.51,50.49,98.1
+AFE,Africa Eastern and Southern,1987,49.53,50.47,98.2
+AFE,Africa Eastern and Southern,1988,49.55,50.45,98.2
+AFE,Africa Eastern and Southern,1989,49.56,50.44,98.2
+AFE,Africa Eastern and Southern,1990,49.56,50.44,98.3
+AFE,Africa Eastern and Southern,1991,49.57,50.43,98.3
+AFE,Africa Eastern and Southern,1992,49.52,50.48,98.1
+AFE,Africa Eastern and Southern,1993,49.57,50.43,98.3
+AFE,Africa Eastern and Southern,1994,49.53,50.47,98.1
+AFE,Africa Eastern and Southern,1995,49.36,50.64,97.5
+AFE,Africa Eastern and Southern,1996,49.23,50.77,97.0
+AFE,Africa Eastern and Southern,1997,49.15,50.85,96.7
+AFE,Africa Eastern and Southern,1998,49.16,50.84,96.7
+AFE,Africa Eastern and Southern,1999,49.16,50.84,96.7
+AFE,Africa Eastern and Southern,2000,49.17,50.83,96.7
+AFE,Africa Eastern and Southern,2001,49.18,50.82,96.8
+AFE,Africa Eastern and Southern,2002,49.2,50.8,96.8
+AFE,Africa Eastern and Southern,2003,49.21,50.79,96.9
+AFE,Africa Eastern and Southern,2004,49.23,50.77,97.0
+AFE,Africa Eastern and Southern,2005,49.25,50.75,97.1
+AFE,Africa Eastern and Southern,2006,49.27,50.73,97.1
+AFE,Africa Eastern and Southern,2007,49.29,50.71,97.2
+AFE,Africa Eastern and Southern,2008,49.31,50.69,97.3
+AFE,Africa Eastern and Southern,2009,49.33,50.67,97.3
+AFE,Africa Eastern and Southern,2010,49.34,50.66,97.4
+AFE,Africa Eastern and Southern,2011,49.36,50.64,97.5
+AFE,Africa Eastern and Southern,2012,49.37,50.63,97.5
+AFE,Africa Eastern and Southern,2013,49.39,50.61,97.6
+AFE,Africa Eastern and Southern,2014,49.41,50.59,97.7
+AFE,Africa Eastern and Southern,2015,49.43,50.57,97.8
+AFE,Africa Eastern and Southern,2016,49.45,50.55,97.8
+AFE,Africa Eastern and Southern,2017,49.45,50.55,97.8
+AFE,Africa Eastern and Southern,2018,49.46,50.54,97.9
+AFE,Africa Eastern and Southern,2019,49.47,50.53,97.9
+AFE,Africa Eastern and Southern,2020,49.47,50.53,97.9
+AFE,Africa Eastern and Southern,2021,49.48,50.52,97.9
+AFE,Africa Eastern and Southern,2022,49.49,50.51,98.0
+AFE,Africa Eastern and Southern,2023,49.5,50.5,98.0
+AFE,Africa Eastern and Southern,2024,49.5,50.5,98.0
+AFE,Africa Eastern and Southern,2025,49.51,50.49,98.1
+AFW,Africa Western and Central,1960,49.63,50.37,98.5
+AFW,Africa Western and Central,1961,49.6,50.4,98.4
+AFW,Africa Western and Central,1962,49.58,50.42,98.3
+AFW,Africa Western and Central,1963,49.56,50.44,98.3
+AFW,Africa Western and Central,1964,49.55,50.45,98.2
+AFW,Africa Western and Central,1965,49.53,50.47,98.1
+AFW,Africa Western and Central,1966,49.52,50.48,98.1
+AFW,Africa Western and Central,1967,49.51,50.49,98.1
+AFW,Africa Western and Central,1968,49.5,50.5,98.0
+AFW,Africa Western and Central,1969,49.49,50.51,98.0
+AFW,Africa Western and Central,1970,49.49,50.51,98.0
+AFW,Africa Western and Central,1971,49.5,50.5,98.0
+AFW,Africa Western and Central,1972,49.51,50.49,98.1
+AFW,Africa Western and Central,1973,49.52,50.48,98.1
+AFW,Africa Western and Central,1974,49.53,50.47,98.1
+AFW,Africa Western and Central,1975,49.54,50.46,98.2
+AFW,Africa Western and Central,1976,49.54,50.46,98.2
+AFW,Africa Western and Central,1977,49.55,50.45,98.2
+AFW,Africa Western and Central,1978,49.55,50.45,98.2
+AFW,Africa Western and Central,1979,49.55,50.45,98.2
+AFW,Africa Western and Central,1980,49.56,50.44,98.3
+AFW,Africa Western and Central,1981,49.57,50.43,98.3
+AFW,Africa Western and Central,1982,49.58,50.42,98.3
+AFW,Africa Western and Central,1983,49.59,50.41,98.4
+AFW,Africa Western and Central,1984,49.6,50.4,98.4
+AFW,Africa Western and Central,1985,49.62,50.38,98.5
+AFW,Africa Western and Central,1986,49.64,50.36,98.6
+AFW,Africa Western and Central,1987,49.66,50.34,98.7
+AFW,Africa Western and Central,1988,49.68,50.32,98.7
+AFW,Africa Western and Central,1989,49.71,50.29,98.8
+AFW,Africa Western and Central,1990,49.73,50.27,98.9
+AFW,Africa Western and Central,1991,49.75,50.25,99.0
+AFW,Africa Western and Central,1992,49.77,50.23,99.1
+AFW,Africa Western and Central,1993,49.78,50.22,99.1
+AFW,Africa Western and Central,1994,49.79,50.21,99.2
+AFW,Africa Western and Central,1995,49.81,50.19,99.3
+AFW,Africa Western and Central,1996,49.83,50.17,99.3
+AFW,Africa Western and Central,1997,49.85,50.15,99.4
+AFW,Africa Western and Central,1998,49.86,50.14,99.4
+AFW,Africa Western and Central,1999,49.88,50.12,99.5
+AFW,Africa Western and Central,2000,49.9,50.1,99.6
+AFW,Africa Western and Central,2001,49.92,50.08,99.7
+AFW,Africa Western and Central,2002,49.94,50.06,99.8
+AFW,Africa Western and Central,2003,49.97,50.03,99.9
+AFW,Africa Western and Central,2004,50.0,50.0,100.0
+AFW,Africa Western and Central,2005,50.02,49.98,100.1
+AFW,Africa Western and Central,2006,50.04,49.96,100.2
+AFW,Africa Western and Central,2007,50.05,49.95,100.2
+AFW,Africa Western and Central,2008,50.08,49.92,100.3
+AFW,Africa Western and Central,2009,50.1,49.9,100.4
+AFW,Africa Western and Central,2010,50.12,49.88,100.5
+AFW,Africa Western and Central,2011,50.15,49.85,100.6
+AFW,Africa Western and Central,2012,50.18,49.82,100.7
+AFW,Africa Western and Central,2013,50.21,49.79,100.8
+AFW,Africa Western and Central,2014,50.23,49.77,100.9
+AFW,Africa Western and Central,2015,50.25,49.75,101.0
+AFW,Africa Western and Central,2016,50.26,49.74,101.1
+AFW,Africa Western and Central,2017,50.28,49.72,101.1
+AFW,Africa Western and Central,2018,50.29,49.71,101.2
+AFW,Africa Western and Central,2019,50.3,49.7,101.2
+AFW,Africa Western and Central,2020,50.31,49.69,101.3
+AFW,Africa Western and Central,2021,50.32,49.68,101.3
+AFW,Africa Western and Central,2022,50.33,49.67,101.3
+AFW,Africa Western and Central,2023,50.33,49.67,101.3
+AFW,Africa Western and Central,2024,50.33,49.67,101.3
+AFW,Africa Western and Central,2025,50.34,49.66,101.4
+ARB,Arab World,1960,50.24,49.76,101.0
+ARB,Arab World,1961,50.25,49.75,101.0
+ARB,Arab World,1962,50.28,49.72,101.1
+ARB,Arab World,1963,50.31,49.69,101.2
+ARB,Arab World,1964,50.35,49.65,101.4
+ARB,Arab World,1965,50.39,49.61,101.6
+ARB,Arab World,1966,50.41,49.59,101.7
+ARB,Arab World,1967,50.41,49.59,101.7
+ARB,Arab World,1968,50.42,49.58,101.7
+ARB,Arab World,1969,50.43,49.57,101.7
+ARB,Arab World,1970,50.44,49.56,101.8
+ARB,Arab World,1971,50.46,49.54,101.9
+ARB,Arab World,1972,50.48,49.52,101.9
+ARB,Arab World,1973,50.49,49.51,102.0
+ARB,Arab World,1974,50.51,49.49,102.1
+ARB,Arab World,1975,50.54,49.46,102.2
+ARB,Arab World,1976,50.58,49.42,102.4
+ARB,Arab World,1977,50.63,49.37,102.5
+ARB,Arab World,1978,50.68,49.32,102.7
+ARB,Arab World,1979,50.73,49.27,103.0
+ARB,Arab World,1980,50.78,49.22,103.2
+ARB,Arab World,1981,50.82,49.18,103.3
+ARB,Arab World,1982,50.85,49.15,103.5
+ARB,Arab World,1983,50.89,49.11,103.6
+ARB,Arab World,1984,50.91,49.09,103.7
+ARB,Arab World,1985,50.92,49.08,103.8
+ARB,Arab World,1986,50.94,49.06,103.8
+ARB,Arab World,1987,50.95,49.05,103.9
+ARB,Arab World,1988,50.97,49.03,104.0
+ARB,Arab World,1989,50.98,49.02,104.0
+ARB,Arab World,1990,51.0,49.0,104.1
+ARB,Arab World,1991,51.03,48.97,104.2
+ARB,Arab World,1992,51.06,48.94,104.3
+ARB,Arab World,1993,51.08,48.92,104.4
+ARB,Arab World,1994,51.09,48.91,104.5
+ARB,Arab World,1995,51.1,48.9,104.5
+ARB,Arab World,1996,51.11,48.89,104.6
+ARB,Arab World,1997,51.13,48.87,104.6
+ARB,Arab World,1998,51.14,48.86,104.7
+ARB,Arab World,1999,51.15,48.85,104.7
+ARB,Arab World,2000,51.19,48.81,104.9
+ARB,Arab World,2001,51.25,48.75,105.1
+ARB,Arab World,2002,51.31,48.69,105.4
+ARB,Arab World,2003,51.36,48.64,105.6
+ARB,Arab World,2004,51.41,48.59,105.8
+ARB,Arab World,2005,51.45,48.55,106.0
+ARB,Arab World,2006,51.52,48.48,106.3
+ARB,Arab World,2007,51.59,48.41,106.6
+ARB,Arab World,2008,51.66,48.34,106.9
+ARB,Arab World,2009,51.71,48.29,107.1
+ARB,Arab World,2010,51.7,48.3,107.0
+ARB,Arab World,2011,51.75,48.25,107.3
+ARB,Arab World,2012,51.82,48.18,107.6
+ARB,Arab World,2013,51.89,48.11,107.9
+ARB,Arab World,2014,51.94,48.06,108.1
+ARB,Arab World,2015,52.01,47.99,108.4
+ARB,Arab World,2016,52.04,47.96,108.5
+ARB,Arab World,2017,52.0,48.0,108.3
+ARB,Arab World,2018,51.9,48.1,107.9
+ARB,Arab World,2019,51.82,48.18,107.5
+ARB,Arab World,2020,51.76,48.24,107.3
+ARB,Arab World,2021,51.69,48.31,107.0
+ARB,Arab World,2022,51.72,48.28,107.1
+ARB,Arab World,2023,51.75,48.25,107.2
+ARB,Arab World,2024,51.76,48.24,107.3
+ARB,Arab World,2025,51.76,48.24,107.3
+CSS,Caribbean small states,1960,49.36,50.64,97.5
+CSS,Caribbean small states,1961,49.42,50.58,97.7
+CSS,Caribbean small states,1962,49.45,50.55,97.8
+CSS,Caribbean small states,1963,49.5,50.5,98.0
+CSS,Caribbean small states,1964,49.53,50.47,98.2
+CSS,Caribbean small states,1965,49.54,50.46,98.2
+CSS,Caribbean small states,1966,49.54,50.46,98.2
+CSS,Caribbean small states,1967,49.53,50.47,98.2
+CSS,Caribbean small states,1968,49.53,50.47,98.1
+CSS,Caribbean small states,1969,49.52,50.48,98.1
+CSS,Caribbean small states,1970,49.54,50.46,98.2
+CSS,Caribbean small states,1971,49.58,50.42,98.3
+CSS,Caribbean small states,1972,49.6,50.4,98.4
+CSS,Caribbean small states,1973,49.61,50.39,98.4
+CSS,Caribbean small states,1974,49.61,50.39,98.5
+CSS,Caribbean small states,1975,49.62,50.38,98.5
+CSS,Caribbean small states,1976,49.63,50.37,98.5
+CSS,Caribbean small states,1977,49.64,50.36,98.6
+CSS,Caribbean small states,1978,49.65,50.35,98.6
+CSS,Caribbean small states,1979,49.66,50.34,98.6
+CSS,Caribbean small states,1980,49.66,50.34,98.6
+CSS,Caribbean small states,1981,49.66,50.34,98.6
+CSS,Caribbean small states,1982,49.65,50.35,98.6
+CSS,Caribbean small states,1983,49.65,50.35,98.6
+CSS,Caribbean small states,1984,49.65,50.35,98.6
+CSS,Caribbean small states,1985,49.64,50.36,98.6
+CSS,Caribbean small states,1986,49.64,50.36,98.6
+CSS,Caribbean small states,1987,49.64,50.36,98.6
+CSS,Caribbean small states,1988,49.63,50.37,98.5
+CSS,Caribbean small states,1989,49.63,50.37,98.5
+CSS,Caribbean small states,1990,49.63,50.37,98.5
+CSS,Caribbean small states,1991,49.64,50.36,98.6
+CSS,Caribbean small states,1992,49.64,50.36,98.6
+CSS,Caribbean small states,1993,49.64,50.36,98.6
+CSS,Caribbean small states,1994,49.64,50.36,98.6
+CSS,Caribbean small states,1995,49.65,50.35,98.6
+CSS,Caribbean small states,1996,49.66,50.34,98.7
+CSS,Caribbean small states,1997,49.68,50.32,98.7
+CSS,Caribbean small states,1998,49.7,50.3,98.8
+CSS,Caribbean small states,1999,49.71,50.29,98.9
+CSS,Caribbean small states,2000,49.73,50.27,98.9
+CSS,Caribbean small states,2001,49.75,50.25,99.0
+CSS,Caribbean small states,2002,49.76,50.24,99.0
+CSS,Caribbean small states,2003,49.75,50.25,99.0
+CSS,Caribbean small states,2004,49.74,50.26,99.0
+CSS,Caribbean small states,2005,49.72,50.28,98.9
+CSS,Caribbean small states,2006,49.69,50.31,98.8
+CSS,Caribbean small states,2007,49.66,50.34,98.7
+CSS,Caribbean small states,2008,49.64,50.36,98.6
+CSS,Caribbean small states,2009,49.61,50.39,98.5
+CSS,Caribbean small states,2010,49.59,50.41,98.4
+CSS,Caribbean small states,2011,49.57,50.43,98.3
+CSS,Caribbean small states,2012,49.54,50.46,98.2
+CSS,Caribbean small states,2013,49.49,50.51,98.0
+CSS,Caribbean small states,2014,49.45,50.55,97.8
+CSS,Caribbean small states,2015,49.4,50.6,97.6
+CSS,Caribbean small states,2016,49.36,50.64,97.5
+CSS,Caribbean small states,2017,49.32,50.68,97.3
+CSS,Caribbean small states,2018,49.4,50.6,97.6
+CSS,Caribbean small states,2019,49.41,50.59,97.7
+CSS,Caribbean small states,2020,49.31,50.69,97.3
+CSS,Caribbean small states,2021,49.27,50.73,97.1
+CSS,Caribbean small states,2022,49.26,50.74,97.1
+CSS,Caribbean small states,2023,49.25,50.75,97.0
+CSS,Caribbean small states,2024,49.22,50.78,96.9
+CSS,Caribbean small states,2025,49.2,50.8,96.8
+CEB,Central Europe and the Baltics,1960,48.27,51.73,93.3
+CEB,Central Europe and the Baltics,1961,48.3,51.7,93.4
+CEB,Central Europe and the Baltics,1962,48.34,51.66,93.6
+CEB,Central Europe and the Baltics,1963,48.37,51.63,93.7
+CEB,Central Europe and the Baltics,1964,48.4,51.6,93.8
+CEB,Central Europe and the Baltics,1965,48.43,51.57,93.9
+CEB,Central Europe and the Baltics,1966,48.46,51.54,94.0
+CEB,Central Europe and the Baltics,1967,48.48,51.52,94.1
+CEB,Central Europe and the Baltics,1968,48.5,51.5,94.2
+CEB,Central Europe and the Baltics,1969,48.5,51.5,94.2
+CEB,Central Europe and the Baltics,1970,48.51,51.49,94.2
+CEB,Central Europe and the Baltics,1971,48.51,51.49,94.2
+CEB,Central Europe and the Baltics,1972,48.51,51.49,94.2
+CEB,Central Europe and the Baltics,1973,48.51,51.49,94.2
+CEB,Central Europe and the Baltics,1974,48.52,51.48,94.2
+CEB,Central Europe and the Baltics,1975,48.52,51.48,94.2
+CEB,Central Europe and the Baltics,1976,48.52,51.48,94.2
+CEB,Central Europe and the Baltics,1977,48.52,51.48,94.2
+CEB,Central Europe and the Baltics,1978,48.53,51.47,94.3
+CEB,Central Europe and the Baltics,1979,48.53,51.47,94.3
+CEB,Central Europe and the Baltics,1980,48.54,51.46,94.3
+CEB,Central Europe and the Baltics,1981,48.54,51.46,94.3
+CEB,Central Europe and the Baltics,1982,48.54,51.46,94.3
+CEB,Central Europe and the Baltics,1983,48.55,51.45,94.4
+CEB,Central Europe and the Baltics,1984,48.55,51.45,94.3
+CEB,Central Europe and the Baltics,1985,48.54,51.46,94.3
+CEB,Central Europe and the Baltics,1986,48.53,51.47,94.3
+CEB,Central Europe and the Baltics,1987,48.52,51.48,94.3
+CEB,Central Europe and the Baltics,1988,48.51,51.49,94.2
+CEB,Central Europe and the Baltics,1989,48.49,51.51,94.2
+CEB,Central Europe and the Baltics,1990,48.47,51.53,94.1
+CEB,Central Europe and the Baltics,1991,48.45,51.55,94.0
+CEB,Central Europe and the Baltics,1992,48.43,51.57,93.9
+CEB,Central Europe and the Baltics,1993,48.4,51.6,93.8
+CEB,Central Europe and the Baltics,1994,48.37,51.63,93.7
+CEB,Central Europe and the Baltics,1995,48.34,51.66,93.6
+CEB,Central Europe and the Baltics,1996,48.32,51.68,93.5
+CEB,Central Europe and the Baltics,1997,48.29,51.71,93.4
+CEB,Central Europe and the Baltics,1998,48.26,51.74,93.3
+CEB,Central Europe and the Baltics,1999,48.23,51.77,93.2
+CEB,Central Europe and the Baltics,2000,48.2,51.8,93.1
+CEB,Central Europe and the Baltics,2001,48.18,51.82,93.0
+CEB,Central Europe and the Baltics,2002,48.16,51.84,92.9
+CEB,Central Europe and the Baltics,2003,48.16,51.84,92.9
+CEB,Central Europe and the Baltics,2004,48.16,51.84,92.9
+CEB,Central Europe and the Baltics,2005,48.17,51.83,92.9
+CEB,Central Europe and the Baltics,2006,48.17,51.83,92.9
+CEB,Central Europe and the Baltics,2007,48.17,51.83,92.9
+CEB,Central Europe and the Baltics,2008,48.17,51.83,93.0
+CEB,Central Europe and the Baltics,2009,48.14,51.86,92.8
+CEB,Central Europe and the Baltics,2010,48.16,51.84,92.9
+CEB,Central Europe and the Baltics,2011,48.25,51.75,93.2
+CEB,Central Europe and the Baltics,2012,48.29,51.71,93.4
+CEB,Central Europe and the Baltics,2013,48.31,51.69,93.5
+CEB,Central Europe and the Baltics,2014,48.32,51.68,93.5
+CEB,Central Europe and the Baltics,2015,48.34,51.66,93.6
+CEB,Central Europe and the Baltics,2016,48.36,51.64,93.6
+CEB,Central Europe and the Baltics,2017,48.38,51.62,93.7
+CEB,Central Europe and the Baltics,2018,48.41,51.59,93.8
+CEB,Central Europe and the Baltics,2019,48.44,51.56,93.9
+CEB,Central Europe and the Baltics,2020,48.46,51.54,94.0
+CEB,Central Europe and the Baltics,2021,48.45,51.55,94.0
+CEB,Central Europe and the Baltics,2022,48.45,51.55,94.0
+CEB,Central Europe and the Baltics,2023,48.46,51.54,94.0
+CEB,Central Europe and the Baltics,2024,48.46,51.54,94.0
+CEB,Central Europe and the Baltics,2025,48.46,51.54,94.0
+EAR,Early-demographic dividend,1960,51.07,48.93,104.4
+EAR,Early-demographic dividend,1961,51.07,48.93,104.4
+EAR,Early-demographic dividend,1962,51.08,48.92,104.4
+EAR,Early-demographic dividend,1963,51.08,48.92,104.4
+EAR,Early-demographic dividend,1964,51.08,48.92,104.4
+EAR,Early-demographic dividend,1965,51.07,48.93,104.4
+EAR,Early-demographic dividend,1966,51.06,48.94,104.3
+EAR,Early-demographic dividend,1967,51.05,48.95,104.3
+EAR,Early-demographic dividend,1968,51.05,48.95,104.3
+EAR,Early-demographic dividend,1969,51.03,48.97,104.2
+EAR,Early-demographic dividend,1970,51.03,48.97,104.2
+EAR,Early-demographic dividend,1971,51.01,48.99,104.1
+EAR,Early-demographic dividend,1972,51.0,49.0,104.1
+EAR,Early-demographic dividend,1973,51.0,49.0,104.1
+EAR,Early-demographic dividend,1974,51.0,49.0,104.1
+EAR,Early-demographic dividend,1975,51.0,49.0,104.1
+EAR,Early-demographic dividend,1976,51.01,48.99,104.1
+EAR,Early-demographic dividend,1977,51.01,48.99,104.1
+EAR,Early-demographic dividend,1978,51.0,49.0,104.1
+EAR,Early-demographic dividend,1979,51.0,49.0,104.1
+EAR,Early-demographic dividend,1980,51.0,49.0,104.1
+EAR,Early-demographic dividend,1981,51.01,48.99,104.1
+EAR,Early-demographic dividend,1982,51.01,48.99,104.1
+EAR,Early-demographic dividend,1983,51.0,49.0,104.1
+EAR,Early-demographic dividend,1984,50.99,49.01,104.1
+EAR,Early-demographic dividend,1985,50.98,49.02,104.0
+EAR,Early-demographic dividend,1986,50.97,49.03,104.0
+EAR,Early-demographic dividend,1987,50.96,49.04,103.9
+EAR,Early-demographic dividend,1988,50.96,49.04,103.9
+EAR,Early-demographic dividend,1989,50.95,49.05,103.9
+EAR,Early-demographic dividend,1990,50.95,49.05,103.9
+EAR,Early-demographic dividend,1991,50.95,49.05,103.9
+EAR,Early-demographic dividend,1992,50.94,49.06,103.8
+EAR,Early-demographic dividend,1993,50.94,49.06,103.8
+EAR,Early-demographic dividend,1994,50.93,49.07,103.8
+EAR,Early-demographic dividend,1995,50.9,49.1,103.7
+EAR,Early-demographic dividend,1996,50.88,49.12,103.6
+EAR,Early-demographic dividend,1997,50.87,49.13,103.5
+EAR,Early-demographic dividend,1998,50.87,49.13,103.5
+EAR,Early-demographic dividend,1999,50.87,49.13,103.5
+EAR,Early-demographic dividend,2000,50.88,49.12,103.6
+EAR,Early-demographic dividend,2001,50.88,49.12,103.6
+EAR,Early-demographic dividend,2002,50.88,49.12,103.6
+EAR,Early-demographic dividend,2003,50.88,49.12,103.6
+EAR,Early-demographic dividend,2004,50.89,49.11,103.6
+EAR,Early-demographic dividend,2005,50.89,49.11,103.6
+EAR,Early-demographic dividend,2006,50.9,49.1,103.6
+EAR,Early-demographic dividend,2007,50.89,49.11,103.6
+EAR,Early-demographic dividend,2008,50.89,49.11,103.6
+EAR,Early-demographic dividend,2009,50.88,49.12,103.6
+EAR,Early-demographic dividend,2010,50.87,49.13,103.5
+EAR,Early-demographic dividend,2011,50.87,49.13,103.5
+EAR,Early-demographic dividend,2012,50.86,49.14,103.5
+EAR,Early-demographic dividend,2013,50.86,49.14,103.5
+EAR,Early-demographic dividend,2014,50.85,49.15,103.5
+EAR,Early-demographic dividend,2015,50.85,49.15,103.4
+EAR,Early-demographic dividend,2016,50.83,49.17,103.4
+EAR,Early-demographic dividend,2017,50.81,49.19,103.3
+EAR,Early-demographic dividend,2018,50.79,49.21,103.2
+EAR,Early-demographic dividend,2019,50.78,49.22,103.2
+EAR,Early-demographic dividend,2020,50.77,49.23,103.1
+EAR,Early-demographic dividend,2021,50.75,49.25,103.0
+EAR,Early-demographic dividend,2022,50.74,49.26,103.0
+EAR,Early-demographic dividend,2023,50.72,49.28,102.9
+EAR,Early-demographic dividend,2024,50.71,49.29,102.9
+EAR,Early-demographic dividend,2025,50.69,49.31,102.8
+EAS,East Asia & Pacific,1960,50.58,49.42,102.3
+EAS,East Asia & Pacific,1961,50.55,49.45,102.2
+EAS,East Asia & Pacific,1962,50.54,49.46,102.2
+EAS,East Asia & Pacific,1963,50.54,49.46,102.2
+EAS,East Asia & Pacific,1964,50.54,49.46,102.2
+EAS,East Asia & Pacific,1965,50.53,49.47,102.1
+EAS,East Asia & Pacific,1966,50.53,49.47,102.1
+EAS,East Asia & Pacific,1967,50.53,49.47,102.1
+EAS,East Asia & Pacific,1968,50.52,49.48,102.1
+EAS,East Asia & Pacific,1969,50.52,49.48,102.1
+EAS,East Asia & Pacific,1970,50.52,49.48,102.1
+EAS,East Asia & Pacific,1971,50.53,49.47,102.1
+EAS,East Asia & Pacific,1972,50.53,49.47,102.2
+EAS,East Asia & Pacific,1973,50.53,49.47,102.2
+EAS,East Asia & Pacific,1974,50.53,49.47,102.2
+EAS,East Asia & Pacific,1975,50.53,49.47,102.1
+EAS,East Asia & Pacific,1976,50.52,49.48,102.1
+EAS,East Asia & Pacific,1977,50.52,49.48,102.1
+EAS,East Asia & Pacific,1978,50.51,49.49,102.1
+EAS,East Asia & Pacific,1979,50.51,49.49,102.1
+EAS,East Asia & Pacific,1980,50.51,49.49,102.1
+EAS,East Asia & Pacific,1981,50.51,49.49,102.0
+EAS,East Asia & Pacific,1982,50.51,49.49,102.0
+EAS,East Asia & Pacific,1983,50.5,49.5,102.0
+EAS,East Asia & Pacific,1984,50.5,49.5,102.0
+EAS,East Asia & Pacific,1985,50.51,49.49,102.0
+EAS,East Asia & Pacific,1986,50.51,49.49,102.1
+EAS,East Asia & Pacific,1987,50.52,49.48,102.1
+EAS,East Asia & Pacific,1988,50.53,49.47,102.1
+EAS,East Asia & Pacific,1989,50.54,49.46,102.2
+EAS,East Asia & Pacific,1990,50.55,49.45,102.2
+EAS,East Asia & Pacific,1991,50.57,49.43,102.3
+EAS,East Asia & Pacific,1992,50.57,49.43,102.3
+EAS,East Asia & Pacific,1993,50.58,49.42,102.4
+EAS,East Asia & Pacific,1994,50.59,49.41,102.4
+EAS,East Asia & Pacific,1995,50.59,49.41,102.4
+EAS,East Asia & Pacific,1996,50.6,49.4,102.4
+EAS,East Asia & Pacific,1997,50.6,49.4,102.4
+EAS,East Asia & Pacific,1998,50.61,49.39,102.5
+EAS,East Asia & Pacific,1999,50.61,49.39,102.5
+EAS,East Asia & Pacific,2000,50.62,49.38,102.5
+EAS,East Asia & Pacific,2001,50.62,49.38,102.5
+EAS,East Asia & Pacific,2002,50.62,49.38,102.5
+EAS,East Asia & Pacific,2003,50.62,49.38,102.5
+EAS,East Asia & Pacific,2004,50.62,49.38,102.5
+EAS,East Asia & Pacific,2005,50.62,49.38,102.5
+EAS,East Asia & Pacific,2006,50.62,49.38,102.5
+EAS,East Asia & Pacific,2007,50.62,49.38,102.5
+EAS,East Asia & Pacific,2008,50.62,49.38,102.5
+EAS,East Asia & Pacific,2009,50.62,49.38,102.5
+EAS,East Asia & Pacific,2010,50.62,49.38,102.5
+EAS,East Asia & Pacific,2011,50.62,49.38,102.5
+EAS,East Asia & Pacific,2012,50.62,49.38,102.5
+EAS,East Asia & Pacific,2013,50.62,49.38,102.5
+EAS,East Asia & Pacific,2014,50.61,49.39,102.5
+EAS,East Asia & Pacific,2015,50.61,49.39,102.5
+EAS,East Asia & Pacific,2016,50.6,49.4,102.4
+EAS,East Asia & Pacific,2017,50.59,49.41,102.4
+EAS,East Asia & Pacific,2018,50.57,49.43,102.3
+EAS,East Asia & Pacific,2019,50.55,49.45,102.2
+EAS,East Asia & Pacific,2020,50.53,49.47,102.2
+EAS,East Asia & Pacific,2021,50.51,49.49,102.1
+EAS,East Asia & Pacific,2022,50.49,49.51,102.0
+EAS,East Asia & Pacific,2023,50.46,49.54,101.9
+EAS,East Asia & Pacific,2024,50.43,49.57,101.7
+EAS,East Asia & Pacific,2025,50.41,49.59,101.6
+TEA,East Asia & Pacific (IDA & IBRD countries),1960,50.84,49.16,103.4
+TEA,East Asia & Pacific (IDA & IBRD countries),1961,50.81,49.19,103.3
+TEA,East Asia & Pacific (IDA & IBRD countries),1962,50.78,49.22,103.2
+TEA,East Asia & Pacific (IDA & IBRD countries),1963,50.76,49.24,103.1
+TEA,East Asia & Pacific (IDA & IBRD countries),1964,50.75,49.25,103.0
+TEA,East Asia & Pacific (IDA & IBRD countries),1965,50.73,49.27,103.0
+TEA,East Asia & Pacific (IDA & IBRD countries),1966,50.71,49.29,102.9
+TEA,East Asia & Pacific (IDA & IBRD countries),1967,50.7,49.3,102.8
+TEA,East Asia & Pacific (IDA & IBRD countries),1968,50.69,49.31,102.8
+TEA,East Asia & Pacific (IDA & IBRD countries),1969,50.69,49.31,102.8
+TEA,East Asia & Pacific (IDA & IBRD countries),1970,50.68,49.32,102.8
+TEA,East Asia & Pacific (IDA & IBRD countries),1971,50.68,49.32,102.7
+TEA,East Asia & Pacific (IDA & IBRD countries),1972,50.67,49.33,102.7
+TEA,East Asia & Pacific (IDA & IBRD countries),1973,50.67,49.33,102.7
+TEA,East Asia & Pacific (IDA & IBRD countries),1974,50.66,49.34,102.7
+TEA,East Asia & Pacific (IDA & IBRD countries),1975,50.65,49.35,102.6
+TEA,East Asia & Pacific (IDA & IBRD countries),1976,50.64,49.36,102.6
+TEA,East Asia & Pacific (IDA & IBRD countries),1977,50.63,49.37,102.6
+TEA,East Asia & Pacific (IDA & IBRD countries),1978,50.63,49.37,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1979,50.62,49.38,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1980,50.61,49.39,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1981,50.61,49.39,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1982,50.61,49.39,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1983,50.61,49.39,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1984,50.61,49.39,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1985,50.61,49.39,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1986,50.61,49.39,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1987,50.62,49.38,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1988,50.63,49.37,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),1989,50.64,49.36,102.6
+TEA,East Asia & Pacific (IDA & IBRD countries),1990,50.65,49.35,102.6
+TEA,East Asia & Pacific (IDA & IBRD countries),1991,50.67,49.33,102.7
+TEA,East Asia & Pacific (IDA & IBRD countries),1992,50.68,49.32,102.7
+TEA,East Asia & Pacific (IDA & IBRD countries),1993,50.69,49.31,102.8
+TEA,East Asia & Pacific (IDA & IBRD countries),1994,50.7,49.3,102.8
+TEA,East Asia & Pacific (IDA & IBRD countries),1995,50.7,49.3,102.8
+TEA,East Asia & Pacific (IDA & IBRD countries),1996,50.71,49.29,102.9
+TEA,East Asia & Pacific (IDA & IBRD countries),1997,50.71,49.29,102.9
+TEA,East Asia & Pacific (IDA & IBRD countries),1998,50.72,49.28,102.9
+TEA,East Asia & Pacific (IDA & IBRD countries),1999,50.73,49.27,103.0
+TEA,East Asia & Pacific (IDA & IBRD countries),2000,50.74,49.26,103.0
+TEA,East Asia & Pacific (IDA & IBRD countries),2001,50.74,49.26,103.0
+TEA,East Asia & Pacific (IDA & IBRD countries),2002,50.75,49.25,103.0
+TEA,East Asia & Pacific (IDA & IBRD countries),2003,50.75,49.25,103.1
+TEA,East Asia & Pacific (IDA & IBRD countries),2004,50.76,49.24,103.1
+TEA,East Asia & Pacific (IDA & IBRD countries),2005,50.76,49.24,103.1
+TEA,East Asia & Pacific (IDA & IBRD countries),2006,50.76,49.24,103.1
+TEA,East Asia & Pacific (IDA & IBRD countries),2007,50.77,49.23,103.1
+TEA,East Asia & Pacific (IDA & IBRD countries),2008,50.77,49.23,103.1
+TEA,East Asia & Pacific (IDA & IBRD countries),2009,50.77,49.23,103.1
+TEA,East Asia & Pacific (IDA & IBRD countries),2010,50.78,49.22,103.2
+TEA,East Asia & Pacific (IDA & IBRD countries),2011,50.78,49.22,103.2
+TEA,East Asia & Pacific (IDA & IBRD countries),2012,50.78,49.22,103.2
+TEA,East Asia & Pacific (IDA & IBRD countries),2013,50.79,49.21,103.2
+TEA,East Asia & Pacific (IDA & IBRD countries),2014,50.78,49.22,103.2
+TEA,East Asia & Pacific (IDA & IBRD countries),2015,50.78,49.22,103.2
+TEA,East Asia & Pacific (IDA & IBRD countries),2016,50.77,49.23,103.1
+TEA,East Asia & Pacific (IDA & IBRD countries),2017,50.76,49.24,103.1
+TEA,East Asia & Pacific (IDA & IBRD countries),2018,50.74,49.26,103.0
+TEA,East Asia & Pacific (IDA & IBRD countries),2019,50.73,49.27,102.9
+TEA,East Asia & Pacific (IDA & IBRD countries),2020,50.71,49.29,102.9
+TEA,East Asia & Pacific (IDA & IBRD countries),2021,50.68,49.32,102.8
+TEA,East Asia & Pacific (IDA & IBRD countries),2022,50.65,49.35,102.6
+TEA,East Asia & Pacific (IDA & IBRD countries),2023,50.62,49.38,102.5
+TEA,East Asia & Pacific (IDA & IBRD countries),2024,50.59,49.41,102.4
+TEA,East Asia & Pacific (IDA & IBRD countries),2025,50.56,49.44,102.3
+EAP,East Asia & Pacific (excluding high income),1960,50.77,49.23,103.1
+EAP,East Asia & Pacific (excluding high income),1961,50.73,49.27,103.0
+EAP,East Asia & Pacific (excluding high income),1962,50.71,49.29,102.9
+EAP,East Asia & Pacific (excluding high income),1963,50.7,49.3,102.8
+EAP,East Asia & Pacific (excluding high income),1964,50.68,49.32,102.8
+EAP,East Asia & Pacific (excluding high income),1965,50.67,49.33,102.7
+EAP,East Asia & Pacific (excluding high income),1966,50.65,49.35,102.6
+EAP,East Asia & Pacific (excluding high income),1967,50.64,49.36,102.6
+EAP,East Asia & Pacific (excluding high income),1968,50.64,49.36,102.6
+EAP,East Asia & Pacific (excluding high income),1969,50.63,49.37,102.6
+EAP,East Asia & Pacific (excluding high income),1970,50.63,49.37,102.6
+EAP,East Asia & Pacific (excluding high income),1971,50.63,49.37,102.5
+EAP,East Asia & Pacific (excluding high income),1972,50.63,49.37,102.5
+EAP,East Asia & Pacific (excluding high income),1973,50.62,49.38,102.5
+EAP,East Asia & Pacific (excluding high income),1974,50.62,49.38,102.5
+EAP,East Asia & Pacific (excluding high income),1975,50.61,49.39,102.5
+EAP,East Asia & Pacific (excluding high income),1976,50.6,49.4,102.4
+EAP,East Asia & Pacific (excluding high income),1977,50.59,49.41,102.4
+EAP,East Asia & Pacific (excluding high income),1978,50.59,49.41,102.4
+EAP,East Asia & Pacific (excluding high income),1979,50.58,49.42,102.3
+EAP,East Asia & Pacific (excluding high income),1980,50.58,49.42,102.3
+EAP,East Asia & Pacific (excluding high income),1981,50.57,49.43,102.3
+EAP,East Asia & Pacific (excluding high income),1982,50.57,49.43,102.3
+EAP,East Asia & Pacific (excluding high income),1983,50.57,49.43,102.3
+EAP,East Asia & Pacific (excluding high income),1984,50.57,49.43,102.3
+EAP,East Asia & Pacific (excluding high income),1985,50.58,49.42,102.3
+EAP,East Asia & Pacific (excluding high income),1986,50.58,49.42,102.3
+EAP,East Asia & Pacific (excluding high income),1987,50.59,49.41,102.4
+EAP,East Asia & Pacific (excluding high income),1988,50.6,49.4,102.4
+EAP,East Asia & Pacific (excluding high income),1989,50.61,49.39,102.5
+EAP,East Asia & Pacific (excluding high income),1990,50.62,49.38,102.5
+EAP,East Asia & Pacific (excluding high income),1991,50.64,49.36,102.6
+EAP,East Asia & Pacific (excluding high income),1992,50.65,49.35,102.6
+EAP,East Asia & Pacific (excluding high income),1993,50.66,49.34,102.7
+EAP,East Asia & Pacific (excluding high income),1994,50.67,49.33,102.7
+EAP,East Asia & Pacific (excluding high income),1995,50.67,49.33,102.7
+EAP,East Asia & Pacific (excluding high income),1996,50.68,49.32,102.8
+EAP,East Asia & Pacific (excluding high income),1997,50.69,49.31,102.8
+EAP,East Asia & Pacific (excluding high income),1998,50.69,49.31,102.8
+EAP,East Asia & Pacific (excluding high income),1999,50.7,49.3,102.8
+EAP,East Asia & Pacific (excluding high income),2000,50.71,49.29,102.9
+EAP,East Asia & Pacific (excluding high income),2001,50.72,49.28,102.9
+EAP,East Asia & Pacific (excluding high income),2002,50.72,49.28,102.9
+EAP,East Asia & Pacific (excluding high income),2003,50.73,49.27,103.0
+EAP,East Asia & Pacific (excluding high income),2004,50.73,49.27,103.0
+EAP,East Asia & Pacific (excluding high income),2005,50.74,49.26,103.0
+EAP,East Asia & Pacific (excluding high income),2006,50.74,49.26,103.0
+EAP,East Asia & Pacific (excluding high income),2007,50.74,49.26,103.0
+EAP,East Asia & Pacific (excluding high income),2008,50.74,49.26,103.0
+EAP,East Asia & Pacific (excluding high income),2009,50.75,49.25,103.0
+EAP,East Asia & Pacific (excluding high income),2010,50.75,49.25,103.1
+EAP,East Asia & Pacific (excluding high income),2011,50.76,49.24,103.1
+EAP,East Asia & Pacific (excluding high income),2012,50.76,49.24,103.1
+EAP,East Asia & Pacific (excluding high income),2013,50.76,49.24,103.1
+EAP,East Asia & Pacific (excluding high income),2014,50.76,49.24,103.1
+EAP,East Asia & Pacific (excluding high income),2015,50.76,49.24,103.1
+EAP,East Asia & Pacific (excluding high income),2016,50.75,49.25,103.1
+EAP,East Asia & Pacific (excluding high income),2017,50.74,49.26,103.0
+EAP,East Asia & Pacific (excluding high income),2018,50.72,49.28,102.9
+EAP,East Asia & Pacific (excluding high income),2019,50.71,49.29,102.9
+EAP,East Asia & Pacific (excluding high income),2020,50.69,49.31,102.8
+EAP,East Asia & Pacific (excluding high income),2021,50.66,49.34,102.7
+EAP,East Asia & Pacific (excluding high income),2022,50.64,49.36,102.6
+EAP,East Asia & Pacific (excluding high income),2023,50.61,49.39,102.5
+EAP,East Asia & Pacific (excluding high income),2024,50.58,49.42,102.3
+EAP,East Asia & Pacific (excluding high income),2025,50.55,49.45,102.2
+EMU,Euro area,1960,47.97,52.03,92.2
+EMU,Euro area,1961,48.01,51.99,92.3
+EMU,Euro area,1962,48.05,51.95,92.5
+EMU,Euro area,1963,48.09,51.91,92.6
+EMU,Euro area,1964,48.14,51.86,92.8
+EMU,Euro area,1965,48.19,51.81,93.0
+EMU,Euro area,1966,48.21,51.79,93.1
+EMU,Euro area,1967,48.22,51.78,93.1
+EMU,Euro area,1968,48.24,51.76,93.2
+EMU,Euro area,1969,48.29,51.71,93.4
+EMU,Euro area,1970,48.33,51.67,93.6
+EMU,Euro area,1971,48.37,51.63,93.7
+EMU,Euro area,1972,48.4,51.6,93.8
+EMU,Euro area,1973,48.43,51.57,93.9
+EMU,Euro area,1974,48.44,51.56,94.0
+EMU,Euro area,1975,48.44,51.56,93.9
+EMU,Euro area,1976,48.42,51.58,93.9
+EMU,Euro area,1977,48.42,51.58,93.9
+EMU,Euro area,1978,48.43,51.57,93.9
+EMU,Euro area,1979,48.44,51.56,94.0
+EMU,Euro area,1980,48.47,51.53,94.1
+EMU,Euro area,1981,48.5,51.5,94.2
+EMU,Euro area,1982,48.5,51.5,94.2
+EMU,Euro area,1983,48.5,51.5,94.2
+EMU,Euro area,1984,48.49,51.51,94.1
+EMU,Euro area,1985,48.49,51.51,94.1
+EMU,Euro area,1986,48.5,51.5,94.2
+EMU,Euro area,1987,48.53,51.47,94.3
+EMU,Euro area,1988,48.55,51.45,94.4
+EMU,Euro area,1989,48.57,51.43,94.4
+EMU,Euro area,1990,48.59,51.41,94.5
+EMU,Euro area,1991,48.61,51.39,94.6
+EMU,Euro area,1992,48.64,51.36,94.7
+EMU,Euro area,1993,48.65,51.35,94.8
+EMU,Euro area,1994,48.65,51.35,94.7
+EMU,Euro area,1995,48.65,51.35,94.7
+EMU,Euro area,1996,48.66,51.34,94.8
+EMU,Euro area,1997,48.64,51.36,94.7
+EMU,Euro area,1998,48.65,51.35,94.7
+EMU,Euro area,1999,48.67,51.33,94.8
+EMU,Euro area,2000,48.66,51.34,94.8
+EMU,Euro area,2001,48.66,51.34,94.8
+EMU,Euro area,2002,48.67,51.33,94.8
+EMU,Euro area,2003,48.68,51.32,94.8
+EMU,Euro area,2004,48.68,51.32,94.9
+EMU,Euro area,2005,48.69,51.31,94.9
+EMU,Euro area,2006,48.71,51.29,95.0
+EMU,Euro area,2007,48.74,51.26,95.1
+EMU,Euro area,2008,48.75,51.25,95.1
+EMU,Euro area,2009,48.74,51.26,95.1
+EMU,Euro area,2010,48.72,51.28,95.0
+EMU,Euro area,2011,48.72,51.28,95.0
+EMU,Euro area,2012,48.73,51.27,95.1
+EMU,Euro area,2013,48.75,51.25,95.1
+EMU,Euro area,2014,48.76,51.24,95.2
+EMU,Euro area,2015,48.8,51.2,95.3
+EMU,Euro area,2016,48.85,51.15,95.5
+EMU,Euro area,2017,48.87,51.13,95.6
+EMU,Euro area,2018,48.89,51.11,95.6
+EMU,Euro area,2019,48.91,51.09,95.7
+EMU,Euro area,2020,48.92,51.08,95.8
+EMU,Euro area,2021,48.93,51.07,95.8
+EMU,Euro area,2022,48.93,51.07,95.8
+EMU,Euro area,2023,48.94,51.06,95.8
+EMU,Euro area,2024,48.95,51.05,95.9
+EMU,Euro area,2025,48.96,51.04,95.9
+ECS,Europe & Central Asia,1960,47.4,52.6,90.1
+ECS,Europe & Central Asia,1961,47.45,52.55,90.3
+ECS,Europe & Central Asia,1962,47.51,52.49,90.5
+ECS,Europe & Central Asia,1963,47.57,52.43,90.7
+ECS,Europe & Central Asia,1964,47.62,52.38,90.9
+ECS,Europe & Central Asia,1965,47.67,52.33,91.1
+ECS,Europe & Central Asia,1966,47.7,52.3,91.2
+ECS,Europe & Central Asia,1967,47.73,52.27,91.3
+ECS,Europe & Central Asia,1968,47.76,52.24,91.4
+ECS,Europe & Central Asia,1969,47.8,52.2,91.6
+ECS,Europe & Central Asia,1970,47.81,52.19,91.6
+ECS,Europe & Central Asia,1971,47.84,52.16,91.7
+ECS,Europe & Central Asia,1972,47.88,52.12,91.9
+ECS,Europe & Central Asia,1973,47.92,52.08,92.0
+ECS,Europe & Central Asia,1974,47.95,52.05,92.1
+ECS,Europe & Central Asia,1975,47.97,52.03,92.2
+ECS,Europe & Central Asia,1976,47.98,52.02,92.3
+ECS,Europe & Central Asia,1977,47.99,52.01,92.3
+ECS,Europe & Central Asia,1978,48.0,52.0,92.3
+ECS,Europe & Central Asia,1979,48.02,51.98,92.4
+ECS,Europe & Central Asia,1980,48.04,51.96,92.5
+ECS,Europe & Central Asia,1981,48.07,51.93,92.6
+ECS,Europe & Central Asia,1982,48.09,51.91,92.6
+ECS,Europe & Central Asia,1983,48.11,51.89,92.7
+ECS,Europe & Central Asia,1984,48.13,51.87,92.8
+ECS,Europe & Central Asia,1985,48.14,51.86,92.8
+ECS,Europe & Central Asia,1986,48.16,51.84,92.9
+ECS,Europe & Central Asia,1987,48.19,51.81,93.0
+ECS,Europe & Central Asia,1988,48.21,51.79,93.1
+ECS,Europe & Central Asia,1989,48.22,51.78,93.1
+ECS,Europe & Central Asia,1990,48.24,51.76,93.2
+ECS,Europe & Central Asia,1991,48.26,51.74,93.3
+ECS,Europe & Central Asia,1992,48.28,51.72,93.4
+ECS,Europe & Central Asia,1993,48.3,51.7,93.4
+ECS,Europe & Central Asia,1994,48.29,51.71,93.4
+ECS,Europe & Central Asia,1995,48.29,51.71,93.4
+ECS,Europe & Central Asia,1996,48.29,51.71,93.4
+ECS,Europe & Central Asia,1997,48.27,51.73,93.3
+ECS,Europe & Central Asia,1998,48.26,51.74,93.3
+ECS,Europe & Central Asia,1999,48.26,51.74,93.3
+ECS,Europe & Central Asia,2000,48.25,51.75,93.2
+ECS,Europe & Central Asia,2001,48.24,51.76,93.2
+ECS,Europe & Central Asia,2002,48.24,51.76,93.2
+ECS,Europe & Central Asia,2003,48.24,51.76,93.2
+ECS,Europe & Central Asia,2004,48.24,51.76,93.2
+ECS,Europe & Central Asia,2005,48.24,51.76,93.2
+ECS,Europe & Central Asia,2006,48.24,51.76,93.2
+ECS,Europe & Central Asia,2007,48.26,51.74,93.3
+ECS,Europe & Central Asia,2008,48.28,51.72,93.3
+ECS,Europe & Central Asia,2009,48.28,51.72,93.3
+ECS,Europe & Central Asia,2010,48.29,51.71,93.4
+ECS,Europe & Central Asia,2011,48.31,51.69,93.5
+ECS,Europe & Central Asia,2012,48.34,51.66,93.6
+ECS,Europe & Central Asia,2013,48.36,51.64,93.7
+ECS,Europe & Central Asia,2014,48.38,51.62,93.7
+ECS,Europe & Central Asia,2015,48.41,51.59,93.8
+ECS,Europe & Central Asia,2016,48.45,51.55,94.0
+ECS,Europe & Central Asia,2017,48.47,51.53,94.1
+ECS,Europe & Central Asia,2018,48.49,51.51,94.1
+ECS,Europe & Central Asia,2019,48.51,51.49,94.2
+ECS,Europe & Central Asia,2020,48.53,51.47,94.3
+ECS,Europe & Central Asia,2021,48.54,51.46,94.3
+ECS,Europe & Central Asia,2022,48.55,51.45,94.4
+ECS,Europe & Central Asia,2023,48.56,51.44,94.4
+ECS,Europe & Central Asia,2024,48.57,51.43,94.4
+ECS,Europe & Central Asia,2025,48.57,51.43,94.4
+TEC,Europe & Central Asia (IDA & IBRD countries),1960,46.58,53.42,87.2
+TEC,Europe & Central Asia (IDA & IBRD countries),1961,46.67,53.33,87.5
+TEC,Europe & Central Asia (IDA & IBRD countries),1962,46.75,53.25,87.8
+TEC,Europe & Central Asia (IDA & IBRD countries),1963,46.82,53.18,88.0
+TEC,Europe & Central Asia (IDA & IBRD countries),1964,46.89,53.11,88.3
+TEC,Europe & Central Asia (IDA & IBRD countries),1965,46.95,53.05,88.5
+TEC,Europe & Central Asia (IDA & IBRD countries),1966,47.01,52.99,88.7
+TEC,Europe & Central Asia (IDA & IBRD countries),1967,47.07,52.93,88.9
+TEC,Europe & Central Asia (IDA & IBRD countries),1968,47.11,52.89,89.1
+TEC,Europe & Central Asia (IDA & IBRD countries),1969,47.15,52.85,89.2
+TEC,Europe & Central Asia (IDA & IBRD countries),1970,47.15,52.85,89.2
+TEC,Europe & Central Asia (IDA & IBRD countries),1971,47.17,52.83,89.3
+TEC,Europe & Central Asia (IDA & IBRD countries),1972,47.23,52.77,89.5
+TEC,Europe & Central Asia (IDA & IBRD countries),1973,47.29,52.71,89.7
+TEC,Europe & Central Asia (IDA & IBRD countries),1974,47.35,52.65,89.9
+TEC,Europe & Central Asia (IDA & IBRD countries),1975,47.41,52.59,90.1
+TEC,Europe & Central Asia (IDA & IBRD countries),1976,47.45,52.55,90.3
+TEC,Europe & Central Asia (IDA & IBRD countries),1977,47.47,52.53,90.4
+TEC,Europe & Central Asia (IDA & IBRD countries),1978,47.5,52.5,90.5
+TEC,Europe & Central Asia (IDA & IBRD countries),1979,47.52,52.48,90.5
+TEC,Europe & Central Asia (IDA & IBRD countries),1980,47.54,52.46,90.6
+TEC,Europe & Central Asia (IDA & IBRD countries),1981,47.58,52.42,90.8
+TEC,Europe & Central Asia (IDA & IBRD countries),1982,47.63,52.37,90.9
+TEC,Europe & Central Asia (IDA & IBRD countries),1983,47.67,52.33,91.1
+TEC,Europe & Central Asia (IDA & IBRD countries),1984,47.71,52.29,91.2
+TEC,Europe & Central Asia (IDA & IBRD countries),1985,47.74,52.26,91.4
+TEC,Europe & Central Asia (IDA & IBRD countries),1986,47.78,52.22,91.5
+TEC,Europe & Central Asia (IDA & IBRD countries),1987,47.82,52.18,91.7
+TEC,Europe & Central Asia (IDA & IBRD countries),1988,47.87,52.13,91.8
+TEC,Europe & Central Asia (IDA & IBRD countries),1989,47.91,52.09,92.0
+TEC,Europe & Central Asia (IDA & IBRD countries),1990,47.95,52.05,92.1
+TEC,Europe & Central Asia (IDA & IBRD countries),1991,47.97,52.03,92.2
+TEC,Europe & Central Asia (IDA & IBRD countries),1992,47.98,52.02,92.2
+TEC,Europe & Central Asia (IDA & IBRD countries),1993,47.98,52.02,92.2
+TEC,Europe & Central Asia (IDA & IBRD countries),1994,47.98,52.02,92.2
+TEC,Europe & Central Asia (IDA & IBRD countries),1995,47.97,52.03,92.2
+TEC,Europe & Central Asia (IDA & IBRD countries),1996,47.95,52.05,92.1
+TEC,Europe & Central Asia (IDA & IBRD countries),1997,47.93,52.07,92.1
+TEC,Europe & Central Asia (IDA & IBRD countries),1998,47.91,52.09,92.0
+TEC,Europe & Central Asia (IDA & IBRD countries),1999,47.88,52.12,91.9
+TEC,Europe & Central Asia (IDA & IBRD countries),2000,47.86,52.14,91.8
+TEC,Europe & Central Asia (IDA & IBRD countries),2001,47.83,52.17,91.7
+TEC,Europe & Central Asia (IDA & IBRD countries),2002,47.81,52.19,91.6
+TEC,Europe & Central Asia (IDA & IBRD countries),2003,47.8,52.2,91.6
+TEC,Europe & Central Asia (IDA & IBRD countries),2004,47.78,52.22,91.5
+TEC,Europe & Central Asia (IDA & IBRD countries),2005,47.76,52.24,91.4
+TEC,Europe & Central Asia (IDA & IBRD countries),2006,47.75,52.25,91.4
+TEC,Europe & Central Asia (IDA & IBRD countries),2007,47.75,52.25,91.4
+TEC,Europe & Central Asia (IDA & IBRD countries),2008,47.76,52.24,91.4
+TEC,Europe & Central Asia (IDA & IBRD countries),2009,47.77,52.23,91.4
+TEC,Europe & Central Asia (IDA & IBRD countries),2010,47.79,52.21,91.5
+TEC,Europe & Central Asia (IDA & IBRD countries),2011,47.83,52.17,91.7
+TEC,Europe & Central Asia (IDA & IBRD countries),2012,47.86,52.14,91.8
+TEC,Europe & Central Asia (IDA & IBRD countries),2013,47.88,52.12,91.9
+TEC,Europe & Central Asia (IDA & IBRD countries),2014,47.91,52.09,92.0
+TEC,Europe & Central Asia (IDA & IBRD countries),2015,47.93,52.07,92.0
+TEC,Europe & Central Asia (IDA & IBRD countries),2016,47.95,52.05,92.1
+TEC,Europe & Central Asia (IDA & IBRD countries),2017,47.97,52.03,92.2
+TEC,Europe & Central Asia (IDA & IBRD countries),2018,47.99,52.01,92.3
+TEC,Europe & Central Asia (IDA & IBRD countries),2019,48.01,51.99,92.4
+TEC,Europe & Central Asia (IDA & IBRD countries),2020,48.03,51.97,92.4
+TEC,Europe & Central Asia (IDA & IBRD countries),2021,48.04,51.96,92.5
+TEC,Europe & Central Asia (IDA & IBRD countries),2022,48.05,51.95,92.5
+TEC,Europe & Central Asia (IDA & IBRD countries),2023,48.06,51.94,92.5
+TEC,Europe & Central Asia (IDA & IBRD countries),2024,48.05,51.95,92.5
+TEC,Europe & Central Asia (IDA & IBRD countries),2025,48.05,51.95,92.5
+ECA,Europe & Central Asia (excluding high income),1960,47.31,52.69,89.8
+ECA,Europe & Central Asia (excluding high income),1961,47.38,52.62,90.0
+ECA,Europe & Central Asia (excluding high income),1962,47.45,52.55,90.3
+ECA,Europe & Central Asia (excluding high income),1963,47.52,52.48,90.5
+ECA,Europe & Central Asia (excluding high income),1964,47.58,52.42,90.8
+ECA,Europe & Central Asia (excluding high income),1965,47.63,52.37,91.0
+ECA,Europe & Central Asia (excluding high income),1966,47.68,52.32,91.1
+ECA,Europe & Central Asia (excluding high income),1967,47.73,52.27,91.3
+ECA,Europe & Central Asia (excluding high income),1968,47.77,52.23,91.4
+ECA,Europe & Central Asia (excluding high income),1969,47.8,52.2,91.6
+ECA,Europe & Central Asia (excluding high income),1970,47.82,52.18,91.6
+ECA,Europe & Central Asia (excluding high income),1971,47.87,52.13,91.8
+ECA,Europe & Central Asia (excluding high income),1972,47.96,52.04,92.2
+ECA,Europe & Central Asia (excluding high income),1973,48.04,51.96,92.5
+ECA,Europe & Central Asia (excluding high income),1974,48.12,51.88,92.7
+ECA,Europe & Central Asia (excluding high income),1975,48.19,51.81,93.0
+ECA,Europe & Central Asia (excluding high income),1976,48.22,51.78,93.1
+ECA,Europe & Central Asia (excluding high income),1977,48.21,51.79,93.1
+ECA,Europe & Central Asia (excluding high income),1978,48.19,51.81,93.0
+ECA,Europe & Central Asia (excluding high income),1979,48.18,51.82,93.0
+ECA,Europe & Central Asia (excluding high income),1980,48.19,51.81,93.0
+ECA,Europe & Central Asia (excluding high income),1981,48.22,51.78,93.1
+ECA,Europe & Central Asia (excluding high income),1982,48.26,51.74,93.3
+ECA,Europe & Central Asia (excluding high income),1983,48.29,51.71,93.4
+ECA,Europe & Central Asia (excluding high income),1984,48.31,51.69,93.5
+ECA,Europe & Central Asia (excluding high income),1985,48.34,51.66,93.6
+ECA,Europe & Central Asia (excluding high income),1986,48.35,51.65,93.6
+ECA,Europe & Central Asia (excluding high income),1987,48.37,51.63,93.7
+ECA,Europe & Central Asia (excluding high income),1988,48.4,51.6,93.8
+ECA,Europe & Central Asia (excluding high income),1989,48.44,51.56,93.9
+ECA,Europe & Central Asia (excluding high income),1990,48.47,51.53,94.1
+ECA,Europe & Central Asia (excluding high income),1991,48.5,51.5,94.2
+ECA,Europe & Central Asia (excluding high income),1992,48.52,51.48,94.3
+ECA,Europe & Central Asia (excluding high income),1993,48.53,51.47,94.3
+ECA,Europe & Central Asia (excluding high income),1994,48.53,51.47,94.3
+ECA,Europe & Central Asia (excluding high income),1995,48.52,51.48,94.2
+ECA,Europe & Central Asia (excluding high income),1996,48.51,51.49,94.2
+ECA,Europe & Central Asia (excluding high income),1997,48.5,51.5,94.2
+ECA,Europe & Central Asia (excluding high income),1998,48.47,51.53,94.1
+ECA,Europe & Central Asia (excluding high income),1999,48.44,51.56,94.0
+ECA,Europe & Central Asia (excluding high income),2000,48.43,51.57,93.9
+ECA,Europe & Central Asia (excluding high income),2001,48.43,51.57,93.9
+ECA,Europe & Central Asia (excluding high income),2002,48.44,51.56,93.9
+ECA,Europe & Central Asia (excluding high income),2003,48.45,51.55,94.0
+ECA,Europe & Central Asia (excluding high income),2004,48.47,51.53,94.0
+ECA,Europe & Central Asia (excluding high income),2005,48.48,51.52,94.1
+ECA,Europe & Central Asia (excluding high income),2006,48.5,51.5,94.2
+ECA,Europe & Central Asia (excluding high income),2007,48.51,51.49,94.2
+ECA,Europe & Central Asia (excluding high income),2008,48.54,51.46,94.3
+ECA,Europe & Central Asia (excluding high income),2009,48.58,51.42,94.5
+ECA,Europe & Central Asia (excluding high income),2010,48.61,51.39,94.6
+ECA,Europe & Central Asia (excluding high income),2011,48.64,51.36,94.7
+ECA,Europe & Central Asia (excluding high income),2012,48.66,51.34,94.8
+ECA,Europe & Central Asia (excluding high income),2013,48.68,51.32,94.9
+ECA,Europe & Central Asia (excluding high income),2014,48.7,51.3,94.9
+ECA,Europe & Central Asia (excluding high income),2015,48.72,51.28,95.0
+ECA,Europe & Central Asia (excluding high income),2016,48.74,51.26,95.1
+ECA,Europe & Central Asia (excluding high income),2017,48.76,51.24,95.2
+ECA,Europe & Central Asia (excluding high income),2018,48.78,51.22,95.3
+ECA,Europe & Central Asia (excluding high income),2019,48.81,51.19,95.4
+ECA,Europe & Central Asia (excluding high income),2020,48.83,51.17,95.4
+ECA,Europe & Central Asia (excluding high income),2021,48.84,51.16,95.5
+ECA,Europe & Central Asia (excluding high income),2022,48.87,51.13,95.6
+ECA,Europe & Central Asia (excluding high income),2023,48.89,51.11,95.7
+ECA,Europe & Central Asia (excluding high income),2024,48.9,51.1,95.7
+ECA,Europe & Central Asia (excluding high income),2025,48.9,51.1,95.7
+EUU,European Union,1960,48.12,51.88,92.7
+EUU,European Union,1961,48.15,51.85,92.9
+EUU,European Union,1962,48.19,51.81,93.0
+EUU,European Union,1963,48.22,51.78,93.1
+EUU,European Union,1964,48.26,51.74,93.3
+EUU,European Union,1965,48.31,51.69,93.5
+EUU,European Union,1966,48.33,51.67,93.5
+EUU,European Union,1967,48.34,51.66,93.6
+EUU,European Union,1968,48.35,51.65,93.6
+EUU,European Union,1969,48.39,51.61,93.8
+EUU,European Union,1970,48.43,51.57,93.9
+EUU,European Union,1971,48.45,51.55,94.0
+EUU,European Union,1972,48.48,51.52,94.1
+EUU,European Union,1973,48.5,51.5,94.2
+EUU,European Union,1974,48.51,51.49,94.2
+EUU,European Union,1975,48.5,51.5,94.2
+EUU,European Union,1976,48.49,51.51,94.1
+EUU,European Union,1977,48.49,51.51,94.1
+EUU,European Union,1978,48.49,51.51,94.1
+EUU,European Union,1979,48.5,51.5,94.2
+EUU,European Union,1980,48.53,51.47,94.3
+EUU,European Union,1981,48.55,51.45,94.3
+EUU,European Union,1982,48.55,51.45,94.4
+EUU,European Union,1983,48.54,51.46,94.3
+EUU,European Union,1984,48.54,51.46,94.3
+EUU,European Union,1985,48.54,51.46,94.3
+EUU,European Union,1986,48.55,51.45,94.3
+EUU,European Union,1987,48.56,51.44,94.4
+EUU,European Union,1988,48.58,51.42,94.5
+EUU,European Union,1989,48.59,51.41,94.5
+EUU,European Union,1990,48.6,51.4,94.6
+EUU,European Union,1991,48.61,51.39,94.6
+EUU,European Union,1992,48.63,51.37,94.7
+EUU,European Union,1993,48.64,51.36,94.7
+EUU,European Union,1994,48.63,51.37,94.7
+EUU,European Union,1995,48.63,51.37,94.7
+EUU,European Union,1996,48.63,51.37,94.7
+EUU,European Union,1997,48.61,51.39,94.6
+EUU,European Union,1998,48.61,51.39,94.6
+EUU,European Union,1999,48.62,51.38,94.6
+EUU,European Union,2000,48.61,51.39,94.6
+EUU,European Union,2001,48.61,51.39,94.6
+EUU,European Union,2002,48.61,51.39,94.6
+EUU,European Union,2003,48.62,51.38,94.6
+EUU,European Union,2004,48.63,51.37,94.7
+EUU,European Union,2005,48.63,51.37,94.7
+EUU,European Union,2006,48.65,51.35,94.8
+EUU,European Union,2007,48.68,51.32,94.9
+EUU,European Union,2008,48.69,51.31,94.9
+EUU,European Union,2009,48.67,51.33,94.8
+EUU,European Union,2010,48.66,51.34,94.8
+EUU,European Union,2011,48.68,51.32,94.9
+EUU,European Union,2012,48.71,51.29,95.0
+EUU,European Union,2013,48.73,51.27,95.0
+EUU,European Union,2014,48.74,51.26,95.1
+EUU,European Union,2015,48.78,51.22,95.2
+EUU,European Union,2016,48.82,51.18,95.4
+EUU,European Union,2017,48.84,51.16,95.5
+EUU,European Union,2018,48.86,51.14,95.5
+EUU,European Union,2019,48.88,51.12,95.6
+EUU,European Union,2020,48.89,51.11,95.7
+EUU,European Union,2021,48.9,51.1,95.7
+EUU,European Union,2022,48.9,51.1,95.7
+EUU,European Union,2023,48.91,51.09,95.7
+EUU,European Union,2024,48.92,51.08,95.8
+EUU,European Union,2025,48.93,51.07,95.8
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1960,48.85,51.15,95.5
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1961,48.87,51.13,95.6
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1962,48.89,51.11,95.7
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1963,48.92,51.08,95.8
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1964,48.94,51.06,95.9
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1965,48.97,51.03,95.9
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1966,48.99,51.01,96.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1967,49.01,50.99,96.1
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1968,49.03,50.97,96.2
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1969,49.05,50.95,96.3
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1970,49.06,50.94,96.3
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1971,49.08,50.92,96.4
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1972,49.11,50.89,96.5
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1973,49.14,50.86,96.6
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1974,49.16,50.84,96.7
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1975,49.19,50.81,96.8
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1976,49.21,50.79,96.9
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1977,49.24,50.76,97.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1978,49.27,50.73,97.1
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1979,49.3,50.7,97.2
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1980,49.33,50.67,97.4
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1981,49.38,50.62,97.6
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1982,49.43,50.57,97.7
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1983,49.45,50.55,97.8
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1984,49.47,50.53,97.9
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1985,49.48,50.52,98.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1986,49.5,50.5,98.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1987,49.51,50.49,98.1
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1988,49.54,50.46,98.2
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1989,49.56,50.44,98.3
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1990,49.59,50.41,98.4
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1991,49.61,50.39,98.5
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1992,49.63,50.37,98.5
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1993,49.65,50.35,98.6
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1994,49.67,50.33,98.7
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1995,49.69,50.31,98.8
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1996,49.71,50.29,98.8
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1997,49.72,50.28,98.9
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1998,49.74,50.26,99.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",1999,49.75,50.25,99.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2000,49.77,50.23,99.1
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2001,49.78,50.22,99.1
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2002,49.8,50.2,99.2
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2003,49.82,50.18,99.3
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2004,49.85,50.15,99.4
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2005,49.88,50.12,99.5
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2006,49.91,50.09,99.7
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2007,49.93,50.07,99.7
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2008,49.94,50.06,99.7
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2009,49.94,50.06,99.8
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2010,49.95,50.05,99.8
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2011,49.96,50.04,99.8
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2012,49.97,50.03,99.9
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2013,49.98,50.02,99.9
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2014,49.98,50.02,99.9
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2015,49.99,50.01,100.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2016,49.99,50.01,100.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2017,50.0,50.0,100.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2018,50.0,50.0,100.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2019,50.0,50.0,100.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2020,50.0,50.0,100.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2021,50.0,50.0,100.0
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2022,50.01,49.99,100.1
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2023,50.02,49.98,100.1
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2024,50.03,49.97,100.1
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2025,50.03,49.97,100.1
+HPC,Heavily indebted poor countries (HIPC),1960,49.52,50.48,98.1
+HPC,Heavily indebted poor countries (HIPC),1961,49.51,50.49,98.0
+HPC,Heavily indebted poor countries (HIPC),1962,49.5,50.5,98.0
+HPC,Heavily indebted poor countries (HIPC),1963,49.5,50.5,98.0
+HPC,Heavily indebted poor countries (HIPC),1964,49.5,50.5,98.0
+HPC,Heavily indebted poor countries (HIPC),1965,49.5,50.5,98.0
+HPC,Heavily indebted poor countries (HIPC),1966,49.5,50.5,98.0
+HPC,Heavily indebted poor countries (HIPC),1967,49.5,50.5,98.0
+HPC,Heavily indebted poor countries (HIPC),1968,49.51,50.49,98.0
+HPC,Heavily indebted poor countries (HIPC),1969,49.51,50.49,98.1
+HPC,Heavily indebted poor countries (HIPC),1970,49.52,50.48,98.1
+HPC,Heavily indebted poor countries (HIPC),1971,49.52,50.48,98.1
+HPC,Heavily indebted poor countries (HIPC),1972,49.52,50.48,98.1
+HPC,Heavily indebted poor countries (HIPC),1973,49.52,50.48,98.1
+HPC,Heavily indebted poor countries (HIPC),1974,49.53,50.47,98.1
+HPC,Heavily indebted poor countries (HIPC),1975,49.53,50.47,98.1
+HPC,Heavily indebted poor countries (HIPC),1976,49.52,50.48,98.1
+HPC,Heavily indebted poor countries (HIPC),1977,49.52,50.48,98.1
+HPC,Heavily indebted poor countries (HIPC),1978,49.51,50.49,98.0
+HPC,Heavily indebted poor countries (HIPC),1979,49.5,50.5,98.0
+HPC,Heavily indebted poor countries (HIPC),1980,49.49,50.51,98.0
+HPC,Heavily indebted poor countries (HIPC),1981,49.48,50.52,97.9
+HPC,Heavily indebted poor countries (HIPC),1982,49.47,50.53,97.9
+HPC,Heavily indebted poor countries (HIPC),1983,49.47,50.53,97.9
+HPC,Heavily indebted poor countries (HIPC),1984,49.47,50.53,97.9
+HPC,Heavily indebted poor countries (HIPC),1985,49.47,50.53,97.9
+HPC,Heavily indebted poor countries (HIPC),1986,49.48,50.52,97.9
+HPC,Heavily indebted poor countries (HIPC),1987,49.5,50.5,98.0
+HPC,Heavily indebted poor countries (HIPC),1988,49.51,50.49,98.1
+HPC,Heavily indebted poor countries (HIPC),1989,49.52,50.48,98.1
+HPC,Heavily indebted poor countries (HIPC),1990,49.53,50.47,98.1
+HPC,Heavily indebted poor countries (HIPC),1991,49.54,50.46,98.2
+HPC,Heavily indebted poor countries (HIPC),1992,49.55,50.45,98.2
+HPC,Heavily indebted poor countries (HIPC),1993,49.57,50.43,98.3
+HPC,Heavily indebted poor countries (HIPC),1994,49.58,50.42,98.3
+HPC,Heavily indebted poor countries (HIPC),1995,49.6,50.4,98.4
+HPC,Heavily indebted poor countries (HIPC),1996,49.6,50.4,98.4
+HPC,Heavily indebted poor countries (HIPC),1997,49.6,50.4,98.4
+HPC,Heavily indebted poor countries (HIPC),1998,49.6,50.4,98.4
+HPC,Heavily indebted poor countries (HIPC),1999,49.61,50.39,98.4
+HPC,Heavily indebted poor countries (HIPC),2000,49.62,50.38,98.5
+HPC,Heavily indebted poor countries (HIPC),2001,49.63,50.37,98.5
+HPC,Heavily indebted poor countries (HIPC),2002,49.63,50.37,98.5
+HPC,Heavily indebted poor countries (HIPC),2003,49.65,50.35,98.6
+HPC,Heavily indebted poor countries (HIPC),2004,49.66,50.34,98.6
+HPC,Heavily indebted poor countries (HIPC),2005,49.67,50.33,98.7
+HPC,Heavily indebted poor countries (HIPC),2006,49.68,50.32,98.7
+HPC,Heavily indebted poor countries (HIPC),2007,49.68,50.32,98.7
+HPC,Heavily indebted poor countries (HIPC),2008,49.7,50.3,98.8
+HPC,Heavily indebted poor countries (HIPC),2009,49.71,50.29,98.8
+HPC,Heavily indebted poor countries (HIPC),2010,49.72,50.28,98.9
+HPC,Heavily indebted poor countries (HIPC),2011,49.73,50.27,98.9
+HPC,Heavily indebted poor countries (HIPC),2012,49.75,50.25,99.0
+HPC,Heavily indebted poor countries (HIPC),2013,49.77,50.23,99.1
+HPC,Heavily indebted poor countries (HIPC),2014,49.79,50.21,99.1
+HPC,Heavily indebted poor countries (HIPC),2015,49.8,50.2,99.2
+HPC,Heavily indebted poor countries (HIPC),2016,49.81,50.19,99.2
+HPC,Heavily indebted poor countries (HIPC),2017,49.82,50.18,99.3
+HPC,Heavily indebted poor countries (HIPC),2018,49.83,50.17,99.3
+HPC,Heavily indebted poor countries (HIPC),2019,49.83,50.17,99.3
+HPC,Heavily indebted poor countries (HIPC),2020,49.83,50.17,99.3
+HPC,Heavily indebted poor countries (HIPC),2021,49.83,50.17,99.3
+HPC,Heavily indebted poor countries (HIPC),2022,49.83,50.17,99.3
+HPC,Heavily indebted poor countries (HIPC),2023,49.83,50.17,99.3
+HPC,Heavily indebted poor countries (HIPC),2024,49.83,50.17,99.3
+HPC,Heavily indebted poor countries (HIPC),2025,49.84,50.16,99.3
+HIC,High income,1960,48.22,51.78,93.1
+HIC,High income,1961,48.25,51.75,93.2
+HIC,High income,1962,48.29,51.71,93.4
+HIC,High income,1963,48.32,51.68,93.5
+HIC,High income,1964,48.35,51.65,93.6
+HIC,High income,1965,48.38,51.62,93.7
+HIC,High income,1966,48.4,51.6,93.8
+HIC,High income,1967,48.41,51.59,93.8
+HIC,High income,1968,48.42,51.58,93.9
+HIC,High income,1969,48.44,51.56,94.0
+HIC,High income,1970,48.45,51.55,94.0
+HIC,High income,1971,48.47,51.53,94.1
+HIC,High income,1972,48.5,51.5,94.2
+HIC,High income,1973,48.53,51.47,94.3
+HIC,High income,1974,48.55,51.45,94.4
+HIC,High income,1975,48.57,51.43,94.4
+HIC,High income,1976,48.58,51.42,94.5
+HIC,High income,1977,48.6,51.4,94.5
+HIC,High income,1978,48.61,51.39,94.6
+HIC,High income,1979,48.64,51.36,94.7
+HIC,High income,1980,48.66,51.34,94.8
+HIC,High income,1981,48.69,51.31,94.9
+HIC,High income,1982,48.71,51.29,95.0
+HIC,High income,1983,48.73,51.27,95.1
+HIC,High income,1984,48.76,51.24,95.1
+HIC,High income,1985,48.78,51.22,95.2
+HIC,High income,1986,48.8,51.2,95.3
+HIC,High income,1987,48.84,51.16,95.5
+HIC,High income,1988,48.86,51.14,95.5
+HIC,High income,1989,48.88,51.12,95.6
+HIC,High income,1990,48.91,51.09,95.7
+HIC,High income,1991,48.93,51.07,95.8
+HIC,High income,1992,48.96,51.04,95.9
+HIC,High income,1993,48.98,51.02,96.0
+HIC,High income,1994,49.0,51.0,96.1
+HIC,High income,1995,49.01,50.99,96.1
+HIC,High income,1996,49.03,50.97,96.2
+HIC,High income,1997,49.04,50.96,96.2
+HIC,High income,1998,49.05,50.95,96.3
+HIC,High income,1999,49.07,50.93,96.4
+HIC,High income,2000,49.09,50.91,96.4
+HIC,High income,2001,49.11,50.89,96.5
+HIC,High income,2002,49.13,50.87,96.6
+HIC,High income,2003,49.15,50.85,96.6
+HIC,High income,2004,49.17,50.83,96.7
+HIC,High income,2005,49.18,50.82,96.8
+HIC,High income,2006,49.21,50.79,96.9
+HIC,High income,2007,49.25,50.75,97.1
+HIC,High income,2008,49.29,50.71,97.2
+HIC,High income,2009,49.31,50.69,97.3
+HIC,High income,2010,49.31,50.69,97.3
+HIC,High income,2011,49.35,50.65,97.4
+HIC,High income,2012,49.4,50.6,97.6
+HIC,High income,2013,49.45,50.55,97.8
+HIC,High income,2014,49.49,50.51,98.0
+HIC,High income,2015,49.55,50.45,98.2
+HIC,High income,2016,49.6,50.4,98.4
+HIC,High income,2017,49.61,50.39,98.5
+HIC,High income,2018,49.61,50.39,98.5
+HIC,High income,2019,49.61,50.39,98.5
+HIC,High income,2020,49.61,50.39,98.5
+HIC,High income,2021,49.6,50.4,98.4
+HIC,High income,2022,49.62,50.38,98.5
+HIC,High income,2023,49.64,50.36,98.6
+HIC,High income,2024,49.65,50.35,98.6
+HIC,High income,2025,49.66,50.34,98.7
+IBD,IBRD only,1960,50.24,49.76,101.0
+IBD,IBRD only,1961,50.24,49.76,101.0
+IBD,IBRD only,1962,50.25,49.75,101.0
+IBD,IBRD only,1963,50.26,49.74,101.0
+IBD,IBRD only,1964,50.27,49.73,101.1
+IBD,IBRD only,1965,50.28,49.72,101.1
+IBD,IBRD only,1966,50.29,49.71,101.1
+IBD,IBRD only,1967,50.29,49.71,101.2
+IBD,IBRD only,1968,50.3,49.7,101.2
+IBD,IBRD only,1969,50.3,49.7,101.2
+IBD,IBRD only,1970,50.3,49.7,101.2
+IBD,IBRD only,1971,50.31,49.69,101.2
+IBD,IBRD only,1972,50.32,49.68,101.3
+IBD,IBRD only,1973,50.33,49.67,101.3
+IBD,IBRD only,1974,50.34,49.66,101.4
+IBD,IBRD only,1975,50.36,49.64,101.4
+IBD,IBRD only,1976,50.37,49.63,101.5
+IBD,IBRD only,1977,50.38,49.62,101.5
+IBD,IBRD only,1978,50.38,49.62,101.5
+IBD,IBRD only,1979,50.39,49.61,101.6
+IBD,IBRD only,1980,50.4,49.6,101.6
+IBD,IBRD only,1981,50.41,49.59,101.6
+IBD,IBRD only,1982,50.42,49.58,101.7
+IBD,IBRD only,1983,50.43,49.57,101.7
+IBD,IBRD only,1984,50.43,49.57,101.7
+IBD,IBRD only,1985,50.44,49.56,101.8
+IBD,IBRD only,1986,50.44,49.56,101.8
+IBD,IBRD only,1987,50.45,49.55,101.8
+IBD,IBRD only,1988,50.46,49.54,101.8
+IBD,IBRD only,1989,50.47,49.53,101.9
+IBD,IBRD only,1990,50.48,49.52,101.9
+IBD,IBRD only,1991,50.49,49.51,102.0
+IBD,IBRD only,1992,50.5,49.5,102.0
+IBD,IBRD only,1993,50.51,49.49,102.1
+IBD,IBRD only,1994,50.51,49.49,102.1
+IBD,IBRD only,1995,50.5,49.5,102.0
+IBD,IBRD only,1996,50.5,49.5,102.0
+IBD,IBRD only,1997,50.5,49.5,102.0
+IBD,IBRD only,1998,50.5,49.5,102.0
+IBD,IBRD only,1999,50.51,49.49,102.1
+IBD,IBRD only,2000,50.52,49.48,102.1
+IBD,IBRD only,2001,50.52,49.48,102.1
+IBD,IBRD only,2002,50.52,49.48,102.1
+IBD,IBRD only,2003,50.53,49.47,102.1
+IBD,IBRD only,2004,50.54,49.46,102.2
+IBD,IBRD only,2005,50.54,49.46,102.2
+IBD,IBRD only,2006,50.55,49.45,102.2
+IBD,IBRD only,2007,50.55,49.45,102.2
+IBD,IBRD only,2008,50.55,49.45,102.2
+IBD,IBRD only,2009,50.55,49.45,102.2
+IBD,IBRD only,2010,50.55,49.45,102.2
+IBD,IBRD only,2011,50.56,49.44,102.3
+IBD,IBRD only,2012,50.56,49.44,102.3
+IBD,IBRD only,2013,50.56,49.44,102.3
+IBD,IBRD only,2014,50.56,49.44,102.3
+IBD,IBRD only,2015,50.56,49.44,102.3
+IBD,IBRD only,2016,50.56,49.44,102.3
+IBD,IBRD only,2017,50.55,49.45,102.2
+IBD,IBRD only,2018,50.54,49.46,102.2
+IBD,IBRD only,2019,50.53,49.47,102.2
+IBD,IBRD only,2020,50.52,49.48,102.1
+IBD,IBRD only,2021,50.5,49.5,102.0
+IBD,IBRD only,2022,50.49,49.51,102.0
+IBD,IBRD only,2023,50.47,49.53,101.9
+IBD,IBRD only,2024,50.46,49.54,101.8
+IBD,IBRD only,2025,50.44,49.56,101.8
+IBT,IDA & IBRD total,1960,50.29,49.71,101.1
+IBT,IDA & IBRD total,1961,50.28,49.72,101.1
+IBT,IDA & IBRD total,1962,50.29,49.71,101.2
+IBT,IDA & IBRD total,1963,50.3,49.7,101.2
+IBT,IDA & IBRD total,1964,50.3,49.7,101.2
+IBT,IDA & IBRD total,1965,50.31,49.69,101.2
+IBT,IDA & IBRD total,1966,50.31,49.69,101.3
+IBT,IDA & IBRD total,1967,50.32,49.68,101.3
+IBT,IDA & IBRD total,1968,50.32,49.68,101.3
+IBT,IDA & IBRD total,1969,50.32,49.68,101.3
+IBT,IDA & IBRD total,1970,50.32,49.68,101.3
+IBT,IDA & IBRD total,1971,50.32,49.68,101.3
+IBT,IDA & IBRD total,1972,50.32,49.68,101.3
+IBT,IDA & IBRD total,1973,50.33,49.67,101.3
+IBT,IDA & IBRD total,1974,50.34,49.66,101.4
+IBT,IDA & IBRD total,1975,50.35,49.65,101.4
+IBT,IDA & IBRD total,1976,50.35,49.65,101.4
+IBT,IDA & IBRD total,1977,50.36,49.64,101.4
+IBT,IDA & IBRD total,1978,50.36,49.64,101.4
+IBT,IDA & IBRD total,1979,50.36,49.64,101.5
+IBT,IDA & IBRD total,1980,50.37,49.63,101.5
+IBT,IDA & IBRD total,1981,50.37,49.63,101.5
+IBT,IDA & IBRD total,1982,50.38,49.62,101.5
+IBT,IDA & IBRD total,1983,50.38,49.62,101.5
+IBT,IDA & IBRD total,1984,50.39,49.61,101.6
+IBT,IDA & IBRD total,1985,50.39,49.61,101.6
+IBT,IDA & IBRD total,1986,50.39,49.61,101.6
+IBT,IDA & IBRD total,1987,50.4,49.6,101.6
+IBT,IDA & IBRD total,1988,50.4,49.6,101.6
+IBT,IDA & IBRD total,1989,50.41,49.59,101.7
+IBT,IDA & IBRD total,1990,50.42,49.58,101.7
+IBT,IDA & IBRD total,1991,50.43,49.57,101.7
+IBT,IDA & IBRD total,1992,50.43,49.57,101.7
+IBT,IDA & IBRD total,1993,50.44,49.56,101.8
+IBT,IDA & IBRD total,1994,50.44,49.56,101.8
+IBT,IDA & IBRD total,1995,50.43,49.57,101.7
+IBT,IDA & IBRD total,1996,50.42,49.58,101.7
+IBT,IDA & IBRD total,1997,50.42,49.58,101.7
+IBT,IDA & IBRD total,1998,50.42,49.58,101.7
+IBT,IDA & IBRD total,1999,50.43,49.57,101.7
+IBT,IDA & IBRD total,2000,50.43,49.57,101.7
+IBT,IDA & IBRD total,2001,50.43,49.57,101.7
+IBT,IDA & IBRD total,2002,50.43,49.57,101.7
+IBT,IDA & IBRD total,2003,50.43,49.57,101.7
+IBT,IDA & IBRD total,2004,50.43,49.57,101.7
+IBT,IDA & IBRD total,2005,50.43,49.57,101.7
+IBT,IDA & IBRD total,2006,50.43,49.57,101.7
+IBT,IDA & IBRD total,2007,50.43,49.57,101.7
+IBT,IDA & IBRD total,2008,50.43,49.57,101.7
+IBT,IDA & IBRD total,2009,50.42,49.58,101.7
+IBT,IDA & IBRD total,2010,50.42,49.58,101.7
+IBT,IDA & IBRD total,2011,50.42,49.58,101.7
+IBT,IDA & IBRD total,2012,50.42,49.58,101.7
+IBT,IDA & IBRD total,2013,50.42,49.58,101.7
+IBT,IDA & IBRD total,2014,50.42,49.58,101.7
+IBT,IDA & IBRD total,2015,50.41,49.59,101.7
+IBT,IDA & IBRD total,2016,50.4,49.6,101.6
+IBT,IDA & IBRD total,2017,50.4,49.6,101.6
+IBT,IDA & IBRD total,2018,50.39,49.61,101.6
+IBT,IDA & IBRD total,2019,50.38,49.62,101.5
+IBT,IDA & IBRD total,2020,50.37,49.63,101.5
+IBT,IDA & IBRD total,2021,50.36,49.64,101.4
+IBT,IDA & IBRD total,2022,50.34,49.66,101.4
+IBT,IDA & IBRD total,2023,50.33,49.67,101.3
+IBT,IDA & IBRD total,2024,50.31,49.69,101.2
+IBT,IDA & IBRD total,2025,50.29,49.71,101.2
+IDB,IDA blend,1960,51.13,48.87,104.6
+IDB,IDA blend,1961,51.11,48.89,104.5
+IDB,IDA blend,1962,51.09,48.91,104.4
+IDB,IDA blend,1963,51.07,48.93,104.4
+IDB,IDA blend,1964,51.05,48.95,104.3
+IDB,IDA blend,1965,51.04,48.96,104.2
+IDB,IDA blend,1966,51.02,48.98,104.2
+IDB,IDA blend,1967,51.0,49.0,104.1
+IDB,IDA blend,1968,50.97,49.03,104.0
+IDB,IDA blend,1969,50.95,49.05,103.9
+IDB,IDA blend,1970,50.94,49.06,103.8
+IDB,IDA blend,1971,50.92,49.08,103.7
+IDB,IDA blend,1972,50.9,49.1,103.7
+IDB,IDA blend,1973,50.88,49.12,103.6
+IDB,IDA blend,1974,50.87,49.13,103.5
+IDB,IDA blend,1975,50.85,49.15,103.5
+IDB,IDA blend,1976,50.83,49.17,103.4
+IDB,IDA blend,1977,50.8,49.2,103.3
+IDB,IDA blend,1978,50.77,49.23,103.1
+IDB,IDA blend,1979,50.73,49.27,103.0
+IDB,IDA blend,1980,50.73,49.27,103.0
+IDB,IDA blend,1981,50.73,49.27,103.0
+IDB,IDA blend,1982,50.71,49.29,102.9
+IDB,IDA blend,1983,50.7,49.3,102.8
+IDB,IDA blend,1984,50.68,49.32,102.7
+IDB,IDA blend,1985,50.66,49.34,102.7
+IDB,IDA blend,1986,50.65,49.35,102.6
+IDB,IDA blend,1987,50.64,49.36,102.6
+IDB,IDA blend,1988,50.64,49.36,102.6
+IDB,IDA blend,1989,50.63,49.37,102.6
+IDB,IDA blend,1990,50.64,49.36,102.6
+IDB,IDA blend,1991,50.65,49.35,102.6
+IDB,IDA blend,1992,50.62,49.38,102.5
+IDB,IDA blend,1993,50.59,49.41,102.4
+IDB,IDA blend,1994,50.59,49.41,102.4
+IDB,IDA blend,1995,50.58,49.42,102.4
+IDB,IDA blend,1996,50.58,49.42,102.4
+IDB,IDA blend,1997,50.59,49.41,102.4
+IDB,IDA blend,1998,50.59,49.41,102.4
+IDB,IDA blend,1999,50.6,49.4,102.4
+IDB,IDA blend,2000,50.61,49.39,102.5
+IDB,IDA blend,2001,50.62,49.38,102.5
+IDB,IDA blend,2002,50.62,49.38,102.5
+IDB,IDA blend,2003,50.61,49.39,102.5
+IDB,IDA blend,2004,50.62,49.38,102.5
+IDB,IDA blend,2005,50.62,49.38,102.5
+IDB,IDA blend,2006,50.61,49.39,102.5
+IDB,IDA blend,2007,50.61,49.39,102.5
+IDB,IDA blend,2008,50.61,49.39,102.5
+IDB,IDA blend,2009,50.61,49.39,102.5
+IDB,IDA blend,2010,50.61,49.39,102.5
+IDB,IDA blend,2011,50.62,49.38,102.5
+IDB,IDA blend,2012,50.62,49.38,102.5
+IDB,IDA blend,2013,50.62,49.38,102.5
+IDB,IDA blend,2014,50.62,49.38,102.5
+IDB,IDA blend,2015,50.61,49.39,102.5
+IDB,IDA blend,2016,50.6,49.4,102.4
+IDB,IDA blend,2017,50.6,49.4,102.4
+IDB,IDA blend,2018,50.59,49.41,102.4
+IDB,IDA blend,2019,50.58,49.42,102.4
+IDB,IDA blend,2020,50.57,49.43,102.3
+IDB,IDA blend,2021,50.56,49.44,102.3
+IDB,IDA blend,2022,50.53,49.47,102.1
+IDB,IDA blend,2023,50.49,49.51,102.0
+IDB,IDA blend,2024,50.46,49.54,101.9
+IDB,IDA blend,2025,50.45,49.55,101.8
+IDX,IDA only,1960,50.21,49.79,100.8
+IDX,IDA only,1961,50.2,49.8,100.8
+IDX,IDA only,1962,50.19,49.81,100.8
+IDX,IDA only,1963,50.18,49.82,100.7
+IDX,IDA only,1964,50.17,49.83,100.7
+IDX,IDA only,1965,50.17,49.83,100.7
+IDX,IDA only,1966,50.16,49.84,100.7
+IDX,IDA only,1967,50.16,49.84,100.6
+IDX,IDA only,1968,50.16,49.84,100.6
+IDX,IDA only,1969,50.15,49.85,100.6
+IDX,IDA only,1970,50.15,49.85,100.6
+IDX,IDA only,1971,50.11,49.89,100.4
+IDX,IDA only,1972,50.06,49.94,100.2
+IDX,IDA only,1973,50.06,49.94,100.2
+IDX,IDA only,1974,50.05,49.95,100.2
+IDX,IDA only,1975,50.04,49.96,100.2
+IDX,IDA only,1976,50.03,49.97,100.1
+IDX,IDA only,1977,50.01,49.99,100.0
+IDX,IDA only,1978,50.0,50.0,100.0
+IDX,IDA only,1979,49.98,50.02,99.9
+IDX,IDA only,1980,49.98,50.02,99.9
+IDX,IDA only,1981,49.97,50.03,99.9
+IDX,IDA only,1982,49.96,50.04,99.9
+IDX,IDA only,1983,49.96,50.04,99.8
+IDX,IDA only,1984,49.96,50.04,99.8
+IDX,IDA only,1985,49.95,50.05,99.8
+IDX,IDA only,1986,49.95,50.05,99.8
+IDX,IDA only,1987,49.95,50.05,99.8
+IDX,IDA only,1988,49.94,50.06,99.8
+IDX,IDA only,1989,49.94,50.06,99.8
+IDX,IDA only,1990,49.94,50.06,99.8
+IDX,IDA only,1991,49.94,50.06,99.8
+IDX,IDA only,1992,49.95,50.05,99.8
+IDX,IDA only,1993,49.94,50.06,99.8
+IDX,IDA only,1994,49.94,50.06,99.8
+IDX,IDA only,1995,49.93,50.07,99.7
+IDX,IDA only,1996,49.92,50.08,99.7
+IDX,IDA only,1997,49.9,50.1,99.6
+IDX,IDA only,1998,49.89,50.11,99.5
+IDX,IDA only,1999,49.87,50.13,99.5
+IDX,IDA only,2000,49.87,50.13,99.5
+IDX,IDA only,2001,49.85,50.15,99.4
+IDX,IDA only,2002,49.84,50.16,99.3
+IDX,IDA only,2003,49.82,50.18,99.3
+IDX,IDA only,2004,49.8,50.2,99.2
+IDX,IDA only,2005,49.78,50.22,99.1
+IDX,IDA only,2006,49.76,50.24,99.1
+IDX,IDA only,2007,49.74,50.26,99.0
+IDX,IDA only,2008,49.73,50.27,98.9
+IDX,IDA only,2009,49.7,50.3,98.8
+IDX,IDA only,2010,49.68,50.32,98.7
+IDX,IDA only,2011,49.66,50.34,98.7
+IDX,IDA only,2012,49.65,50.35,98.6
+IDX,IDA only,2013,49.64,50.36,98.6
+IDX,IDA only,2014,49.63,50.37,98.5
+IDX,IDA only,2015,49.62,50.38,98.5
+IDX,IDA only,2016,49.62,50.38,98.5
+IDX,IDA only,2017,49.62,50.38,98.5
+IDX,IDA only,2018,49.62,50.38,98.5
+IDX,IDA only,2019,49.64,50.36,98.6
+IDX,IDA only,2020,49.65,50.35,98.6
+IDX,IDA only,2021,49.66,50.34,98.6
+IDX,IDA only,2022,49.66,50.34,98.6
+IDX,IDA only,2023,49.65,50.35,98.6
+IDX,IDA only,2024,49.65,50.35,98.6
+IDX,IDA only,2025,49.65,50.35,98.6
+IDA,IDA total,1960,50.5,49.5,102.0
+IDA,IDA total,1961,50.48,49.52,102.0
+IDA,IDA total,1962,50.47,49.53,101.9
+IDA,IDA total,1963,50.46,49.54,101.9
+IDA,IDA total,1964,50.45,49.55,101.8
+IDA,IDA total,1965,50.44,49.56,101.8
+IDA,IDA total,1966,50.43,49.57,101.8
+IDA,IDA total,1967,50.42,49.58,101.7
+IDA,IDA total,1968,50.42,49.58,101.7
+IDA,IDA total,1969,50.41,49.59,101.6
+IDA,IDA total,1970,50.4,49.6,101.6
+IDA,IDA total,1971,50.36,49.64,101.5
+IDA,IDA total,1972,50.33,49.67,101.3
+IDA,IDA total,1973,50.32,49.68,101.3
+IDA,IDA total,1974,50.31,49.69,101.3
+IDA,IDA total,1975,50.3,49.7,101.2
+IDA,IDA total,1976,50.28,49.72,101.1
+IDA,IDA total,1977,50.27,49.73,101.1
+IDA,IDA total,1978,50.25,49.75,101.0
+IDA,IDA total,1979,50.23,49.77,100.9
+IDA,IDA total,1980,50.22,49.78,100.9
+IDA,IDA total,1981,50.22,49.78,100.9
+IDA,IDA total,1982,50.21,49.79,100.9
+IDA,IDA total,1983,50.21,49.79,100.8
+IDA,IDA total,1984,50.2,49.8,100.8
+IDA,IDA total,1985,50.19,49.81,100.8
+IDA,IDA total,1986,50.18,49.82,100.7
+IDA,IDA total,1987,50.18,49.82,100.7
+IDA,IDA total,1988,50.18,49.82,100.7
+IDA,IDA total,1989,50.18,49.82,100.7
+IDA,IDA total,1990,50.18,49.82,100.7
+IDA,IDA total,1991,50.19,49.81,100.7
+IDA,IDA total,1992,50.18,49.82,100.7
+IDA,IDA total,1993,50.17,49.83,100.7
+IDA,IDA total,1994,50.16,49.84,100.7
+IDA,IDA total,1995,50.16,49.84,100.6
+IDA,IDA total,1996,50.15,49.85,100.6
+IDA,IDA total,1997,50.14,49.86,100.6
+IDA,IDA total,1998,50.13,49.87,100.5
+IDA,IDA total,1999,50.12,49.88,100.5
+IDA,IDA total,2000,50.12,49.88,100.5
+IDA,IDA total,2001,50.12,49.88,100.5
+IDA,IDA total,2002,50.11,49.89,100.4
+IDA,IDA total,2003,50.1,49.9,100.4
+IDA,IDA total,2004,50.09,49.91,100.3
+IDA,IDA total,2005,50.07,49.93,100.3
+IDA,IDA total,2006,50.06,49.94,100.2
+IDA,IDA total,2007,50.05,49.95,100.2
+IDA,IDA total,2008,50.04,49.96,100.1
+IDA,IDA total,2009,50.02,49.98,100.1
+IDA,IDA total,2010,50.01,49.99,100.0
+IDA,IDA total,2011,50.0,50.0,100.0
+IDA,IDA total,2012,49.99,50.01,100.0
+IDA,IDA total,2013,49.99,50.01,100.0
+IDA,IDA total,2014,49.98,50.02,99.9
+IDA,IDA total,2015,49.97,50.03,99.9
+IDA,IDA total,2016,49.97,50.03,99.9
+IDA,IDA total,2017,49.96,50.04,99.9
+IDA,IDA total,2018,49.96,50.04,99.9
+IDA,IDA total,2019,49.97,50.03,99.9
+IDA,IDA total,2020,49.97,50.03,99.9
+IDA,IDA total,2021,49.97,50.03,99.9
+IDA,IDA total,2022,49.96,50.04,99.9
+IDA,IDA total,2023,49.94,50.06,99.8
+IDA,IDA total,2024,49.93,50.07,99.7
+IDA,IDA total,2025,49.93,50.07,99.7
+LTE,Late-demographic dividend,1960,49.94,50.06,99.8
+LTE,Late-demographic dividend,1961,49.92,50.08,99.7
+LTE,Late-demographic dividend,1962,49.92,50.08,99.7
+LTE,Late-demographic dividend,1963,49.92,50.08,99.7
+LTE,Late-demographic dividend,1964,49.93,50.07,99.7
+LTE,Late-demographic dividend,1965,49.94,50.06,99.8
+LTE,Late-demographic dividend,1966,49.95,50.05,99.8
+LTE,Late-demographic dividend,1967,49.96,50.04,99.8
+LTE,Late-demographic dividend,1968,49.97,50.03,99.9
+LTE,Late-demographic dividend,1969,49.98,50.02,99.9
+LTE,Late-demographic dividend,1970,49.99,50.01,100.0
+LTE,Late-demographic dividend,1971,50.0,50.0,100.0
+LTE,Late-demographic dividend,1972,50.01,49.99,100.0
+LTE,Late-demographic dividend,1973,50.03,49.97,100.1
+LTE,Late-demographic dividend,1974,50.04,49.96,100.1
+LTE,Late-demographic dividend,1975,50.04,49.96,100.2
+LTE,Late-demographic dividend,1976,50.05,49.95,100.2
+LTE,Late-demographic dividend,1977,50.05,49.95,100.2
+LTE,Late-demographic dividend,1978,50.06,49.94,100.2
+LTE,Late-demographic dividend,1979,50.06,49.94,100.3
+LTE,Late-demographic dividend,1980,50.07,49.93,100.3
+LTE,Late-demographic dividend,1981,50.08,49.92,100.3
+LTE,Late-demographic dividend,1982,50.09,49.91,100.3
+LTE,Late-demographic dividend,1983,50.09,49.91,100.4
+LTE,Late-demographic dividend,1984,50.1,49.9,100.4
+LTE,Late-demographic dividend,1985,50.11,49.89,100.4
+LTE,Late-demographic dividend,1986,50.12,49.88,100.5
+LTE,Late-demographic dividend,1987,50.14,49.86,100.6
+LTE,Late-demographic dividend,1988,50.16,49.84,100.6
+LTE,Late-demographic dividend,1989,50.18,49.82,100.7
+LTE,Late-demographic dividend,1990,50.2,49.8,100.8
+LTE,Late-demographic dividend,1991,50.21,49.79,100.8
+LTE,Late-demographic dividend,1992,50.22,49.78,100.9
+LTE,Late-demographic dividend,1993,50.23,49.77,100.9
+LTE,Late-demographic dividend,1994,50.24,49.76,101.0
+LTE,Late-demographic dividend,1995,50.25,49.75,101.0
+LTE,Late-demographic dividend,1996,50.25,49.75,101.0
+LTE,Late-demographic dividend,1997,50.25,49.75,101.0
+LTE,Late-demographic dividend,1998,50.26,49.74,101.0
+LTE,Late-demographic dividend,1999,50.26,49.74,101.1
+LTE,Late-demographic dividend,2000,50.27,49.73,101.1
+LTE,Late-demographic dividend,2001,50.27,49.73,101.1
+LTE,Late-demographic dividend,2002,50.27,49.73,101.1
+LTE,Late-demographic dividend,2003,50.28,49.72,101.1
+LTE,Late-demographic dividend,2004,50.28,49.72,101.1
+LTE,Late-demographic dividend,2005,50.28,49.72,101.1
+LTE,Late-demographic dividend,2006,50.29,49.71,101.2
+LTE,Late-demographic dividend,2007,50.3,49.7,101.2
+LTE,Late-demographic dividend,2008,50.31,49.69,101.2
+LTE,Late-demographic dividend,2009,50.31,49.69,101.2
+LTE,Late-demographic dividend,2010,50.31,49.69,101.3
+LTE,Late-demographic dividend,2011,50.33,49.67,101.3
+LTE,Late-demographic dividend,2012,50.34,49.66,101.4
+LTE,Late-demographic dividend,2013,50.35,49.65,101.4
+LTE,Late-demographic dividend,2014,50.36,49.64,101.4
+LTE,Late-demographic dividend,2015,50.37,49.63,101.5
+LTE,Late-demographic dividend,2016,50.37,49.63,101.5
+LTE,Late-demographic dividend,2017,50.37,49.63,101.5
+LTE,Late-demographic dividend,2018,50.36,49.64,101.5
+LTE,Late-demographic dividend,2019,50.35,49.65,101.4
+LTE,Late-demographic dividend,2020,50.33,49.67,101.3
+LTE,Late-demographic dividend,2021,50.3,49.7,101.2
+LTE,Late-demographic dividend,2022,50.29,49.71,101.2
+LTE,Late-demographic dividend,2023,50.26,49.74,101.1
+LTE,Late-demographic dividend,2024,50.24,49.76,101.0
+LTE,Late-demographic dividend,2025,50.21,49.79,100.8
+LCN,Latin America & Caribbean,1960,50.06,49.94,100.2
+LCN,Latin America & Caribbean,1961,50.05,49.95,100.2
+LCN,Latin America & Caribbean,1962,50.04,49.96,100.1
+LCN,Latin America & Caribbean,1963,50.03,49.97,100.1
+LCN,Latin America & Caribbean,1964,50.02,49.98,100.1
+LCN,Latin America & Caribbean,1965,50.01,49.99,100.0
+LCN,Latin America & Caribbean,1966,50.0,50.0,100.0
+LCN,Latin America & Caribbean,1967,49.99,50.01,100.0
+LCN,Latin America & Caribbean,1968,49.98,50.02,99.9
+LCN,Latin America & Caribbean,1969,49.98,50.02,99.9
+LCN,Latin America & Caribbean,1970,49.97,50.03,99.9
+LCN,Latin America & Caribbean,1971,49.96,50.04,99.8
+LCN,Latin America & Caribbean,1972,49.95,50.05,99.8
+LCN,Latin America & Caribbean,1973,49.94,50.06,99.8
+LCN,Latin America & Caribbean,1974,49.93,50.07,99.7
+LCN,Latin America & Caribbean,1975,49.92,50.08,99.7
+LCN,Latin America & Caribbean,1976,49.91,50.09,99.7
+LCN,Latin America & Caribbean,1977,49.91,50.09,99.6
+LCN,Latin America & Caribbean,1978,49.9,50.1,99.6
+LCN,Latin America & Caribbean,1979,49.89,50.11,99.6
+LCN,Latin America & Caribbean,1980,49.88,50.12,99.5
+LCN,Latin America & Caribbean,1981,49.87,50.13,99.5
+LCN,Latin America & Caribbean,1982,49.84,50.16,99.4
+LCN,Latin America & Caribbean,1983,49.82,50.18,99.3
+LCN,Latin America & Caribbean,1984,49.8,50.2,99.2
+LCN,Latin America & Caribbean,1985,49.78,50.22,99.1
+LCN,Latin America & Caribbean,1986,49.76,50.24,99.0
+LCN,Latin America & Caribbean,1987,49.74,50.26,99.0
+LCN,Latin America & Caribbean,1988,49.72,50.28,98.9
+LCN,Latin America & Caribbean,1989,49.71,50.29,98.8
+LCN,Latin America & Caribbean,1990,49.69,50.31,98.8
+LCN,Latin America & Caribbean,1991,49.68,50.32,98.7
+LCN,Latin America & Caribbean,1992,49.66,50.34,98.7
+LCN,Latin America & Caribbean,1993,49.65,50.35,98.6
+LCN,Latin America & Caribbean,1994,49.63,50.37,98.5
+LCN,Latin America & Caribbean,1995,49.62,50.38,98.5
+LCN,Latin America & Caribbean,1996,49.6,50.4,98.4
+LCN,Latin America & Caribbean,1997,49.59,50.41,98.4
+LCN,Latin America & Caribbean,1998,49.58,50.42,98.3
+LCN,Latin America & Caribbean,1999,49.56,50.44,98.3
+LCN,Latin America & Caribbean,2000,49.55,50.45,98.2
+LCN,Latin America & Caribbean,2001,49.54,50.46,98.2
+LCN,Latin America & Caribbean,2002,49.53,50.47,98.1
+LCN,Latin America & Caribbean,2003,49.51,50.49,98.1
+LCN,Latin America & Caribbean,2004,49.5,50.5,98.0
+LCN,Latin America & Caribbean,2005,49.49,50.51,98.0
+LCN,Latin America & Caribbean,2006,49.49,50.51,98.0
+LCN,Latin America & Caribbean,2007,49.48,50.52,97.9
+LCN,Latin America & Caribbean,2008,49.47,50.53,97.9
+LCN,Latin America & Caribbean,2009,49.46,50.54,97.8
+LCN,Latin America & Caribbean,2010,49.45,50.55,97.8
+LCN,Latin America & Caribbean,2011,49.43,50.57,97.8
+LCN,Latin America & Caribbean,2012,49.42,50.58,97.7
+LCN,Latin America & Caribbean,2013,49.41,50.59,97.7
+LCN,Latin America & Caribbean,2014,49.4,50.6,97.6
+LCN,Latin America & Caribbean,2015,49.38,50.62,97.6
+LCN,Latin America & Caribbean,2016,49.37,50.63,97.5
+LCN,Latin America & Caribbean,2017,49.35,50.65,97.4
+LCN,Latin America & Caribbean,2018,49.33,50.67,97.4
+LCN,Latin America & Caribbean,2019,49.32,50.68,97.3
+LCN,Latin America & Caribbean,2020,49.3,50.7,97.2
+LCN,Latin America & Caribbean,2021,49.27,50.73,97.1
+LCN,Latin America & Caribbean,2022,49.24,50.76,97.0
+LCN,Latin America & Caribbean,2023,49.23,50.77,97.0
+LCN,Latin America & Caribbean,2024,49.22,50.78,96.9
+LCN,Latin America & Caribbean,2025,49.21,50.79,96.9
+LAC,Latin America & Caribbean (excluding high income),1960,50.06,49.94,100.2
+LAC,Latin America & Caribbean (excluding high income),1961,50.05,49.95,100.2
+LAC,Latin America & Caribbean (excluding high income),1962,50.04,49.96,100.2
+LAC,Latin America & Caribbean (excluding high income),1963,50.03,49.97,100.1
+LAC,Latin America & Caribbean (excluding high income),1964,50.02,49.98,100.1
+LAC,Latin America & Caribbean (excluding high income),1965,50.02,49.98,100.1
+LAC,Latin America & Caribbean (excluding high income),1966,50.01,49.99,100.0
+LAC,Latin America & Caribbean (excluding high income),1967,50.0,50.0,100.0
+LAC,Latin America & Caribbean (excluding high income),1968,49.99,50.01,100.0
+LAC,Latin America & Caribbean (excluding high income),1969,49.99,50.01,99.9
+LAC,Latin America & Caribbean (excluding high income),1970,49.98,50.02,99.9
+LAC,Latin America & Caribbean (excluding high income),1971,49.97,50.03,99.9
+LAC,Latin America & Caribbean (excluding high income),1972,49.97,50.03,99.9
+LAC,Latin America & Caribbean (excluding high income),1973,49.96,50.04,99.8
+LAC,Latin America & Caribbean (excluding high income),1974,49.95,50.05,99.8
+LAC,Latin America & Caribbean (excluding high income),1975,49.94,50.06,99.8
+LAC,Latin America & Caribbean (excluding high income),1976,49.93,50.07,99.7
+LAC,Latin America & Caribbean (excluding high income),1977,49.92,50.08,99.7
+LAC,Latin America & Caribbean (excluding high income),1978,49.92,50.08,99.7
+LAC,Latin America & Caribbean (excluding high income),1979,49.91,50.09,99.6
+LAC,Latin America & Caribbean (excluding high income),1980,49.9,50.1,99.6
+LAC,Latin America & Caribbean (excluding high income),1981,49.89,50.11,99.5
+LAC,Latin America & Caribbean (excluding high income),1982,49.86,50.14,99.4
+LAC,Latin America & Caribbean (excluding high income),1983,49.84,50.16,99.3
+LAC,Latin America & Caribbean (excluding high income),1984,49.81,50.19,99.3
+LAC,Latin America & Caribbean (excluding high income),1985,49.79,50.21,99.2
+LAC,Latin America & Caribbean (excluding high income),1986,49.77,50.23,99.1
+LAC,Latin America & Caribbean (excluding high income),1987,49.75,50.25,99.0
+LAC,Latin America & Caribbean (excluding high income),1988,49.73,50.27,98.9
+LAC,Latin America & Caribbean (excluding high income),1989,49.72,50.28,98.9
+LAC,Latin America & Caribbean (excluding high income),1990,49.7,50.3,98.8
+LAC,Latin America & Caribbean (excluding high income),1991,49.68,50.32,98.7
+LAC,Latin America & Caribbean (excluding high income),1992,49.67,50.33,98.7
+LAC,Latin America & Caribbean (excluding high income),1993,49.65,50.35,98.6
+LAC,Latin America & Caribbean (excluding high income),1994,49.64,50.36,98.6
+LAC,Latin America & Caribbean (excluding high income),1995,49.62,50.38,98.5
+LAC,Latin America & Caribbean (excluding high income),1996,49.61,50.39,98.5
+LAC,Latin America & Caribbean (excluding high income),1997,49.6,50.4,98.4
+LAC,Latin America & Caribbean (excluding high income),1998,49.58,50.42,98.4
+LAC,Latin America & Caribbean (excluding high income),1999,49.57,50.43,98.3
+LAC,Latin America & Caribbean (excluding high income),2000,49.56,50.44,98.2
+LAC,Latin America & Caribbean (excluding high income),2001,49.54,50.46,98.2
+LAC,Latin America & Caribbean (excluding high income),2002,49.53,50.47,98.1
+LAC,Latin America & Caribbean (excluding high income),2003,49.52,50.48,98.1
+LAC,Latin America & Caribbean (excluding high income),2004,49.51,50.49,98.1
+LAC,Latin America & Caribbean (excluding high income),2005,49.5,50.5,98.0
+LAC,Latin America & Caribbean (excluding high income),2006,49.49,50.51,98.0
+LAC,Latin America & Caribbean (excluding high income),2007,49.48,50.52,98.0
+LAC,Latin America & Caribbean (excluding high income),2008,49.47,50.53,97.9
+LAC,Latin America & Caribbean (excluding high income),2009,49.46,50.54,97.9
+LAC,Latin America & Caribbean (excluding high income),2010,49.45,50.55,97.8
+LAC,Latin America & Caribbean (excluding high income),2011,49.44,50.56,97.8
+LAC,Latin America & Caribbean (excluding high income),2012,49.43,50.57,97.7
+LAC,Latin America & Caribbean (excluding high income),2013,49.42,50.58,97.7
+LAC,Latin America & Caribbean (excluding high income),2014,49.4,50.6,97.6
+LAC,Latin America & Caribbean (excluding high income),2015,49.39,50.61,97.6
+LAC,Latin America & Caribbean (excluding high income),2016,49.37,50.63,97.5
+LAC,Latin America & Caribbean (excluding high income),2017,49.35,50.65,97.4
+LAC,Latin America & Caribbean (excluding high income),2018,49.33,50.67,97.4
+LAC,Latin America & Caribbean (excluding high income),2019,49.32,50.68,97.3
+LAC,Latin America & Caribbean (excluding high income),2020,49.3,50.7,97.2
+LAC,Latin America & Caribbean (excluding high income),2021,49.26,50.74,97.1
+LAC,Latin America & Caribbean (excluding high income),2022,49.24,50.76,97.0
+LAC,Latin America & Caribbean (excluding high income),2023,49.23,50.77,96.9
+LAC,Latin America & Caribbean (excluding high income),2024,49.22,50.78,96.9
+LAC,Latin America & Caribbean (excluding high income),2025,49.21,50.79,96.9
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1960,50.03,49.97,100.1
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1961,50.02,49.98,100.1
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1962,50.01,49.99,100.1
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1963,50.01,49.99,100.0
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1964,50.0,50.0,100.0
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1965,49.99,50.01,100.0
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1966,49.98,50.02,99.9
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1967,49.98,50.02,99.9
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1968,49.97,50.03,99.9
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1969,49.96,50.04,99.8
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1970,49.95,50.05,99.8
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1971,49.95,50.05,99.8
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1972,49.94,50.06,99.8
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1973,49.93,50.07,99.7
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1974,49.92,50.08,99.7
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1975,49.91,50.09,99.6
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1976,49.9,50.1,99.6
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1977,49.89,50.11,99.6
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1978,49.89,50.11,99.5
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1979,49.88,50.12,99.5
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1980,49.87,50.13,99.5
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1981,49.85,50.15,99.4
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1982,49.83,50.17,99.3
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1983,49.81,50.19,99.2
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1984,49.79,50.21,99.1
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1985,49.77,50.23,99.1
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1986,49.75,50.25,99.0
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1987,49.73,50.27,98.9
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1988,49.71,50.29,98.9
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1989,49.69,50.31,98.8
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1990,49.68,50.32,98.7
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1991,49.66,50.34,98.7
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1992,49.65,50.35,98.6
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1993,49.63,50.37,98.5
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1994,49.62,50.38,98.5
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1995,49.61,50.39,98.4
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1996,49.59,50.41,98.4
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1997,49.58,50.42,98.3
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1998,49.57,50.43,98.3
+TLA,Latin America & the Caribbean (IDA & IBRD countries),1999,49.56,50.44,98.3
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2000,49.55,50.45,98.2
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2001,49.53,50.47,98.2
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2002,49.53,50.47,98.1
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2003,49.52,50.48,98.1
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2004,49.51,50.49,98.0
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2005,49.5,50.5,98.0
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2006,49.49,50.51,98.0
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2007,49.48,50.52,97.9
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2008,49.47,50.53,97.9
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2009,49.46,50.54,97.9
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2010,49.45,50.55,97.8
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2011,49.44,50.56,97.8
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2012,49.43,50.57,97.7
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2013,49.42,50.58,97.7
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2014,49.41,50.59,97.7
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2015,49.39,50.61,97.6
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2016,49.37,50.63,97.5
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2017,49.36,50.64,97.5
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2018,49.34,50.66,97.4
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2019,49.33,50.67,97.4
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2020,49.31,50.69,97.3
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2021,49.28,50.72,97.1
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2022,49.25,50.75,97.1
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2023,49.24,50.76,97.0
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2024,49.23,50.77,97.0
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2025,49.22,50.78,96.9
+LDC,Least developed countries: UN classification,1960,50.09,49.91,100.4
+LDC,Least developed countries: UN classification,1961,50.09,49.91,100.4
+LDC,Least developed countries: UN classification,1962,50.09,49.91,100.4
+LDC,Least developed countries: UN classification,1963,50.1,49.9,100.4
+LDC,Least developed countries: UN classification,1964,50.1,49.9,100.4
+LDC,Least developed countries: UN classification,1965,50.1,49.9,100.4
+LDC,Least developed countries: UN classification,1966,50.1,49.9,100.4
+LDC,Least developed countries: UN classification,1967,50.11,49.89,100.4
+LDC,Least developed countries: UN classification,1968,50.11,49.89,100.4
+LDC,Least developed countries: UN classification,1969,50.12,49.88,100.5
+LDC,Least developed countries: UN classification,1970,50.12,49.88,100.5
+LDC,Least developed countries: UN classification,1971,50.07,49.93,100.3
+LDC,Least developed countries: UN classification,1972,50.02,49.98,100.1
+LDC,Least developed countries: UN classification,1973,50.01,49.99,100.1
+LDC,Least developed countries: UN classification,1974,50.01,49.99,100.0
+LDC,Least developed countries: UN classification,1975,50.0,50.0,100.0
+LDC,Least developed countries: UN classification,1976,49.98,50.02,99.9
+LDC,Least developed countries: UN classification,1977,49.97,50.03,99.9
+LDC,Least developed countries: UN classification,1978,49.95,50.05,99.8
+LDC,Least developed countries: UN classification,1979,49.94,50.06,99.7
+LDC,Least developed countries: UN classification,1980,49.93,50.07,99.7
+LDC,Least developed countries: UN classification,1981,49.92,50.08,99.7
+LDC,Least developed countries: UN classification,1982,49.91,50.09,99.7
+LDC,Least developed countries: UN classification,1983,49.92,50.08,99.7
+LDC,Least developed countries: UN classification,1984,49.91,50.09,99.7
+LDC,Least developed countries: UN classification,1985,49.91,50.09,99.7
+LDC,Least developed countries: UN classification,1986,49.92,50.08,99.7
+LDC,Least developed countries: UN classification,1987,49.92,50.08,99.7
+LDC,Least developed countries: UN classification,1988,49.93,50.07,99.7
+LDC,Least developed countries: UN classification,1989,49.93,50.07,99.7
+LDC,Least developed countries: UN classification,1990,49.93,50.07,99.7
+LDC,Least developed countries: UN classification,1991,49.94,50.06,99.7
+LDC,Least developed countries: UN classification,1992,49.94,50.06,99.8
+LDC,Least developed countries: UN classification,1993,49.94,50.06,99.8
+LDC,Least developed countries: UN classification,1994,49.93,50.07,99.7
+LDC,Least developed countries: UN classification,1995,49.93,50.07,99.7
+LDC,Least developed countries: UN classification,1996,49.91,50.09,99.7
+LDC,Least developed countries: UN classification,1997,49.9,50.1,99.6
+LDC,Least developed countries: UN classification,1998,49.89,50.11,99.5
+LDC,Least developed countries: UN classification,1999,49.88,50.12,99.5
+LDC,Least developed countries: UN classification,2000,49.87,50.13,99.5
+LDC,Least developed countries: UN classification,2001,49.86,50.14,99.4
+LDC,Least developed countries: UN classification,2002,49.84,50.16,99.4
+LDC,Least developed countries: UN classification,2003,49.82,50.18,99.3
+LDC,Least developed countries: UN classification,2004,49.8,50.2,99.2
+LDC,Least developed countries: UN classification,2005,49.78,50.22,99.1
+LDC,Least developed countries: UN classification,2006,49.76,50.24,99.0
+LDC,Least developed countries: UN classification,2007,49.74,50.26,99.0
+LDC,Least developed countries: UN classification,2008,49.72,50.28,98.9
+LDC,Least developed countries: UN classification,2009,49.69,50.31,98.8
+LDC,Least developed countries: UN classification,2010,49.67,50.33,98.7
+LDC,Least developed countries: UN classification,2011,49.65,50.35,98.6
+LDC,Least developed countries: UN classification,2012,49.64,50.36,98.6
+LDC,Least developed countries: UN classification,2013,49.63,50.37,98.5
+LDC,Least developed countries: UN classification,2014,49.62,50.38,98.5
+LDC,Least developed countries: UN classification,2015,49.62,50.38,98.5
+LDC,Least developed countries: UN classification,2016,49.61,50.39,98.5
+LDC,Least developed countries: UN classification,2017,49.61,50.39,98.5
+LDC,Least developed countries: UN classification,2018,49.62,50.38,98.5
+LDC,Least developed countries: UN classification,2019,49.63,50.37,98.5
+LDC,Least developed countries: UN classification,2020,49.65,50.35,98.6
+LDC,Least developed countries: UN classification,2021,49.66,50.34,98.6
+LDC,Least developed countries: UN classification,2022,49.66,50.34,98.6
+LDC,Least developed countries: UN classification,2023,49.65,50.35,98.6
+LDC,Least developed countries: UN classification,2024,49.65,50.35,98.6
+LDC,Least developed countries: UN classification,2025,49.65,50.35,98.6
+LMY,Low & middle income,1960,50.62,49.38,102.5
+LMY,Low & middle income,1961,50.61,49.39,102.5
+LMY,Low & middle income,1962,50.61,49.39,102.5
+LMY,Low & middle income,1963,50.6,49.4,102.4
+LMY,Low & middle income,1964,50.6,49.4,102.4
+LMY,Low & middle income,1965,50.6,49.4,102.4
+LMY,Low & middle income,1966,50.59,49.41,102.4
+LMY,Low & middle income,1967,50.59,49.41,102.4
+LMY,Low & middle income,1968,50.58,49.42,102.4
+LMY,Low & middle income,1969,50.58,49.42,102.3
+LMY,Low & middle income,1970,50.58,49.42,102.3
+LMY,Low & middle income,1971,50.57,49.43,102.3
+LMY,Low & middle income,1972,50.57,49.43,102.3
+LMY,Low & middle income,1973,50.57,49.43,102.3
+LMY,Low & middle income,1974,50.57,49.43,102.3
+LMY,Low & middle income,1975,50.58,49.42,102.3
+LMY,Low & middle income,1976,50.58,49.42,102.3
+LMY,Low & middle income,1977,50.58,49.42,102.3
+LMY,Low & middle income,1978,50.57,49.43,102.3
+LMY,Low & middle income,1979,50.57,49.43,102.3
+LMY,Low & middle income,1980,50.57,49.43,102.3
+LMY,Low & middle income,1981,50.57,49.43,102.3
+LMY,Low & middle income,1982,50.57,49.43,102.3
+LMY,Low & middle income,1983,50.57,49.43,102.3
+LMY,Low & middle income,1984,50.57,49.43,102.3
+LMY,Low & middle income,1985,50.57,49.43,102.3
+LMY,Low & middle income,1986,50.57,49.43,102.3
+LMY,Low & middle income,1987,50.56,49.44,102.3
+LMY,Low & middle income,1988,50.57,49.43,102.3
+LMY,Low & middle income,1989,50.57,49.43,102.3
+LMY,Low & middle income,1990,50.57,49.43,102.3
+LMY,Low & middle income,1991,50.58,49.42,102.4
+LMY,Low & middle income,1992,50.58,49.42,102.3
+LMY,Low & middle income,1993,50.59,49.41,102.4
+LMY,Low & middle income,1994,50.58,49.42,102.4
+LMY,Low & middle income,1995,50.57,49.43,102.3
+LMY,Low & middle income,1996,50.56,49.44,102.3
+LMY,Low & middle income,1997,50.56,49.44,102.3
+LMY,Low & middle income,1998,50.56,49.44,102.3
+LMY,Low & middle income,1999,50.56,49.44,102.3
+LMY,Low & middle income,2000,50.57,49.43,102.3
+LMY,Low & middle income,2001,50.57,49.43,102.3
+LMY,Low & middle income,2002,50.57,49.43,102.3
+LMY,Low & middle income,2003,50.57,49.43,102.3
+LMY,Low & middle income,2004,50.57,49.43,102.3
+LMY,Low & middle income,2005,50.57,49.43,102.3
+LMY,Low & middle income,2006,50.57,49.43,102.3
+LMY,Low & middle income,2007,50.56,49.44,102.3
+LMY,Low & middle income,2008,50.56,49.44,102.3
+LMY,Low & middle income,2009,50.55,49.45,102.2
+LMY,Low & middle income,2010,50.55,49.45,102.2
+LMY,Low & middle income,2011,50.54,49.46,102.2
+LMY,Low & middle income,2012,50.54,49.46,102.2
+LMY,Low & middle income,2013,50.54,49.46,102.2
+LMY,Low & middle income,2014,50.53,49.47,102.2
+LMY,Low & middle income,2015,50.53,49.47,102.1
+LMY,Low & middle income,2016,50.52,49.48,102.1
+LMY,Low & middle income,2017,50.51,49.49,102.1
+LMY,Low & middle income,2018,50.5,49.5,102.0
+LMY,Low & middle income,2019,50.49,49.51,102.0
+LMY,Low & middle income,2020,50.48,49.52,101.9
+LMY,Low & middle income,2021,50.46,49.54,101.9
+LMY,Low & middle income,2022,50.45,49.55,101.8
+LMY,Low & middle income,2023,50.43,49.57,101.7
+LMY,Low & middle income,2024,50.41,49.59,101.7
+LMY,Low & middle income,2025,50.39,49.61,101.6
+LIC,Low income,1960,49.22,50.78,96.9
+LIC,Low income,1961,49.22,50.78,96.9
+LIC,Low income,1962,49.23,50.77,97.0
+LIC,Low income,1963,49.24,50.76,97.0
+LIC,Low income,1964,49.25,50.75,97.0
+LIC,Low income,1965,49.25,50.75,97.1
+LIC,Low income,1966,49.26,50.74,97.1
+LIC,Low income,1967,49.27,50.73,97.1
+LIC,Low income,1968,49.28,50.72,97.2
+LIC,Low income,1969,49.29,50.71,97.2
+LIC,Low income,1970,49.3,50.7,97.2
+LIC,Low income,1971,49.31,50.69,97.3
+LIC,Low income,1972,49.31,50.69,97.3
+LIC,Low income,1973,49.32,50.68,97.3
+LIC,Low income,1974,49.33,50.67,97.3
+LIC,Low income,1975,49.33,50.67,97.4
+LIC,Low income,1976,49.34,50.66,97.4
+LIC,Low income,1977,49.34,50.66,97.4
+LIC,Low income,1978,49.35,50.65,97.4
+LIC,Low income,1979,49.36,50.64,97.5
+LIC,Low income,1980,49.37,50.63,97.5
+LIC,Low income,1981,49.38,50.62,97.6
+LIC,Low income,1982,49.39,50.61,97.6
+LIC,Low income,1983,49.4,50.6,97.6
+LIC,Low income,1984,49.4,50.6,97.6
+LIC,Low income,1985,49.4,50.6,97.6
+LIC,Low income,1986,49.41,50.59,97.7
+LIC,Low income,1987,49.42,50.58,97.7
+LIC,Low income,1988,49.44,50.56,97.8
+LIC,Low income,1989,49.46,50.54,97.9
+LIC,Low income,1990,49.48,50.52,97.9
+LIC,Low income,1991,49.5,50.5,98.0
+LIC,Low income,1992,49.52,50.48,98.1
+LIC,Low income,1993,49.54,50.46,98.2
+LIC,Low income,1994,49.55,50.45,98.2
+LIC,Low income,1995,49.56,50.44,98.2
+LIC,Low income,1996,49.57,50.43,98.3
+LIC,Low income,1997,49.58,50.42,98.3
+LIC,Low income,1998,49.59,50.41,98.4
+LIC,Low income,1999,49.6,50.4,98.4
+LIC,Low income,2000,49.61,50.39,98.5
+LIC,Low income,2001,49.62,50.38,98.5
+LIC,Low income,2002,49.64,50.36,98.6
+LIC,Low income,2003,49.66,50.34,98.6
+LIC,Low income,2004,49.67,50.33,98.7
+LIC,Low income,2005,49.69,50.31,98.8
+LIC,Low income,2006,49.71,50.29,98.8
+LIC,Low income,2007,49.72,50.28,98.9
+LIC,Low income,2008,49.74,50.26,99.0
+LIC,Low income,2009,49.75,50.25,99.0
+LIC,Low income,2010,49.76,50.24,99.0
+LIC,Low income,2011,49.77,50.23,99.1
+LIC,Low income,2012,49.79,50.21,99.1
+LIC,Low income,2013,49.8,50.2,99.2
+LIC,Low income,2014,49.8,50.2,99.2
+LIC,Low income,2015,49.81,50.19,99.2
+LIC,Low income,2016,49.81,50.19,99.3
+LIC,Low income,2017,49.82,50.18,99.3
+LIC,Low income,2018,49.82,50.18,99.3
+LIC,Low income,2019,49.82,50.18,99.3
+LIC,Low income,2020,49.82,50.18,99.3
+LIC,Low income,2021,49.82,50.18,99.3
+LIC,Low income,2022,49.82,50.18,99.3
+LIC,Low income,2023,49.83,50.17,99.3
+LIC,Low income,2024,49.83,50.17,99.3
+LIC,Low income,2025,49.84,50.16,99.4
+LMC,Lower middle income,1960,51.21,48.79,105.0
+LMC,Lower middle income,1961,51.22,48.78,105.0
+LMC,Lower middle income,1962,51.22,48.78,105.0
+LMC,Lower middle income,1963,51.23,48.77,105.0
+LMC,Lower middle income,1964,51.23,48.77,105.0
+LMC,Lower middle income,1965,51.23,48.77,105.0
+LMC,Lower middle income,1966,51.22,48.78,105.0
+LMC,Lower middle income,1967,51.22,48.78,105.0
+LMC,Lower middle income,1968,51.21,48.79,105.0
+LMC,Lower middle income,1969,51.2,48.8,104.9
+LMC,Lower middle income,1970,51.2,48.8,104.9
+LMC,Lower middle income,1971,51.18,48.82,104.8
+LMC,Lower middle income,1972,51.16,48.84,104.7
+LMC,Lower middle income,1973,51.16,48.84,104.7
+LMC,Lower middle income,1974,51.16,48.84,104.7
+LMC,Lower middle income,1975,51.16,48.84,104.8
+LMC,Lower middle income,1976,51.16,48.84,104.8
+LMC,Lower middle income,1977,51.16,48.84,104.8
+LMC,Lower middle income,1978,51.16,48.84,104.8
+LMC,Lower middle income,1979,51.16,48.84,104.7
+LMC,Lower middle income,1980,51.16,48.84,104.8
+LMC,Lower middle income,1981,51.16,48.84,104.8
+LMC,Lower middle income,1982,51.16,48.84,104.7
+LMC,Lower middle income,1983,51.16,48.84,104.7
+LMC,Lower middle income,1984,51.15,48.85,104.7
+LMC,Lower middle income,1985,51.14,48.86,104.7
+LMC,Lower middle income,1986,51.13,48.87,104.6
+LMC,Lower middle income,1987,51.13,48.87,104.6
+LMC,Lower middle income,1988,51.12,48.88,104.6
+LMC,Lower middle income,1989,51.11,48.89,104.5
+LMC,Lower middle income,1990,51.11,48.89,104.5
+LMC,Lower middle income,1991,51.11,48.89,104.5
+LMC,Lower middle income,1992,51.1,48.9,104.5
+LMC,Lower middle income,1993,51.09,48.91,104.5
+LMC,Lower middle income,1994,51.09,48.91,104.5
+LMC,Lower middle income,1995,51.09,48.91,104.5
+LMC,Lower middle income,1996,51.09,48.91,104.4
+LMC,Lower middle income,1997,51.09,48.91,104.4
+LMC,Lower middle income,1998,51.08,48.92,104.4
+LMC,Lower middle income,1999,51.09,48.91,104.4
+LMC,Lower middle income,2000,51.09,48.91,104.4
+LMC,Lower middle income,2001,51.09,48.91,104.4
+LMC,Lower middle income,2002,51.08,48.92,104.4
+LMC,Lower middle income,2003,51.07,48.93,104.4
+LMC,Lower middle income,2004,51.06,48.94,104.3
+LMC,Lower middle income,2005,51.05,48.95,104.3
+LMC,Lower middle income,2006,51.03,48.97,104.2
+LMC,Lower middle income,2007,51.02,48.98,104.2
+LMC,Lower middle income,2008,51.0,49.0,104.1
+LMC,Lower middle income,2009,50.99,49.01,104.0
+LMC,Lower middle income,2010,50.97,49.03,104.0
+LMC,Lower middle income,2011,50.96,49.04,103.9
+LMC,Lower middle income,2012,50.95,49.05,103.9
+LMC,Lower middle income,2013,50.93,49.07,103.8
+LMC,Lower middle income,2014,50.92,49.08,103.8
+LMC,Lower middle income,2015,50.91,49.09,103.7
+LMC,Lower middle income,2016,50.9,49.1,103.6
+LMC,Lower middle income,2017,50.89,49.11,103.6
+LMC,Lower middle income,2018,50.88,49.12,103.6
+LMC,Lower middle income,2019,50.87,49.13,103.6
+LMC,Lower middle income,2020,50.87,49.13,103.5
+LMC,Lower middle income,2021,50.85,49.15,103.5
+LMC,Lower middle income,2022,50.84,49.16,103.4
+LMC,Lower middle income,2023,50.82,49.18,103.3
+LMC,Lower middle income,2024,50.8,49.2,103.2
+LMC,Lower middle income,2025,50.78,49.22,103.2
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1960,51.54,48.46,106.4
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1961,51.54,48.46,106.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1962,51.54,48.46,106.4
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1963,51.54,48.46,106.4
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1964,51.55,48.45,106.4
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1965,51.56,48.44,106.4
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1966,51.56,48.44,106.4
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1967,51.54,48.46,106.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1968,51.52,48.48,106.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1969,51.51,48.49,106.2
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1970,51.49,48.51,106.2
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1971,51.48,48.52,106.1
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1972,51.46,48.54,106.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1973,51.45,48.55,106.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1974,51.44,48.56,105.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1975,51.43,48.57,105.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1976,51.44,48.56,105.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1977,51.44,48.56,105.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1978,51.44,48.56,105.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1979,51.44,48.56,105.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1980,51.44,48.56,105.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1981,51.45,48.55,106.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1982,51.46,48.54,106.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1983,51.45,48.55,106.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1984,51.42,48.58,105.8
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1985,51.38,48.62,105.7
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1986,51.36,48.64,105.6
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1987,51.35,48.65,105.5
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1988,51.33,48.67,105.5
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1989,51.32,48.68,105.4
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1990,51.32,48.68,105.4
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1991,51.32,48.68,105.4
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1992,51.31,48.69,105.4
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1993,51.29,48.71,105.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1994,51.29,48.71,105.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1995,51.28,48.72,105.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1996,51.28,48.72,105.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1997,51.28,48.72,105.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1998,51.28,48.72,105.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",1999,51.28,48.72,105.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2000,51.3,48.7,105.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2001,51.33,48.67,105.5
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2002,51.35,48.65,105.6
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2003,51.38,48.62,105.7
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2004,51.43,48.57,105.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2005,51.48,48.52,106.1
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2006,51.52,48.48,106.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2007,51.56,48.44,106.5
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2008,51.59,48.41,106.6
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2009,51.6,48.4,106.6
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2010,51.57,48.43,106.5
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2011,51.59,48.41,106.6
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2012,51.62,48.38,106.7
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2013,51.66,48.34,106.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2014,51.68,48.32,106.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2015,51.71,48.29,107.1
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2016,51.73,48.27,107.2
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2017,51.7,48.3,107.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2018,51.63,48.37,106.8
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2019,51.58,48.42,106.5
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2020,51.53,48.47,106.3
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2021,51.47,48.53,106.1
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2022,51.47,48.53,106.1
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2023,51.45,48.55,106.0
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2024,51.43,48.57,105.9
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2025,51.42,48.58,105.9
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1960,51.55,48.45,106.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1961,51.54,48.46,106.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1962,51.54,48.46,106.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1963,51.55,48.45,106.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1964,51.55,48.45,106.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1965,51.56,48.44,106.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1966,51.55,48.45,106.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1967,51.53,48.47,106.3
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1968,51.51,48.49,106.2
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1969,51.49,48.51,106.2
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1970,51.47,48.53,106.1
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1971,51.44,48.56,105.9
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1972,51.42,48.58,105.8
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1973,51.4,48.6,105.7
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1974,51.37,48.63,105.7
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1975,51.36,48.64,105.6
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1976,51.35,48.65,105.6
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1977,51.34,48.66,105.5
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1978,51.33,48.67,105.5
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1979,51.31,48.69,105.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1980,51.29,48.71,105.3
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1981,51.3,48.7,105.3
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1982,51.3,48.7,105.3
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1983,51.28,48.72,105.3
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1984,51.25,48.75,105.1
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1985,51.2,48.8,104.9
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1986,51.17,48.83,104.8
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1987,51.14,48.86,104.7
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1988,51.11,48.89,104.5
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1989,51.09,48.91,104.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1990,51.09,48.91,104.5
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1991,51.09,48.91,104.5
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1992,51.07,48.93,104.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1993,51.04,48.96,104.3
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1994,51.03,48.97,104.2
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1995,51.02,48.98,104.2
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1996,51.01,48.99,104.1
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1997,51.01,48.99,104.1
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1998,51.0,49.0,104.1
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",1999,50.99,49.01,104.0
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2000,50.98,49.02,104.0
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2001,50.97,49.03,104.0
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2002,50.95,49.05,103.9
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2003,50.94,49.06,103.8
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2004,50.95,49.05,103.9
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2005,50.96,49.04,103.9
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2006,50.97,49.03,103.9
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2007,50.95,49.05,103.9
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2008,50.93,49.07,103.8
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2009,50.9,49.1,103.7
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2010,50.88,49.12,103.6
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2011,50.86,49.14,103.5
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2012,50.85,49.15,103.5
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2013,50.84,49.16,103.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2014,50.83,49.17,103.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2015,50.81,49.19,103.3
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2016,50.8,49.2,103.2
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2017,50.78,49.22,103.2
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2018,50.76,49.24,103.1
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2019,50.75,49.25,103.0
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2020,50.73,49.27,103.0
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2021,50.7,49.3,102.9
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2022,50.67,49.33,102.7
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2023,50.63,49.37,102.5
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2024,50.6,49.4,102.4
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2025,50.58,49.42,102.3
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1960,51.55,48.45,106.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1961,51.54,48.46,106.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1962,51.54,48.46,106.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1963,51.55,48.45,106.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1964,51.55,48.45,106.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1965,51.56,48.44,106.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1966,51.55,48.45,106.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1967,51.53,48.47,106.3
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1968,51.51,48.49,106.2
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1969,51.49,48.51,106.2
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1970,51.47,48.53,106.1
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1971,51.44,48.56,105.9
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1972,51.42,48.58,105.8
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1973,51.4,48.6,105.7
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1974,51.37,48.63,105.7
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1975,51.36,48.64,105.6
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1976,51.35,48.65,105.6
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1977,51.34,48.66,105.5
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1978,51.33,48.67,105.5
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1979,51.31,48.69,105.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1980,51.29,48.71,105.3
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1981,51.3,48.7,105.3
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1982,51.3,48.7,105.3
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1983,51.28,48.72,105.3
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1984,51.25,48.75,105.1
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1985,51.2,48.8,104.9
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1986,51.17,48.83,104.8
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1987,51.14,48.86,104.7
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1988,51.11,48.89,104.5
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1989,51.09,48.91,104.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1990,51.09,48.91,104.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1991,51.09,48.91,104.5
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1992,51.06,48.94,104.3
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1993,51.04,48.96,104.3
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1994,51.03,48.97,104.2
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1995,51.02,48.98,104.2
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1996,51.01,48.99,104.1
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1997,51.0,49.0,104.1
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1998,50.99,49.01,104.1
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",1999,50.98,49.02,104.0
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2000,50.98,49.02,104.0
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2001,50.97,49.03,104.0
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2002,50.95,49.05,103.9
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2003,50.94,49.06,103.8
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2004,50.95,49.05,103.9
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2005,50.95,49.05,103.9
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2006,50.96,49.04,103.9
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2007,50.95,49.05,103.9
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2008,50.92,49.08,103.8
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2009,50.9,49.1,103.7
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2010,50.88,49.12,103.6
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2011,50.86,49.14,103.5
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2012,50.84,49.16,103.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2013,50.83,49.17,103.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2014,50.82,49.18,103.3
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2015,50.81,49.19,103.3
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2016,50.79,49.21,103.2
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2017,50.77,49.23,103.1
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2018,50.75,49.25,103.1
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2019,50.74,49.26,103.0
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2020,50.72,49.28,102.9
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2021,50.7,49.3,102.8
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2022,50.66,49.34,102.7
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2023,50.62,49.38,102.5
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2024,50.59,49.41,102.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2025,50.57,49.43,102.3
+MIC,Middle income,1960,50.72,49.28,102.9
+MIC,Middle income,1961,50.71,49.29,102.9
+MIC,Middle income,1962,50.7,49.3,102.8
+MIC,Middle income,1963,50.7,49.3,102.8
+MIC,Middle income,1964,50.7,49.3,102.8
+MIC,Middle income,1965,50.69,49.31,102.8
+MIC,Middle income,1966,50.68,49.32,102.8
+MIC,Middle income,1967,50.68,49.32,102.8
+MIC,Middle income,1968,50.67,49.33,102.7
+MIC,Middle income,1969,50.67,49.33,102.7
+MIC,Middle income,1970,50.67,49.33,102.7
+MIC,Middle income,1971,50.66,49.34,102.7
+MIC,Middle income,1972,50.66,49.34,102.7
+MIC,Middle income,1973,50.66,49.34,102.7
+MIC,Middle income,1974,50.66,49.34,102.7
+MIC,Middle income,1975,50.66,49.34,102.7
+MIC,Middle income,1976,50.67,49.33,102.7
+MIC,Middle income,1977,50.66,49.34,102.7
+MIC,Middle income,1978,50.66,49.34,102.7
+MIC,Middle income,1979,50.66,49.34,102.7
+MIC,Middle income,1980,50.66,49.34,102.7
+MIC,Middle income,1981,50.66,49.34,102.7
+MIC,Middle income,1982,50.66,49.34,102.7
+MIC,Middle income,1983,50.66,49.34,102.7
+MIC,Middle income,1984,50.65,49.35,102.7
+MIC,Middle income,1985,50.65,49.35,102.6
+MIC,Middle income,1986,50.65,49.35,102.6
+MIC,Middle income,1987,50.65,49.35,102.6
+MIC,Middle income,1988,50.65,49.35,102.6
+MIC,Middle income,1989,50.65,49.35,102.6
+MIC,Middle income,1990,50.66,49.34,102.7
+MIC,Middle income,1991,50.66,49.34,102.7
+MIC,Middle income,1992,50.66,49.34,102.7
+MIC,Middle income,1993,50.67,49.33,102.7
+MIC,Middle income,1994,50.67,49.33,102.7
+MIC,Middle income,1995,50.65,49.35,102.7
+MIC,Middle income,1996,50.65,49.35,102.6
+MIC,Middle income,1997,50.64,49.36,102.6
+MIC,Middle income,1998,50.64,49.36,102.6
+MIC,Middle income,1999,50.64,49.36,102.6
+MIC,Middle income,2000,50.65,49.35,102.6
+MIC,Middle income,2001,50.65,49.35,102.6
+MIC,Middle income,2002,50.65,49.35,102.6
+MIC,Middle income,2003,50.65,49.35,102.6
+MIC,Middle income,2004,50.65,49.35,102.6
+MIC,Middle income,2005,50.65,49.35,102.6
+MIC,Middle income,2006,50.65,49.35,102.6
+MIC,Middle income,2007,50.64,49.36,102.6
+MIC,Middle income,2008,50.64,49.36,102.6
+MIC,Middle income,2009,50.63,49.37,102.6
+MIC,Middle income,2010,50.63,49.37,102.5
+MIC,Middle income,2011,50.62,49.38,102.5
+MIC,Middle income,2012,50.62,49.38,102.5
+MIC,Middle income,2013,50.62,49.38,102.5
+MIC,Middle income,2014,50.61,49.39,102.5
+MIC,Middle income,2015,50.6,49.4,102.4
+MIC,Middle income,2016,50.59,49.41,102.4
+MIC,Middle income,2017,50.58,49.42,102.4
+MIC,Middle income,2018,50.58,49.42,102.3
+MIC,Middle income,2019,50.57,49.43,102.3
+MIC,Middle income,2020,50.56,49.44,102.2
+MIC,Middle income,2021,50.54,49.46,102.2
+MIC,Middle income,2022,50.52,49.48,102.1
+MIC,Middle income,2023,50.5,49.5,102.0
+MIC,Middle income,2024,50.48,49.52,101.9
+MIC,Middle income,2025,50.46,49.54,101.9
+NAC,North America,1960,49.23,50.77,97.0
+NAC,North America,1961,49.19,50.81,96.8
+NAC,North America,1962,49.14,50.86,96.6
+NAC,North America,1963,49.09,50.91,96.4
+NAC,North America,1964,49.04,50.96,96.2
+NAC,North America,1965,49.0,51.0,96.1
+NAC,North America,1966,48.95,51.05,95.9
+NAC,North America,1967,48.9,51.1,95.7
+NAC,North America,1968,48.85,51.15,95.5
+NAC,North America,1969,48.81,51.19,95.3
+NAC,North America,1970,48.77,51.23,95.2
+NAC,North America,1971,48.76,51.24,95.2
+NAC,North America,1972,48.76,51.24,95.2
+NAC,North America,1973,48.76,51.24,95.2
+NAC,North America,1974,48.77,51.23,95.2
+NAC,North America,1975,48.77,51.23,95.2
+NAC,North America,1976,48.77,51.23,95.2
+NAC,North America,1977,48.77,51.23,95.2
+NAC,North America,1978,48.77,51.23,95.2
+NAC,North America,1979,48.77,51.23,95.2
+NAC,North America,1980,48.78,51.22,95.2
+NAC,North America,1981,48.8,51.2,95.3
+NAC,North America,1982,48.84,51.16,95.5
+NAC,North America,1983,48.88,51.12,95.6
+NAC,North America,1984,48.92,51.08,95.8
+NAC,North America,1985,48.96,51.04,95.9
+NAC,North America,1986,49.0,51.0,96.1
+NAC,North America,1987,49.04,50.96,96.2
+NAC,North America,1988,49.07,50.93,96.4
+NAC,North America,1989,49.11,50.89,96.5
+NAC,North America,1990,49.16,50.84,96.7
+NAC,North America,1991,49.22,50.78,96.9
+NAC,North America,1992,49.27,50.73,97.1
+NAC,North America,1993,49.31,50.69,97.3
+NAC,North America,1994,49.35,50.65,97.5
+NAC,North America,1995,49.4,50.6,97.6
+NAC,North America,1996,49.44,50.56,97.8
+NAC,North America,1997,49.49,50.51,98.0
+NAC,North America,1998,49.54,50.46,98.2
+NAC,North America,1999,49.59,50.41,98.4
+NAC,North America,2000,49.65,50.35,98.6
+NAC,North America,2001,49.69,50.31,98.8
+NAC,North America,2002,49.71,50.29,98.8
+NAC,North America,2003,49.73,50.27,98.9
+NAC,North America,2004,49.75,50.25,99.0
+NAC,North America,2005,49.77,50.23,99.1
+NAC,North America,2006,49.79,50.21,99.2
+NAC,North America,2007,49.8,50.2,99.2
+NAC,North America,2008,49.82,50.18,99.3
+NAC,North America,2009,49.83,50.17,99.3
+NAC,North America,2010,49.85,50.15,99.4
+NAC,North America,2011,49.88,50.12,99.5
+NAC,North America,2012,49.93,50.07,99.7
+NAC,North America,2013,49.98,50.02,99.9
+NAC,North America,2014,50.03,49.97,100.1
+NAC,North America,2015,50.07,49.93,100.3
+NAC,North America,2016,50.11,49.89,100.4
+NAC,North America,2017,50.15,49.85,100.6
+NAC,North America,2018,50.19,49.81,100.7
+NAC,North America,2019,50.22,49.78,100.9
+NAC,North America,2020,50.23,49.77,100.9
+NAC,North America,2021,50.22,49.78,100.9
+NAC,North America,2022,50.2,49.8,100.8
+NAC,North America,2023,50.18,49.82,100.7
+NAC,North America,2024,50.18,49.82,100.7
+NAC,North America,2025,50.18,49.82,100.7
+OED,OECD members,1960,48.8,51.2,95.3
+OED,OECD members,1961,48.81,51.19,95.4
+OED,OECD members,1962,48.83,51.17,95.4
+OED,OECD members,1963,48.85,51.15,95.5
+OED,OECD members,1964,48.86,51.14,95.6
+OED,OECD members,1965,48.88,51.12,95.6
+OED,OECD members,1966,48.89,51.11,95.6
+OED,OECD members,1967,48.89,51.11,95.6
+OED,OECD members,1968,48.89,51.11,95.7
+OED,OECD members,1969,48.9,51.1,95.7
+OED,OECD members,1970,48.92,51.08,95.8
+OED,OECD members,1971,48.95,51.05,95.9
+OED,OECD members,1972,48.98,51.02,96.0
+OED,OECD members,1973,49.01,50.99,96.1
+OED,OECD members,1974,49.03,50.97,96.2
+OED,OECD members,1975,49.04,50.96,96.2
+OED,OECD members,1976,49.04,50.96,96.2
+OED,OECD members,1977,49.04,50.96,96.2
+OED,OECD members,1978,49.03,50.97,96.2
+OED,OECD members,1979,49.04,50.96,96.2
+OED,OECD members,1980,49.05,50.95,96.3
+OED,OECD members,1981,49.06,50.94,96.3
+OED,OECD members,1982,49.06,50.94,96.3
+OED,OECD members,1983,49.07,50.93,96.3
+OED,OECD members,1984,49.07,50.93,96.4
+OED,OECD members,1985,49.08,50.92,96.4
+OED,OECD members,1986,49.09,50.91,96.4
+OED,OECD members,1987,49.1,50.9,96.5
+OED,OECD members,1988,49.1,50.9,96.5
+OED,OECD members,1989,49.1,50.9,96.5
+OED,OECD members,1990,49.11,50.89,96.5
+OED,OECD members,1991,49.13,50.87,96.6
+OED,OECD members,1992,49.15,50.85,96.7
+OED,OECD members,1993,49.16,50.84,96.7
+OED,OECD members,1994,49.17,50.83,96.7
+OED,OECD members,1995,49.18,50.82,96.8
+OED,OECD members,1996,49.19,50.81,96.8
+OED,OECD members,1997,49.19,50.81,96.8
+OED,OECD members,1998,49.2,50.8,96.9
+OED,OECD members,1999,49.22,50.78,96.9
+OED,OECD members,2000,49.23,50.77,97.0
+OED,OECD members,2001,49.24,50.76,97.0
+OED,OECD members,2002,49.24,50.76,97.0
+OED,OECD members,2003,49.24,50.76,97.0
+OED,OECD members,2004,49.25,50.75,97.0
+OED,OECD members,2005,49.25,50.75,97.1
+OED,OECD members,2006,49.26,50.74,97.1
+OED,OECD members,2007,49.27,50.73,97.1
+OED,OECD members,2008,49.28,50.72,97.2
+OED,OECD members,2009,49.28,50.72,97.2
+OED,OECD members,2010,49.28,50.72,97.2
+OED,OECD members,2011,49.3,50.7,97.2
+OED,OECD members,2012,49.31,50.69,97.3
+OED,OECD members,2013,49.33,50.67,97.3
+OED,OECD members,2014,49.34,50.66,97.4
+OED,OECD members,2015,49.36,50.64,97.5
+OED,OECD members,2016,49.38,50.62,97.5
+OED,OECD members,2017,49.39,50.61,97.6
+OED,OECD members,2018,49.41,50.59,97.7
+OED,OECD members,2019,49.42,50.58,97.7
+OED,OECD members,2020,49.42,50.58,97.7
+OED,OECD members,2021,49.41,50.59,97.7
+OED,OECD members,2022,49.4,50.6,97.6
+OED,OECD members,2023,49.4,50.6,97.6
+OED,OECD members,2024,49.4,50.6,97.6
+OED,OECD members,2025,49.4,50.6,97.6
+OSS,Other small states,1960,48.31,51.69,93.5
+OSS,Other small states,1961,48.41,51.59,93.8
+OSS,Other small states,1962,48.51,51.49,94.2
+OSS,Other small states,1963,48.58,51.42,94.5
+OSS,Other small states,1964,48.65,51.35,94.7
+OSS,Other small states,1965,48.71,51.29,95.0
+OSS,Other small states,1966,48.78,51.22,95.3
+OSS,Other small states,1967,48.85,51.15,95.5
+OSS,Other small states,1968,48.92,51.08,95.8
+OSS,Other small states,1969,48.99,51.01,96.0
+OSS,Other small states,1970,49.04,50.96,96.2
+OSS,Other small states,1971,49.07,50.93,96.4
+OSS,Other small states,1972,49.1,50.9,96.5
+OSS,Other small states,1973,49.13,50.87,96.6
+OSS,Other small states,1974,49.13,50.87,96.6
+OSS,Other small states,1975,49.11,50.89,96.5
+OSS,Other small states,1976,49.1,50.9,96.5
+OSS,Other small states,1977,49.1,50.9,96.5
+OSS,Other small states,1978,49.11,50.89,96.5
+OSS,Other small states,1979,49.11,50.89,96.5
+OSS,Other small states,1980,49.12,50.88,96.5
+OSS,Other small states,1981,49.16,50.84,96.7
+OSS,Other small states,1982,49.23,50.77,97.0
+OSS,Other small states,1983,49.29,50.71,97.2
+OSS,Other small states,1984,49.35,50.65,97.4
+OSS,Other small states,1985,49.4,50.6,97.6
+OSS,Other small states,1986,49.46,50.54,97.9
+OSS,Other small states,1987,49.52,50.48,98.1
+OSS,Other small states,1988,49.58,50.42,98.3
+OSS,Other small states,1989,49.64,50.36,98.6
+OSS,Other small states,1990,49.7,50.3,98.8
+OSS,Other small states,1991,49.73,50.27,98.9
+OSS,Other small states,1992,49.72,50.28,98.9
+OSS,Other small states,1993,49.71,50.29,98.8
+OSS,Other small states,1994,49.71,50.29,98.9
+OSS,Other small states,1995,49.71,50.29,98.8
+OSS,Other small states,1996,49.71,50.29,98.8
+OSS,Other small states,1997,49.71,50.29,98.8
+OSS,Other small states,1998,49.7,50.3,98.8
+OSS,Other small states,1999,49.68,50.32,98.7
+OSS,Other small states,2000,49.68,50.32,98.7
+OSS,Other small states,2001,49.71,50.29,98.8
+OSS,Other small states,2002,49.74,50.26,99.0
+OSS,Other small states,2003,49.76,50.24,99.1
+OSS,Other small states,2004,49.78,50.22,99.1
+OSS,Other small states,2005,49.81,50.19,99.3
+OSS,Other small states,2006,49.84,50.16,99.4
+OSS,Other small states,2007,49.89,50.11,99.5
+OSS,Other small states,2008,49.93,50.07,99.7
+OSS,Other small states,2009,49.98,50.02,99.9
+OSS,Other small states,2010,50.02,49.98,100.1
+OSS,Other small states,2011,50.07,49.93,100.3
+OSS,Other small states,2012,50.12,49.88,100.5
+OSS,Other small states,2013,50.17,49.83,100.7
+OSS,Other small states,2014,50.24,49.76,100.9
+OSS,Other small states,2015,50.3,49.7,101.2
+OSS,Other small states,2016,50.37,49.63,101.5
+OSS,Other small states,2017,50.43,49.57,101.8
+OSS,Other small states,2018,50.5,49.5,102.0
+OSS,Other small states,2019,50.58,49.42,102.3
+OSS,Other small states,2020,50.63,49.37,102.5
+OSS,Other small states,2021,50.65,49.35,102.6
+OSS,Other small states,2022,50.65,49.35,102.7
+OSS,Other small states,2023,50.63,49.37,102.6
+OSS,Other small states,2024,50.62,49.38,102.5
+OSS,Other small states,2025,50.62,49.38,102.5
+PSS,Pacific island small states,1960,51.75,48.25,107.2
+PSS,Pacific island small states,1961,51.71,48.29,107.1
+PSS,Pacific island small states,1962,51.67,48.33,106.9
+PSS,Pacific island small states,1963,51.63,48.37,106.7
+PSS,Pacific island small states,1964,51.6,48.4,106.6
+PSS,Pacific island small states,1965,51.57,48.43,106.5
+PSS,Pacific island small states,1966,51.54,48.46,106.3
+PSS,Pacific island small states,1967,51.5,48.5,106.2
+PSS,Pacific island small states,1968,51.5,48.5,106.2
+PSS,Pacific island small states,1969,51.51,48.49,106.2
+PSS,Pacific island small states,1970,51.49,48.51,106.2
+PSS,Pacific island small states,1971,51.45,48.55,106.0
+PSS,Pacific island small states,1972,51.41,48.59,105.8
+PSS,Pacific island small states,1973,51.37,48.63,105.6
+PSS,Pacific island small states,1974,51.34,48.66,105.5
+PSS,Pacific island small states,1975,51.31,48.69,105.4
+PSS,Pacific island small states,1976,51.27,48.73,105.2
+PSS,Pacific island small states,1977,51.23,48.77,105.1
+PSS,Pacific island small states,1978,51.2,48.8,104.9
+PSS,Pacific island small states,1979,51.3,48.7,105.3
+PSS,Pacific island small states,1980,51.38,48.62,105.7
+PSS,Pacific island small states,1981,51.34,48.66,105.5
+PSS,Pacific island small states,1982,51.31,48.69,105.4
+PSS,Pacific island small states,1983,51.29,48.71,105.3
+PSS,Pacific island small states,1984,51.28,48.72,105.2
+PSS,Pacific island small states,1985,51.27,48.73,105.2
+PSS,Pacific island small states,1986,51.26,48.74,105.2
+PSS,Pacific island small states,1987,51.24,48.76,105.1
+PSS,Pacific island small states,1988,51.21,48.79,104.9
+PSS,Pacific island small states,1989,51.18,48.82,104.8
+PSS,Pacific island small states,1990,51.15,48.85,104.7
+PSS,Pacific island small states,1991,51.14,48.86,104.6
+PSS,Pacific island small states,1992,51.12,48.88,104.6
+PSS,Pacific island small states,1993,51.11,48.89,104.5
+PSS,Pacific island small states,1994,51.09,48.91,104.5
+PSS,Pacific island small states,1995,51.08,48.92,104.4
+PSS,Pacific island small states,1996,51.06,48.94,104.3
+PSS,Pacific island small states,1997,51.04,48.96,104.3
+PSS,Pacific island small states,1998,51.03,48.97,104.2
+PSS,Pacific island small states,1999,51.01,48.99,104.1
+PSS,Pacific island small states,2000,50.99,49.01,104.0
+PSS,Pacific island small states,2001,50.97,49.03,104.0
+PSS,Pacific island small states,2002,50.95,49.05,103.9
+PSS,Pacific island small states,2003,50.93,49.07,103.8
+PSS,Pacific island small states,2004,50.9,49.1,103.7
+PSS,Pacific island small states,2005,50.88,49.12,103.6
+PSS,Pacific island small states,2006,50.86,49.14,103.5
+PSS,Pacific island small states,2007,50.83,49.17,103.4
+PSS,Pacific island small states,2008,50.79,49.21,103.2
+PSS,Pacific island small states,2009,50.73,49.27,102.9
+PSS,Pacific island small states,2010,50.67,49.33,102.7
+PSS,Pacific island small states,2011,50.62,49.38,102.5
+PSS,Pacific island small states,2012,50.57,49.43,102.3
+PSS,Pacific island small states,2013,50.53,49.47,102.1
+PSS,Pacific island small states,2014,50.48,49.52,102.0
+PSS,Pacific island small states,2015,50.44,49.56,101.8
+PSS,Pacific island small states,2016,50.4,49.6,101.6
+PSS,Pacific island small states,2017,50.36,49.64,101.5
+PSS,Pacific island small states,2018,50.31,49.69,101.3
+PSS,Pacific island small states,2019,50.26,49.74,101.1
+PSS,Pacific island small states,2020,50.22,49.78,100.9
+PSS,Pacific island small states,2021,50.18,49.82,100.7
+PSS,Pacific island small states,2022,50.17,49.83,100.7
+PSS,Pacific island small states,2023,50.16,49.84,100.6
+PSS,Pacific island small states,2024,50.16,49.84,100.6
+PSS,Pacific island small states,2025,50.16,49.84,100.7
+PST,Post-demographic dividend,1960,48.39,51.61,93.8
+PST,Post-demographic dividend,1961,48.41,51.59,93.8
+PST,Post-demographic dividend,1962,48.43,51.57,93.9
+PST,Post-demographic dividend,1963,48.45,51.55,94.0
+PST,Post-demographic dividend,1964,48.48,51.52,94.1
+PST,Post-demographic dividend,1965,48.5,51.5,94.2
+PST,Post-demographic dividend,1966,48.51,51.49,94.2
+PST,Post-demographic dividend,1967,48.51,51.49,94.2
+PST,Post-demographic dividend,1968,48.51,51.49,94.2
+PST,Post-demographic dividend,1969,48.53,51.47,94.3
+PST,Post-demographic dividend,1970,48.54,51.46,94.3
+PST,Post-demographic dividend,1971,48.57,51.43,94.4
+PST,Post-demographic dividend,1972,48.6,51.4,94.6
+PST,Post-demographic dividend,1973,48.63,51.37,94.7
+PST,Post-demographic dividend,1974,48.65,51.35,94.7
+PST,Post-demographic dividend,1975,48.66,51.34,94.8
+PST,Post-demographic dividend,1976,48.66,51.34,94.8
+PST,Post-demographic dividend,1977,48.66,51.34,94.8
+PST,Post-demographic dividend,1978,48.67,51.33,94.8
+PST,Post-demographic dividend,1979,48.68,51.32,94.9
+PST,Post-demographic dividend,1980,48.7,51.3,94.9
+PST,Post-demographic dividend,1981,48.72,51.28,95.0
+PST,Post-demographic dividend,1982,48.73,51.27,95.1
+PST,Post-demographic dividend,1983,48.75,51.25,95.1
+PST,Post-demographic dividend,1984,48.76,51.24,95.2
+PST,Post-demographic dividend,1985,48.77,51.23,95.2
+PST,Post-demographic dividend,1986,48.79,51.21,95.3
+PST,Post-demographic dividend,1987,48.82,51.18,95.4
+PST,Post-demographic dividend,1988,48.83,51.17,95.4
+PST,Post-demographic dividend,1989,48.84,51.16,95.5
+PST,Post-demographic dividend,1990,48.87,51.13,95.6
+PST,Post-demographic dividend,1991,48.9,51.1,95.7
+PST,Post-demographic dividend,1992,48.92,51.08,95.8
+PST,Post-demographic dividend,1993,48.95,51.05,95.9
+PST,Post-demographic dividend,1994,48.96,51.04,95.9
+PST,Post-demographic dividend,1995,48.98,51.02,96.0
+PST,Post-demographic dividend,1996,49.0,51.0,96.1
+PST,Post-demographic dividend,1997,49.01,50.99,96.1
+PST,Post-demographic dividend,1998,49.03,50.97,96.2
+PST,Post-demographic dividend,1999,49.05,50.95,96.3
+PST,Post-demographic dividend,2000,49.06,50.94,96.3
+PST,Post-demographic dividend,2001,49.08,50.92,96.4
+PST,Post-demographic dividend,2002,49.08,50.92,96.4
+PST,Post-demographic dividend,2003,49.09,50.91,96.4
+PST,Post-demographic dividend,2004,49.09,50.91,96.4
+PST,Post-demographic dividend,2005,49.09,50.91,96.4
+PST,Post-demographic dividend,2006,49.1,50.9,96.5
+PST,Post-demographic dividend,2007,49.12,50.88,96.6
+PST,Post-demographic dividend,2008,49.13,50.87,96.6
+PST,Post-demographic dividend,2009,49.14,50.86,96.6
+PST,Post-demographic dividend,2010,49.14,50.86,96.6
+PST,Post-demographic dividend,2011,49.15,50.85,96.6
+PST,Post-demographic dividend,2012,49.17,50.83,96.7
+PST,Post-demographic dividend,2013,49.19,50.81,96.8
+PST,Post-demographic dividend,2014,49.21,50.79,96.9
+PST,Post-demographic dividend,2015,49.23,50.77,97.0
+PST,Post-demographic dividend,2016,49.26,50.74,97.1
+PST,Post-demographic dividend,2017,49.28,50.72,97.2
+PST,Post-demographic dividend,2018,49.3,50.7,97.3
+PST,Post-demographic dividend,2019,49.32,50.68,97.3
+PST,Post-demographic dividend,2020,49.33,50.67,97.4
+PST,Post-demographic dividend,2021,49.33,50.67,97.4
+PST,Post-demographic dividend,2022,49.33,50.67,97.4
+PST,Post-demographic dividend,2023,49.34,50.66,97.4
+PST,Post-demographic dividend,2024,49.34,50.66,97.4
+PST,Post-demographic dividend,2025,49.34,50.66,97.4
+PRE,Pre-demographic dividend,1960,49.55,50.45,98.2
+PRE,Pre-demographic dividend,1961,49.54,50.46,98.2
+PRE,Pre-demographic dividend,1962,49.54,50.46,98.2
+PRE,Pre-demographic dividend,1963,49.54,50.46,98.2
+PRE,Pre-demographic dividend,1964,49.54,50.46,98.2
+PRE,Pre-demographic dividend,1965,49.54,50.46,98.2
+PRE,Pre-demographic dividend,1966,49.54,50.46,98.2
+PRE,Pre-demographic dividend,1967,49.54,50.46,98.2
+PRE,Pre-demographic dividend,1968,49.55,50.45,98.2
+PRE,Pre-demographic dividend,1969,49.55,50.45,98.2
+PRE,Pre-demographic dividend,1970,49.55,50.45,98.2
+PRE,Pre-demographic dividend,1971,49.56,50.44,98.2
+PRE,Pre-demographic dividend,1972,49.56,50.44,98.3
+PRE,Pre-demographic dividend,1973,49.56,50.44,98.3
+PRE,Pre-demographic dividend,1974,49.56,50.44,98.3
+PRE,Pre-demographic dividend,1975,49.56,50.44,98.3
+PRE,Pre-demographic dividend,1976,49.56,50.44,98.3
+PRE,Pre-demographic dividend,1977,49.56,50.44,98.3
+PRE,Pre-demographic dividend,1978,49.56,50.44,98.3
+PRE,Pre-demographic dividend,1979,49.56,50.44,98.2
+PRE,Pre-demographic dividend,1980,49.55,50.45,98.2
+PRE,Pre-demographic dividend,1981,49.54,50.46,98.2
+PRE,Pre-demographic dividend,1982,49.54,50.46,98.2
+PRE,Pre-demographic dividend,1983,49.53,50.47,98.2
+PRE,Pre-demographic dividend,1984,49.53,50.47,98.1
+PRE,Pre-demographic dividend,1985,49.53,50.47,98.2
+PRE,Pre-demographic dividend,1986,49.54,50.46,98.2
+PRE,Pre-demographic dividend,1987,49.55,50.45,98.2
+PRE,Pre-demographic dividend,1988,49.56,50.44,98.3
+PRE,Pre-demographic dividend,1989,49.56,50.44,98.3
+PRE,Pre-demographic dividend,1990,49.57,50.43,98.3
+PRE,Pre-demographic dividend,1991,49.57,50.43,98.3
+PRE,Pre-demographic dividend,1992,49.58,50.42,98.3
+PRE,Pre-demographic dividend,1993,49.59,50.41,98.4
+PRE,Pre-demographic dividend,1994,49.61,50.39,98.5
+PRE,Pre-demographic dividend,1995,49.63,50.37,98.5
+PRE,Pre-demographic dividend,1996,49.64,50.36,98.6
+PRE,Pre-demographic dividend,1997,49.64,50.36,98.6
+PRE,Pre-demographic dividend,1998,49.65,50.35,98.6
+PRE,Pre-demographic dividend,1999,49.66,50.34,98.6
+PRE,Pre-demographic dividend,2000,49.67,50.33,98.7
+PRE,Pre-demographic dividend,2001,49.68,50.32,98.7
+PRE,Pre-demographic dividend,2002,49.7,50.3,98.8
+PRE,Pre-demographic dividend,2003,49.71,50.29,98.9
+PRE,Pre-demographic dividend,2004,49.73,50.27,98.9
+PRE,Pre-demographic dividend,2005,49.74,50.26,99.0
+PRE,Pre-demographic dividend,2006,49.75,50.25,99.0
+PRE,Pre-demographic dividend,2007,49.76,50.24,99.0
+PRE,Pre-demographic dividend,2008,49.77,50.23,99.1
+PRE,Pre-demographic dividend,2009,49.79,50.21,99.2
+PRE,Pre-demographic dividend,2010,49.8,50.2,99.2
+PRE,Pre-demographic dividend,2011,49.82,50.18,99.3
+PRE,Pre-demographic dividend,2012,49.84,50.16,99.4
+PRE,Pre-demographic dividend,2013,49.86,50.14,99.5
+PRE,Pre-demographic dividend,2014,49.88,50.12,99.5
+PRE,Pre-demographic dividend,2015,49.89,50.11,99.6
+PRE,Pre-demographic dividend,2016,49.91,50.09,99.6
+PRE,Pre-demographic dividend,2017,49.92,50.08,99.7
+PRE,Pre-demographic dividend,2018,49.93,50.07,99.7
+PRE,Pre-demographic dividend,2019,49.94,50.06,99.7
+PRE,Pre-demographic dividend,2020,49.94,50.06,99.8
+PRE,Pre-demographic dividend,2021,49.95,50.05,99.8
+PRE,Pre-demographic dividend,2022,49.95,50.05,99.8
+PRE,Pre-demographic dividend,2023,49.96,50.04,99.8
+PRE,Pre-demographic dividend,2024,49.96,50.04,99.8
+PRE,Pre-demographic dividend,2025,49.97,50.03,99.9
+SST,Small states,1960,48.98,51.02,96.0
+SST,Small states,1961,49.05,50.95,96.3
+SST,Small states,1962,49.12,50.88,96.5
+SST,Small states,1963,49.18,50.82,96.8
+SST,Small states,1964,49.23,50.77,96.9
+SST,Small states,1965,49.27,50.73,97.1
+SST,Small states,1966,49.31,50.69,97.3
+SST,Small states,1967,49.35,50.65,97.4
+SST,Small states,1968,49.39,50.61,97.6
+SST,Small states,1969,49.43,50.57,97.7
+SST,Small states,1970,49.46,50.54,97.9
+SST,Small states,1971,49.49,50.51,98.0
+SST,Small states,1972,49.51,50.49,98.1
+SST,Small states,1973,49.52,50.48,98.1
+SST,Small states,1974,49.52,50.48,98.1
+SST,Small states,1975,49.51,50.49,98.1
+SST,Small states,1976,49.5,50.5,98.0
+SST,Small states,1977,49.5,50.5,98.0
+SST,Small states,1978,49.5,50.5,98.0
+SST,Small states,1979,49.52,50.48,98.1
+SST,Small states,1980,49.54,50.46,98.2
+SST,Small states,1981,49.56,50.44,98.2
+SST,Small states,1982,49.6,50.4,98.4
+SST,Small states,1983,49.63,50.37,98.5
+SST,Small states,1984,49.66,50.34,98.7
+SST,Small states,1985,49.7,50.3,98.8
+SST,Small states,1986,49.73,50.27,98.9
+SST,Small states,1987,49.76,50.24,99.1
+SST,Small states,1988,49.79,50.21,99.2
+SST,Small states,1989,49.83,50.17,99.3
+SST,Small states,1990,49.86,50.14,99.5
+SST,Small states,1991,49.88,50.12,99.5
+SST,Small states,1992,49.87,50.13,99.5
+SST,Small states,1993,49.87,50.13,99.5
+SST,Small states,1994,49.87,50.13,99.5
+SST,Small states,1995,49.87,50.13,99.5
+SST,Small states,1996,49.87,50.13,99.5
+SST,Small states,1997,49.87,50.13,99.5
+SST,Small states,1998,49.87,50.13,99.5
+SST,Small states,1999,49.86,50.14,99.4
+SST,Small states,2000,49.86,50.14,99.4
+SST,Small states,2001,49.88,50.12,99.5
+SST,Small states,2002,49.9,50.1,99.6
+SST,Small states,2003,49.91,50.09,99.6
+SST,Small states,2004,49.92,50.08,99.7
+SST,Small states,2005,49.93,50.07,99.7
+SST,Small states,2006,49.94,50.06,99.8
+SST,Small states,2007,49.96,50.04,99.8
+SST,Small states,2008,49.97,50.03,99.9
+SST,Small states,2009,49.99,50.01,100.0
+SST,Small states,2010,50.0,50.0,100.0
+SST,Small states,2011,50.02,49.98,100.1
+SST,Small states,2012,50.04,49.96,100.2
+SST,Small states,2013,50.06,49.94,100.2
+SST,Small states,2014,50.08,49.92,100.3
+SST,Small states,2015,50.11,49.89,100.4
+SST,Small states,2016,50.14,49.86,100.5
+SST,Small states,2017,50.17,49.83,100.7
+SST,Small states,2018,50.22,49.78,100.9
+SST,Small states,2019,50.27,49.73,101.1
+SST,Small states,2020,50.27,49.73,101.1
+SST,Small states,2021,50.27,49.73,101.1
+SST,Small states,2022,50.27,49.73,101.1
+SST,Small states,2023,50.26,49.74,101.0
+SST,Small states,2024,50.25,49.75,101.0
+SST,Small states,2025,50.24,49.76,101.0
+SAS,South Asia,1960,51.62,48.38,106.7
+SAS,South Asia,1961,51.63,48.37,106.8
+SAS,South Asia,1962,51.64,48.36,106.8
+SAS,South Asia,1963,51.65,48.35,106.8
+SAS,South Asia,1964,51.66,48.34,106.9
+SAS,South Asia,1965,51.66,48.34,106.9
+SAS,South Asia,1966,51.65,48.35,106.8
+SAS,South Asia,1967,51.65,48.35,106.8
+SAS,South Asia,1968,51.64,48.36,106.8
+SAS,South Asia,1969,51.63,48.37,106.7
+SAS,South Asia,1970,51.63,48.37,106.7
+SAS,South Asia,1971,51.61,48.39,106.7
+SAS,South Asia,1972,51.59,48.41,106.6
+SAS,South Asia,1973,51.59,48.41,106.6
+SAS,South Asia,1974,51.6,48.4,106.6
+SAS,South Asia,1975,51.61,48.39,106.7
+SAS,South Asia,1976,51.62,48.38,106.7
+SAS,South Asia,1977,51.63,48.37,106.7
+SAS,South Asia,1978,51.64,48.36,106.8
+SAS,South Asia,1979,51.64,48.36,106.8
+SAS,South Asia,1980,51.65,48.35,106.8
+SAS,South Asia,1981,51.65,48.35,106.8
+SAS,South Asia,1982,51.65,48.35,106.8
+SAS,South Asia,1983,51.65,48.35,106.8
+SAS,South Asia,1984,51.65,48.35,106.8
+SAS,South Asia,1985,51.64,48.36,106.8
+SAS,South Asia,1986,51.63,48.37,106.7
+SAS,South Asia,1987,51.62,48.38,106.7
+SAS,South Asia,1988,51.61,48.39,106.6
+SAS,South Asia,1989,51.6,48.4,106.6
+SAS,South Asia,1990,51.59,48.41,106.6
+SAS,South Asia,1991,51.58,48.42,106.5
+SAS,South Asia,1992,51.58,48.42,106.5
+SAS,South Asia,1993,51.57,48.43,106.5
+SAS,South Asia,1994,51.57,48.43,106.5
+SAS,South Asia,1995,51.58,48.42,106.5
+SAS,South Asia,1996,51.58,48.42,106.5
+SAS,South Asia,1997,51.58,48.42,106.5
+SAS,South Asia,1998,51.58,48.42,106.5
+SAS,South Asia,1999,51.58,48.42,106.5
+SAS,South Asia,2000,51.58,48.42,106.5
+SAS,South Asia,2001,51.58,48.42,106.5
+SAS,South Asia,2002,51.56,48.44,106.5
+SAS,South Asia,2003,51.55,48.45,106.4
+SAS,South Asia,2004,51.54,48.46,106.3
+SAS,South Asia,2005,51.52,48.48,106.3
+SAS,South Asia,2006,51.5,48.5,106.2
+SAS,South Asia,2007,51.48,48.52,106.1
+SAS,South Asia,2008,51.46,48.54,106.0
+SAS,South Asia,2009,51.44,48.56,105.9
+SAS,South Asia,2010,51.42,48.58,105.8
+SAS,South Asia,2011,51.4,48.6,105.8
+SAS,South Asia,2012,51.38,48.62,105.7
+SAS,South Asia,2013,51.36,48.64,105.6
+SAS,South Asia,2014,51.34,48.66,105.5
+SAS,South Asia,2015,51.33,48.67,105.4
+SAS,South Asia,2016,51.31,48.69,105.4
+SAS,South Asia,2017,51.3,48.7,105.3
+SAS,South Asia,2018,51.29,48.71,105.3
+SAS,South Asia,2019,51.29,48.71,105.3
+SAS,South Asia,2020,51.28,48.72,105.3
+SAS,South Asia,2021,51.27,48.73,105.2
+SAS,South Asia,2022,51.26,48.74,105.2
+SAS,South Asia,2023,51.24,48.76,105.1
+SAS,South Asia,2024,51.22,48.78,105.0
+SAS,South Asia,2025,51.21,48.79,104.9
+TSA,South Asia (IDA & IBRD),1960,51.62,48.38,106.7
+TSA,South Asia (IDA & IBRD),1961,51.63,48.37,106.8
+TSA,South Asia (IDA & IBRD),1962,51.64,48.36,106.8
+TSA,South Asia (IDA & IBRD),1963,51.65,48.35,106.8
+TSA,South Asia (IDA & IBRD),1964,51.66,48.34,106.9
+TSA,South Asia (IDA & IBRD),1965,51.66,48.34,106.9
+TSA,South Asia (IDA & IBRD),1966,51.65,48.35,106.8
+TSA,South Asia (IDA & IBRD),1967,51.65,48.35,106.8
+TSA,South Asia (IDA & IBRD),1968,51.64,48.36,106.8
+TSA,South Asia (IDA & IBRD),1969,51.63,48.37,106.7
+TSA,South Asia (IDA & IBRD),1970,51.63,48.37,106.7
+TSA,South Asia (IDA & IBRD),1971,51.61,48.39,106.7
+TSA,South Asia (IDA & IBRD),1972,51.59,48.41,106.6
+TSA,South Asia (IDA & IBRD),1973,51.59,48.41,106.6
+TSA,South Asia (IDA & IBRD),1974,51.6,48.4,106.6
+TSA,South Asia (IDA & IBRD),1975,51.61,48.39,106.7
+TSA,South Asia (IDA & IBRD),1976,51.62,48.38,106.7
+TSA,South Asia (IDA & IBRD),1977,51.63,48.37,106.7
+TSA,South Asia (IDA & IBRD),1978,51.64,48.36,106.8
+TSA,South Asia (IDA & IBRD),1979,51.64,48.36,106.8
+TSA,South Asia (IDA & IBRD),1980,51.65,48.35,106.8
+TSA,South Asia (IDA & IBRD),1981,51.65,48.35,106.8
+TSA,South Asia (IDA & IBRD),1982,51.65,48.35,106.8
+TSA,South Asia (IDA & IBRD),1983,51.65,48.35,106.8
+TSA,South Asia (IDA & IBRD),1984,51.65,48.35,106.8
+TSA,South Asia (IDA & IBRD),1985,51.64,48.36,106.8
+TSA,South Asia (IDA & IBRD),1986,51.63,48.37,106.7
+TSA,South Asia (IDA & IBRD),1987,51.62,48.38,106.7
+TSA,South Asia (IDA & IBRD),1988,51.61,48.39,106.6
+TSA,South Asia (IDA & IBRD),1989,51.6,48.4,106.6
+TSA,South Asia (IDA & IBRD),1990,51.59,48.41,106.6
+TSA,South Asia (IDA & IBRD),1991,51.58,48.42,106.5
+TSA,South Asia (IDA & IBRD),1992,51.58,48.42,106.5
+TSA,South Asia (IDA & IBRD),1993,51.57,48.43,106.5
+TSA,South Asia (IDA & IBRD),1994,51.57,48.43,106.5
+TSA,South Asia (IDA & IBRD),1995,51.58,48.42,106.5
+TSA,South Asia (IDA & IBRD),1996,51.58,48.42,106.5
+TSA,South Asia (IDA & IBRD),1997,51.58,48.42,106.5
+TSA,South Asia (IDA & IBRD),1998,51.58,48.42,106.5
+TSA,South Asia (IDA & IBRD),1999,51.58,48.42,106.5
+TSA,South Asia (IDA & IBRD),2000,51.58,48.42,106.5
+TSA,South Asia (IDA & IBRD),2001,51.58,48.42,106.5
+TSA,South Asia (IDA & IBRD),2002,51.56,48.44,106.5
+TSA,South Asia (IDA & IBRD),2003,51.55,48.45,106.4
+TSA,South Asia (IDA & IBRD),2004,51.54,48.46,106.3
+TSA,South Asia (IDA & IBRD),2005,51.52,48.48,106.3
+TSA,South Asia (IDA & IBRD),2006,51.5,48.5,106.2
+TSA,South Asia (IDA & IBRD),2007,51.48,48.52,106.1
+TSA,South Asia (IDA & IBRD),2008,51.46,48.54,106.0
+TSA,South Asia (IDA & IBRD),2009,51.44,48.56,105.9
+TSA,South Asia (IDA & IBRD),2010,51.42,48.58,105.8
+TSA,South Asia (IDA & IBRD),2011,51.4,48.6,105.8
+TSA,South Asia (IDA & IBRD),2012,51.38,48.62,105.7
+TSA,South Asia (IDA & IBRD),2013,51.36,48.64,105.6
+TSA,South Asia (IDA & IBRD),2014,51.34,48.66,105.5
+TSA,South Asia (IDA & IBRD),2015,51.33,48.67,105.4
+TSA,South Asia (IDA & IBRD),2016,51.31,48.69,105.4
+TSA,South Asia (IDA & IBRD),2017,51.3,48.7,105.3
+TSA,South Asia (IDA & IBRD),2018,51.29,48.71,105.3
+TSA,South Asia (IDA & IBRD),2019,51.29,48.71,105.3
+TSA,South Asia (IDA & IBRD),2020,51.28,48.72,105.3
+TSA,South Asia (IDA & IBRD),2021,51.27,48.73,105.2
+TSA,South Asia (IDA & IBRD),2022,51.26,48.74,105.2
+TSA,South Asia (IDA & IBRD),2023,51.24,48.76,105.1
+TSA,South Asia (IDA & IBRD),2024,51.22,48.78,105.0
+TSA,South Asia (IDA & IBRD),2025,51.21,48.79,104.9
+SSF,Sub-Saharan Africa,1960,49.57,50.43,98.3
+SSF,Sub-Saharan Africa,1961,49.55,50.45,98.2
+SSF,Sub-Saharan Africa,1962,49.54,50.46,98.2
+SSF,Sub-Saharan Africa,1963,49.53,50.47,98.1
+SSF,Sub-Saharan Africa,1964,49.52,50.48,98.1
+SSF,Sub-Saharan Africa,1965,49.51,50.49,98.1
+SSF,Sub-Saharan Africa,1966,49.5,50.5,98.0
+SSF,Sub-Saharan Africa,1967,49.49,50.51,98.0
+SSF,Sub-Saharan Africa,1968,49.49,50.51,98.0
+SSF,Sub-Saharan Africa,1969,49.48,50.52,97.9
+SSF,Sub-Saharan Africa,1970,49.48,50.52,97.9
+SSF,Sub-Saharan Africa,1971,49.48,50.52,97.9
+SSF,Sub-Saharan Africa,1972,49.49,50.51,98.0
+SSF,Sub-Saharan Africa,1973,49.49,50.51,98.0
+SSF,Sub-Saharan Africa,1974,49.5,50.5,98.0
+SSF,Sub-Saharan Africa,1975,49.5,50.5,98.0
+SSF,Sub-Saharan Africa,1976,49.5,50.5,98.0
+SSF,Sub-Saharan Africa,1977,49.5,50.5,98.0
+SSF,Sub-Saharan Africa,1978,49.5,50.5,98.0
+SSF,Sub-Saharan Africa,1979,49.49,50.51,98.0
+SSF,Sub-Saharan Africa,1980,49.51,50.49,98.1
+SSF,Sub-Saharan Africa,1981,49.52,50.48,98.1
+SSF,Sub-Saharan Africa,1982,49.53,50.47,98.1
+SSF,Sub-Saharan Africa,1983,49.53,50.47,98.1
+SSF,Sub-Saharan Africa,1984,49.53,50.47,98.2
+SSF,Sub-Saharan Africa,1985,49.55,50.45,98.2
+SSF,Sub-Saharan Africa,1986,49.57,50.43,98.3
+SSF,Sub-Saharan Africa,1987,49.58,50.42,98.4
+SSF,Sub-Saharan Africa,1988,49.6,50.4,98.4
+SSF,Sub-Saharan Africa,1989,49.62,50.38,98.5
+SSF,Sub-Saharan Africa,1990,49.63,50.37,98.5
+SSF,Sub-Saharan Africa,1991,49.64,50.36,98.6
+SSF,Sub-Saharan Africa,1992,49.62,50.38,98.5
+SSF,Sub-Saharan Africa,1993,49.65,50.35,98.6
+SSF,Sub-Saharan Africa,1994,49.64,50.36,98.6
+SSF,Sub-Saharan Africa,1995,49.54,50.46,98.2
+SSF,Sub-Saharan Africa,1996,49.47,50.53,97.9
+SSF,Sub-Saharan Africa,1997,49.43,50.57,97.7
+SSF,Sub-Saharan Africa,1998,49.44,50.56,97.8
+SSF,Sub-Saharan Africa,1999,49.45,50.55,97.8
+SSF,Sub-Saharan Africa,2000,49.46,50.54,97.9
+SSF,Sub-Saharan Africa,2001,49.48,50.52,97.9
+SSF,Sub-Saharan Africa,2002,49.5,50.5,98.0
+SSF,Sub-Saharan Africa,2003,49.52,50.48,98.1
+SSF,Sub-Saharan Africa,2004,49.54,50.46,98.2
+SSF,Sub-Saharan Africa,2005,49.56,50.44,98.3
+SSF,Sub-Saharan Africa,2006,49.58,50.42,98.4
+SSF,Sub-Saharan Africa,2007,49.6,50.4,98.4
+SSF,Sub-Saharan Africa,2008,49.62,50.38,98.5
+SSF,Sub-Saharan Africa,2009,49.64,50.36,98.6
+SSF,Sub-Saharan Africa,2010,49.66,50.34,98.6
+SSF,Sub-Saharan Africa,2011,49.68,50.32,98.7
+SSF,Sub-Saharan Africa,2012,49.7,50.3,98.8
+SSF,Sub-Saharan Africa,2013,49.72,50.28,98.9
+SSF,Sub-Saharan Africa,2014,49.74,50.26,99.0
+SSF,Sub-Saharan Africa,2015,49.76,50.24,99.1
+SSF,Sub-Saharan Africa,2016,49.78,50.22,99.1
+SSF,Sub-Saharan Africa,2017,49.79,50.21,99.1
+SSF,Sub-Saharan Africa,2018,49.8,50.2,99.2
+SSF,Sub-Saharan Africa,2019,49.81,50.19,99.2
+SSF,Sub-Saharan Africa,2020,49.81,50.19,99.3
+SSF,Sub-Saharan Africa,2021,49.82,50.18,99.3
+SSF,Sub-Saharan Africa,2022,49.83,50.17,99.3
+SSF,Sub-Saharan Africa,2023,49.83,50.17,99.3
+SSF,Sub-Saharan Africa,2024,49.84,50.16,99.4
+SSF,Sub-Saharan Africa,2025,49.85,50.15,99.4
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1960,49.57,50.43,98.3
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1961,49.55,50.45,98.2
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1962,49.54,50.46,98.2
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1963,49.53,50.47,98.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1964,49.52,50.48,98.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1965,49.51,50.49,98.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1966,49.5,50.5,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1967,49.49,50.51,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1968,49.49,50.51,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1969,49.48,50.52,97.9
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1970,49.48,50.52,97.9
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1971,49.48,50.52,97.9
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1972,49.49,50.51,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1973,49.49,50.51,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1974,49.5,50.5,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1975,49.5,50.5,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1976,49.5,50.5,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1977,49.5,50.5,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1978,49.5,50.5,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1979,49.49,50.51,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1980,49.51,50.49,98.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1981,49.52,50.48,98.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1982,49.53,50.47,98.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1983,49.53,50.47,98.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1984,49.53,50.47,98.2
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1985,49.55,50.45,98.2
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1986,49.57,50.43,98.3
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1987,49.58,50.42,98.4
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1988,49.6,50.4,98.4
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1989,49.62,50.38,98.5
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1990,49.63,50.37,98.5
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1991,49.64,50.36,98.6
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1992,49.62,50.38,98.5
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1993,49.65,50.35,98.6
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1994,49.64,50.36,98.6
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1995,49.54,50.46,98.2
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1996,49.47,50.53,97.9
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1997,49.43,50.57,97.7
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1998,49.44,50.56,97.8
+TSS,Sub-Saharan Africa (IDA & IBRD countries),1999,49.45,50.55,97.8
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2000,49.46,50.54,97.9
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2001,49.48,50.52,97.9
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2002,49.5,50.5,98.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2003,49.52,50.48,98.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2004,49.54,50.46,98.2
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2005,49.56,50.44,98.3
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2006,49.58,50.42,98.4
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2007,49.6,50.4,98.4
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2008,49.62,50.38,98.5
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2009,49.64,50.36,98.6
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2010,49.66,50.34,98.6
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2011,49.68,50.32,98.7
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2012,49.7,50.3,98.8
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2013,49.72,50.28,98.9
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2014,49.74,50.26,99.0
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2015,49.76,50.24,99.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2016,49.78,50.22,99.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2017,49.79,50.21,99.1
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2018,49.8,50.2,99.2
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2019,49.81,50.19,99.2
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2020,49.81,50.19,99.3
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2021,49.82,50.18,99.3
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2022,49.83,50.17,99.3
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2023,49.83,50.17,99.3
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2024,49.84,50.16,99.4
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2025,49.85,50.15,99.4
+SSA,Sub-Saharan Africa (excluding high income),1960,49.57,50.43,98.3
+SSA,Sub-Saharan Africa (excluding high income),1961,49.55,50.45,98.2
+SSA,Sub-Saharan Africa (excluding high income),1962,49.54,50.46,98.2
+SSA,Sub-Saharan Africa (excluding high income),1963,49.53,50.47,98.1
+SSA,Sub-Saharan Africa (excluding high income),1964,49.52,50.48,98.1
+SSA,Sub-Saharan Africa (excluding high income),1965,49.51,50.49,98.1
+SSA,Sub-Saharan Africa (excluding high income),1966,49.5,50.5,98.0
+SSA,Sub-Saharan Africa (excluding high income),1967,49.49,50.51,98.0
+SSA,Sub-Saharan Africa (excluding high income),1968,49.49,50.51,98.0
+SSA,Sub-Saharan Africa (excluding high income),1969,49.48,50.52,97.9
+SSA,Sub-Saharan Africa (excluding high income),1970,49.48,50.52,97.9
+SSA,Sub-Saharan Africa (excluding high income),1971,49.48,50.52,97.9
+SSA,Sub-Saharan Africa (excluding high income),1972,49.49,50.51,98.0
+SSA,Sub-Saharan Africa (excluding high income),1973,49.49,50.51,98.0
+SSA,Sub-Saharan Africa (excluding high income),1974,49.5,50.5,98.0
+SSA,Sub-Saharan Africa (excluding high income),1975,49.5,50.5,98.0
+SSA,Sub-Saharan Africa (excluding high income),1976,49.5,50.5,98.0
+SSA,Sub-Saharan Africa (excluding high income),1977,49.5,50.5,98.0
+SSA,Sub-Saharan Africa (excluding high income),1978,49.5,50.5,98.0
+SSA,Sub-Saharan Africa (excluding high income),1979,49.49,50.51,98.0
+SSA,Sub-Saharan Africa (excluding high income),1980,49.51,50.49,98.1
+SSA,Sub-Saharan Africa (excluding high income),1981,49.52,50.48,98.1
+SSA,Sub-Saharan Africa (excluding high income),1982,49.53,50.47,98.1
+SSA,Sub-Saharan Africa (excluding high income),1983,49.53,50.47,98.1
+SSA,Sub-Saharan Africa (excluding high income),1984,49.53,50.47,98.2
+SSA,Sub-Saharan Africa (excluding high income),1985,49.55,50.45,98.2
+SSA,Sub-Saharan Africa (excluding high income),1986,49.57,50.43,98.3
+SSA,Sub-Saharan Africa (excluding high income),1987,49.58,50.42,98.4
+SSA,Sub-Saharan Africa (excluding high income),1988,49.6,50.4,98.4
+SSA,Sub-Saharan Africa (excluding high income),1989,49.62,50.38,98.5
+SSA,Sub-Saharan Africa (excluding high income),1990,49.63,50.37,98.5
+SSA,Sub-Saharan Africa (excluding high income),1991,49.64,50.36,98.6
+SSA,Sub-Saharan Africa (excluding high income),1992,49.62,50.38,98.5
+SSA,Sub-Saharan Africa (excluding high income),1993,49.65,50.35,98.6
+SSA,Sub-Saharan Africa (excluding high income),1994,49.64,50.36,98.6
+SSA,Sub-Saharan Africa (excluding high income),1995,49.54,50.46,98.2
+SSA,Sub-Saharan Africa (excluding high income),1996,49.47,50.53,97.9
+SSA,Sub-Saharan Africa (excluding high income),1997,49.43,50.57,97.7
+SSA,Sub-Saharan Africa (excluding high income),1998,49.44,50.56,97.8
+SSA,Sub-Saharan Africa (excluding high income),1999,49.45,50.55,97.8
+SSA,Sub-Saharan Africa (excluding high income),2000,49.46,50.54,97.9
+SSA,Sub-Saharan Africa (excluding high income),2001,49.48,50.52,97.9
+SSA,Sub-Saharan Africa (excluding high income),2002,49.5,50.5,98.0
+SSA,Sub-Saharan Africa (excluding high income),2003,49.52,50.48,98.1
+SSA,Sub-Saharan Africa (excluding high income),2004,49.54,50.46,98.2
+SSA,Sub-Saharan Africa (excluding high income),2005,49.56,50.44,98.3
+SSA,Sub-Saharan Africa (excluding high income),2006,49.58,50.42,98.3
+SSA,Sub-Saharan Africa (excluding high income),2007,49.6,50.4,98.4
+SSA,Sub-Saharan Africa (excluding high income),2008,49.62,50.38,98.5
+SSA,Sub-Saharan Africa (excluding high income),2009,49.64,50.36,98.6
+SSA,Sub-Saharan Africa (excluding high income),2010,49.66,50.34,98.6
+SSA,Sub-Saharan Africa (excluding high income),2011,49.68,50.32,98.7
+SSA,Sub-Saharan Africa (excluding high income),2012,49.7,50.3,98.8
+SSA,Sub-Saharan Africa (excluding high income),2013,49.72,50.28,98.9
+SSA,Sub-Saharan Africa (excluding high income),2014,49.74,50.26,99.0
+SSA,Sub-Saharan Africa (excluding high income),2015,49.76,50.24,99.1
+SSA,Sub-Saharan Africa (excluding high income),2016,49.78,50.22,99.1
+SSA,Sub-Saharan Africa (excluding high income),2017,49.79,50.21,99.1
+SSA,Sub-Saharan Africa (excluding high income),2018,49.8,50.2,99.2
+SSA,Sub-Saharan Africa (excluding high income),2019,49.81,50.19,99.2
+SSA,Sub-Saharan Africa (excluding high income),2020,49.81,50.19,99.3
+SSA,Sub-Saharan Africa (excluding high income),2021,49.82,50.18,99.3
+SSA,Sub-Saharan Africa (excluding high income),2022,49.83,50.17,99.3
+SSA,Sub-Saharan Africa (excluding high income),2023,49.83,50.17,99.3
+SSA,Sub-Saharan Africa (excluding high income),2024,49.84,50.16,99.4
+SSA,Sub-Saharan Africa (excluding high income),2025,49.85,50.15,99.4
+UMC,Upper middle income,1960,50.41,49.59,101.7
+UMC,Upper middle income,1961,50.38,49.62,101.5
+UMC,Upper middle income,1962,50.37,49.63,101.5
+UMC,Upper middle income,1963,50.36,49.64,101.5
+UMC,Upper middle income,1964,50.36,49.64,101.4
+UMC,Upper middle income,1965,50.35,49.65,101.4
+UMC,Upper middle income,1966,50.34,49.66,101.4
+UMC,Upper middle income,1967,50.34,49.66,101.4
+UMC,Upper middle income,1968,50.33,49.67,101.3
+UMC,Upper middle income,1969,50.33,49.67,101.3
+UMC,Upper middle income,1970,50.33,49.67,101.3
+UMC,Upper middle income,1971,50.33,49.67,101.3
+UMC,Upper middle income,1972,50.34,49.66,101.4
+UMC,Upper middle income,1973,50.35,49.65,101.4
+UMC,Upper middle income,1974,50.35,49.65,101.4
+UMC,Upper middle income,1975,50.35,49.65,101.4
+UMC,Upper middle income,1976,50.35,49.65,101.4
+UMC,Upper middle income,1977,50.34,49.66,101.4
+UMC,Upper middle income,1978,50.34,49.66,101.4
+UMC,Upper middle income,1979,50.33,49.67,101.3
+UMC,Upper middle income,1980,50.33,49.67,101.3
+UMC,Upper middle income,1981,50.33,49.67,101.3
+UMC,Upper middle income,1982,50.33,49.67,101.3
+UMC,Upper middle income,1983,50.32,49.68,101.3
+UMC,Upper middle income,1984,50.32,49.68,101.3
+UMC,Upper middle income,1985,50.32,49.68,101.3
+UMC,Upper middle income,1986,50.32,49.68,101.3
+UMC,Upper middle income,1987,50.32,49.68,101.3
+UMC,Upper middle income,1988,50.32,49.68,101.3
+UMC,Upper middle income,1989,50.33,49.67,101.3
+UMC,Upper middle income,1990,50.34,49.66,101.4
+UMC,Upper middle income,1991,50.35,49.65,101.4
+UMC,Upper middle income,1992,50.35,49.65,101.4
+UMC,Upper middle income,1993,50.36,49.64,101.4
+UMC,Upper middle income,1994,50.36,49.64,101.4
+UMC,Upper middle income,1995,50.33,49.67,101.3
+UMC,Upper middle income,1996,50.32,49.68,101.3
+UMC,Upper middle income,1997,50.3,49.7,101.2
+UMC,Upper middle income,1998,50.31,49.69,101.2
+UMC,Upper middle income,1999,50.31,49.69,101.2
+UMC,Upper middle income,2000,50.31,49.69,101.2
+UMC,Upper middle income,2001,50.31,49.69,101.2
+UMC,Upper middle income,2002,50.31,49.69,101.2
+UMC,Upper middle income,2003,50.31,49.69,101.3
+UMC,Upper middle income,2004,50.32,49.68,101.3
+UMC,Upper middle income,2005,50.32,49.68,101.3
+UMC,Upper middle income,2006,50.33,49.67,101.3
+UMC,Upper middle income,2007,50.33,49.67,101.3
+UMC,Upper middle income,2008,50.33,49.67,101.3
+UMC,Upper middle income,2009,50.33,49.67,101.3
+UMC,Upper middle income,2010,50.33,49.67,101.3
+UMC,Upper middle income,2011,50.33,49.67,101.3
+UMC,Upper middle income,2012,50.34,49.66,101.3
+UMC,Upper middle income,2013,50.34,49.66,101.4
+UMC,Upper middle income,2014,50.34,49.66,101.4
+UMC,Upper middle income,2015,50.34,49.66,101.4
+UMC,Upper middle income,2016,50.33,49.67,101.3
+UMC,Upper middle income,2017,50.32,49.68,101.3
+UMC,Upper middle income,2018,50.3,49.7,101.2
+UMC,Upper middle income,2019,50.29,49.71,101.2
+UMC,Upper middle income,2020,50.27,49.73,101.1
+UMC,Upper middle income,2021,50.25,49.75,101.0
+UMC,Upper middle income,2022,50.23,49.77,100.9
+UMC,Upper middle income,2023,50.21,49.79,100.8
+UMC,Upper middle income,2024,50.19,49.81,100.7
+UMC,Upper middle income,2025,50.16,49.84,100.6
+WLD,World,1960,49.9,50.1,99.6
+WLD,World,1961,49.9,50.1,99.6
+WLD,World,1962,49.91,50.09,99.7
+WLD,World,1963,49.93,50.07,99.7
+WLD,World,1964,49.94,50.06,99.8
+WLD,World,1965,49.95,50.05,99.8
+WLD,World,1966,49.96,50.04,99.9
+WLD,World,1967,49.97,50.03,99.9
+WLD,World,1968,49.98,50.02,99.9
+WLD,World,1969,49.98,50.02,99.9
+WLD,World,1970,49.99,50.01,100.0
+WLD,World,1971,50.0,50.0,100.0
+WLD,World,1972,50.01,49.99,100.1
+WLD,World,1973,50.03,49.97,100.1
+WLD,World,1974,50.04,49.96,100.2
+WLD,World,1975,50.05,49.95,100.2
+WLD,World,1976,50.06,49.94,100.2
+WLD,World,1977,50.07,49.93,100.3
+WLD,World,1978,50.08,49.92,100.3
+WLD,World,1979,50.08,49.92,100.3
+WLD,World,1980,50.1,49.9,100.4
+WLD,World,1981,50.11,49.89,100.4
+WLD,World,1982,50.12,49.88,100.5
+WLD,World,1983,50.13,49.87,100.5
+WLD,World,1984,50.14,49.86,100.6
+WLD,World,1985,50.14,49.86,100.6
+WLD,World,1986,50.15,49.85,100.6
+WLD,World,1987,50.17,49.83,100.7
+WLD,World,1988,50.18,49.82,100.7
+WLD,World,1989,50.19,49.81,100.8
+WLD,World,1990,50.2,49.8,100.8
+WLD,World,1991,50.22,49.78,100.9
+WLD,World,1992,50.23,49.77,100.9
+WLD,World,1993,50.24,49.76,101.0
+WLD,World,1994,50.24,49.76,101.0
+WLD,World,1995,50.24,49.76,101.0
+WLD,World,1996,50.24,49.76,101.0
+WLD,World,1997,50.24,49.76,101.0
+WLD,World,1998,50.25,49.75,101.0
+WLD,World,1999,50.26,49.74,101.0
+WLD,World,2000,50.27,49.73,101.1
+WLD,World,2001,50.27,49.73,101.1
+WLD,World,2002,50.28,49.72,101.1
+WLD,World,2003,50.28,49.72,101.1
+WLD,World,2004,50.29,49.71,101.2
+WLD,World,2005,50.3,49.7,101.2
+WLD,World,2006,50.3,49.7,101.2
+WLD,World,2007,50.31,49.69,101.2
+WLD,World,2008,50.31,49.69,101.3
+WLD,World,2009,50.31,49.69,101.3
+WLD,World,2010,50.31,49.69,101.3
+WLD,World,2011,50.32,49.68,101.3
+WLD,World,2012,50.33,49.67,101.3
+WLD,World,2013,50.34,49.66,101.4
+WLD,World,2014,50.34,49.66,101.4
+WLD,World,2015,50.35,49.65,101.4
+WLD,World,2016,50.35,49.65,101.4
+WLD,World,2017,50.35,49.65,101.4
+WLD,World,2018,50.34,49.66,101.4
+WLD,World,2019,50.33,49.67,101.3
+WLD,World,2020,50.33,49.67,101.3
+WLD,World,2021,50.31,49.69,101.3
+WLD,World,2022,50.3,49.7,101.2
+WLD,World,2023,50.29,49.71,101.2
+WLD,World,2024,50.28,49.72,101.1
+WLD,World,2025,50.27,49.73,101.1
